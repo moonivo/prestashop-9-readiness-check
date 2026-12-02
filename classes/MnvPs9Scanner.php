@@ -42,7 +42,7 @@ class MnvPs9Scanner
     protected $php8;
 
     /** @var array findings of the current scan */
-    protected $findings = array();
+    protected $findings = [];
 
     /** @var string path prefix stripped from reported file names */
     protected $base = '';
@@ -62,9 +62,9 @@ class MnvPs9Scanner
      *
      * @return array [findings, scanned file count, skipped file count]
      */
-    public function scanDirectory($dir, $base, array $skipDirs = array())
+    public function scanDirectory($dir, $base, array $skipDirs = [])
     {
-        $this->findings = array();
+        $this->findings = [];
         $this->base = rtrim(str_replace('\\', '/', $base), '/') . '/';
         $files = 0;
         $skipped = 0;
@@ -82,7 +82,7 @@ class MnvPs9Scanner
             $this->scanCode($code, $file);
         }
 
-        return array($this->findings, $files, $skipped);
+        return [$this->findings, $files, $skipped];
     }
 
     /**
@@ -91,14 +91,14 @@ class MnvPs9Scanner
      *
      * @return array
      */
-    public function listPhpFiles($dir, array $skipDirs = array())
+    public function listPhpFiles($dir, array $skipDirs = [])
     {
-        $out = array();
+        $out = [];
         if (!is_dir($dir)) {
             return $out;
         }
         $skip = array_map('strtolower', $skipDirs);
-        $stack = array($dir);
+        $stack = [$dir];
         while ($stack) {
             $current = array_pop($stack);
             $entries = @scandir($current);
@@ -138,7 +138,7 @@ class MnvPs9Scanner
         $tokens = @token_get_all($code);
         $n = count($tokens);
         $ns = '';
-        $uses = array();
+        $uses = [];
         // Class stack: name, parent (lowercase, as written resolved), brace depth.
         $class = null;
         $classParent = null;
@@ -171,7 +171,7 @@ class MnvPs9Scanner
 
             if ($id === T_NAMESPACE) {
                 $ns = $this->readName($tokens, $i + 1);
-                $uses = array();
+                $uses = [];
                 continue;
             }
 
@@ -240,7 +240,7 @@ class MnvPs9Scanner
             }
 
             // Name::member
-            if ($id === T_DOUBLE_COLON || (defined('T_PAAMAYIM_NEKUDOTAYIM') && $id === T_PAAMAYIM_NEKUDOTAYIM)) {
+            if ($id === T_DOUBLE_COLON) {
                 $this->checkStaticAccess($tokens, $i, $ns, $uses, $class, $classParent, $file, $line, $guards);
                 continue;
             }
@@ -323,7 +323,7 @@ class MnvPs9Scanner
      */
     protected function guardedSymbols($code)
     {
-        $g = array();
+        $g = [];
         if (preg_match_all('/class_exists\s*\(\s*[\'"]\\\\?([\w\\\\]+)[\'"]/i', $code, $m)) {
             foreach ($m[1] as $c) {
                 // class_exists('AttributeCore') guards new \AttributeCore and Attribute alike.
@@ -349,14 +349,14 @@ class MnvPs9Scanner
         }
         // version_compare(_PS_VERSION_, ...), _PS_VERSION_ >= '9', and the helpers modules
         // write for it: isPsVersionGreaterOrEqualTo('9.0.0'), isPs8(), isPrestashop9().
-        $versionChecks = array(
+        $versionChecks = [
             '/version_compare\s*\([^)]*_PS_VERSION_/i',
             '/_PS_VERSION_\s*(?:[<>]=?|[=!]==?)/',
             // Not 'max' => _PS_VERSION_ (ps_versions_compliancy).
             '/(?<![=\-])(?:[<>]=?|[=!]==?)\s*_PS_VERSION_/',
             '/\bis\w*Version\w*\s*\(\s*[\'"]\d/i',
             '/\bis(?:Ps|Prestashop)_?\d+\w*\s*\(/i',
-        );
+        ];
         foreach ($versionChecks as $pattern) {
             if (preg_match($pattern, $code)) {
                 $g['psversion'] = true;
@@ -418,7 +418,7 @@ class MnvPs9Scanner
         if ($this->moduleRoot === null) {
             return false;
         }
-        foreach (array('vendor/' . $vendorDir, 'vendor/' . $vendorDir . '/' . $vendorDir, 'lib/' . $vendorDir, 'libraries/' . $vendorDir) as $sub) {
+        foreach (['vendor/' . $vendorDir, 'vendor/' . $vendorDir . '/' . $vendorDir, 'lib/' . $vendorDir, 'libraries/' . $vendorDir] as $sub) {
             if (is_dir($this->moduleRoot . '/' . $sub)) {
                 return true;
             }
@@ -489,7 +489,7 @@ class MnvPs9Scanner
 
     /**
      * ...->controller->method(): the page controller reached through the context
-     * ($this->context->controller, Context::getContext()->controller), as module hooks
+     * ($this->context->controller or the static context getter), as module hooks
      * use it. It is a front or a back-office controller, so both trees are looked up.
      */
     protected function checkControllerCall($tokens, $i, $file, array $guards)
@@ -506,7 +506,7 @@ class MnvPs9Scanner
         if ($after === null || $tokens[$after] !== '(') {
             return;
         }
-        foreach (array('frontcontroller', 'admincontroller') as $tree) {
+        foreach (['frontcontroller', 'admincontroller'] as $tree) {
             if ($this->findRemovedMethod($tree, strtolower($tokens[$k][1])) !== null) {
                 $this->checkInheritedMethod($tree, $tokens[$k][1], $file, $tokens[$k][2], $guards, $tokens, null);
 
@@ -544,7 +544,7 @@ class MnvPs9Scanner
             if (isset($this->rules['methods'][$class][$method])) {
                 $m = $this->rules['methods'][$class][$method];
 
-                return array($this->displayClass($class) . '::' . $m[0], $m[1]);
+                return [$this->displayClass($class) . '::' . $m[0], $m[1]];
             }
             if (isset($this->rules['returnTypes'][$class][$method])) {
                 // Still exists in PrestaShop 9.
@@ -630,16 +630,16 @@ class MnvPs9Scanner
 
             return;
         }
-        $this->findings[$key] = array(
+        $this->findings[$key] = [
             'severity' => $severity,
             'code' => $code,
             'subject' => $subject,
             'file' => $rel,
-            'lines' => array((int) $line),
+            'lines' => [(int) $line],
             'count' => 1,
             'extra' => $extra,
             'library' => $library,
-        );
+        ];
     }
 
     /** Legacy core classes are declared FooCore and used as Foo. */
@@ -719,7 +719,7 @@ class MnvPs9Scanner
         if (!is_array($t)) {
             return false;
         }
-        $ids = array(T_STRING, T_NS_SEPARATOR);
+        $ids = [T_STRING, T_NS_SEPARATOR];
         if (defined('T_NAME_QUALIFIED')) {
             $ids[] = T_NAME_QUALIFIED;
             $ids[] = T_NAME_FULLY_QUALIFIED;
@@ -789,7 +789,7 @@ class MnvPs9Scanner
     {
         $n = count($tokens);
         for ($j = $i + 1; $j < $n; ++$j) {
-            if ($skipWhitespace && is_array($tokens[$j]) && in_array($tokens[$j][0], array(T_WHITESPACE, T_COMMENT, T_DOC_COMMENT), true)) {
+            if ($skipWhitespace && is_array($tokens[$j]) && in_array($tokens[$j][0], [T_WHITESPACE, T_COMMENT, T_DOC_COMMENT], true)) {
                 continue;
             }
 
@@ -802,7 +802,7 @@ class MnvPs9Scanner
     protected function prevId($tokens, $i)
     {
         for ($j = $i - 1; $j >= 0; --$j) {
-            if (is_array($tokens[$j]) && in_array($tokens[$j][0], array(T_WHITESPACE, T_COMMENT, T_DOC_COMMENT, T_ABSTRACT, T_FINAL, T_PUBLIC, T_PROTECTED, T_PRIVATE, T_STATIC), true)) {
+            if (is_array($tokens[$j]) && in_array($tokens[$j][0], [T_WHITESPACE, T_COMMENT, T_DOC_COMMENT, T_ABSTRACT, T_FINAL, T_PUBLIC, T_PROTECTED, T_PRIVATE, T_STATIC], true)) {
                 continue;
             }
 
@@ -854,7 +854,7 @@ class MnvPs9Scanner
     /** String literals passed to a call, including array('a', 'b') and ['a', 'b']. */
     protected function stringArgs($tokens, $open)
     {
-        $out = array();
+        $out = [];
         $level = 0;
         $n = count($tokens);
         for ($j = $open; $j < $n; ++$j) {

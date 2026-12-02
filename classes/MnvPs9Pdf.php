@@ -105,11 +105,11 @@ class MnvPs9Pdf
     protected function head()
     {
         $finished = (int) ($this->get($this->report, 'finishedAt', 0) / 1000);
-        $meta = array_filter(array(
+        $meta = array_filter([
             (string) $this->get($this->report, 'shop', ''),
             'PrestaShop ' . $this->get($this->report, 'ps', ''),
             $finished ? date('Y-m-d H:i', $finished) : '',
-        ));
+        ]);
 
         return '<p style="color:#5a4cab;font-size:8px;font-weight:bold;letter-spacing:1px;">MOONIVO</p>'
             . '<h1 style="color:' . self::NIGHT . ';font-size:18px;">' . $this->e($this->t('pdf_title')) . '</h1>'
@@ -120,7 +120,7 @@ class MnvPs9Pdf
     {
         $ps = (string) $this->get($this->report, 'ps', '');
         if ($this->on9) {
-            $title = $this->t('verdict_on9', array('version' => $ps));
+            $title = $this->t('verdict_on9', ['version' => $ps]);
             $text = $this->t($ready ? 'verdict_on9_ok_text' : 'verdict_on9_work_text');
         } else {
             $title = $this->t($ready ? 'verdict_ready' : 'verdict_work');
@@ -134,7 +134,7 @@ class MnvPs9Pdf
             . '<p style="color:' . self::SOFT . ';">' . $this->e($text) . '</p><p>' . $counts . '</p></td>';
         $level = '';
         if (!$this->on9) {
-            $colors = array('simple' => self::GREEN, 'medium' => self::AMBER, 'complex' => self::RED);
+            $colors = ['simple' => self::GREEN, 'medium' => self::AMBER, 'complex' => self::RED];
             $level = '<td width="38%" style="background-color:#f7f6fc;">'
                 . '<p style="color:' . self::SOFT . ';font-size:8px;font-weight:bold;">' . $this->e($this->upper($this->t('level'))) . '</p>'
                 . '<p style="color:' . $colors[$s['level']] . ';font-size:15px;font-weight:bold;">' . $this->e($this->t('level_' . $s['level'])) . '</p>'
@@ -184,17 +184,17 @@ class MnvPs9Pdf
     protected function server()
     {
         $rows = '';
-        foreach ((array) $this->get($this->get($this->report, 'env', array()), 'checks', array()) as $c) {
+        foreach ((array) $this->get($this->get($this->report, 'env', []), 'checks', []) as $c) {
             $id = (string) $c[0];
             $status = (string) $c[1];
             $current = (string) $c[2];
             $needed = isset($c[3]) ? (string) $c[3] : '';
             $detail = '';
             if ($id === 'extensions') {
-                $detail = $status === 'ok' ? '' : $this->t('env_extensions_missing', array('value' => $current));
+                $detail = $status === 'ok' ? '' : $this->t('env_extensions_missing', ['value' => $current]);
             } elseif ($current !== '') {
-                $detail = $this->t('current', array('value' => $current))
-                    . ($status !== 'ok' && $needed !== '' ? ' · ' . $this->t('required', array('value' => $needed)) : '');
+                $detail = $this->t('current', ['value' => $current])
+                    . ($status !== 'ok' && $needed !== '' ? ' · ' . $this->t('required', ['value' => $needed]) : '');
             }
             $help = $status !== 'ok' && isset($this->texts['env_' . $id . '_help']) ? $this->t('env_' . $id . '_help') : '';
             $rows .= '<tr><td width="4%">' . $this->dot($status) . '</td><td width="96%"><b>' . $this->e($this->t('env_' . $id)) . '</b>'
@@ -208,8 +208,8 @@ class MnvPs9Pdf
 
     protected function modules()
     {
-        $order = array('error' => 0, 'warning' => 1, 'missing' => 2, 'prestashop' => 3, 'ok' => 4, 'native' => 5);
-        $modules = (array) $this->get($this->report, 'modules', array());
+        $order = ['error' => 0, 'warning' => 1, 'missing' => 2, 'prestashop' => 3, 'ok' => 4, 'native' => 5];
+        $modules = (array) $this->get($this->report, 'modules', []);
         $self = $this;
         usort($modules, function ($a, $b) use ($order, $self) {
             $d = $order[$self->moduleStatus($a)] - $order[$self->moduleStatus($b)];
@@ -218,7 +218,7 @@ class MnvPs9Pdf
         });
 
         $html = $this->section($this->t('sec_modules'), count($modules));
-        $natives = array();
+        $natives = [];
         foreach ($modules as $m) {
             $status = $this->moduleStatus($m);
             if ($status === 'native') {
@@ -234,7 +234,7 @@ class MnvPs9Pdf
         }
         if ($natives) {
             $html .= '<table cellpadding="3"><tr><td width="4%">' . $this->dot('native') . '</td><td width="96%"><b>'
-                . $this->e($this->t('native_group', array('n' => count($natives)))) . '</b> <span style="color:' . self::SOFT . ';">'
+                . $this->e($this->t('native_group', ['n' => count($natives)])) . '</b> <span style="color:' . self::SOFT . ';">'
                 . $this->e($this->statusLabel('native')) . '</span><br><span style="color:' . self::SOFT . ';font-size:7.5px;">'
                 . $this->e(implode(', ', $natives)) . '</span></td></tr></table>';
         }
@@ -245,18 +245,18 @@ class MnvPs9Pdf
     protected function theme()
     {
         $html = $this->section($this->t('sec_theme'));
-        foreach ((array) $this->get($this->report, 'themes', array()) as $th) {
-            $lines = array();
+        foreach ((array) $this->get($this->report, 'themes', []) as $th) {
+            $lines = [];
             if (!empty($th['native'])) {
                 $lines[] = $this->t($this->on9 ? 'theme_native_9' : 'theme_native_upgrade');
             } else {
-                $lines[] = !empty($th['parent']) ? $this->t('theme_child', array('parent' => $th['parent'])) : $this->t('theme_custom');
+                $lines[] = !empty($th['parent']) ? $this->t('theme_child', ['parent' => $th['parent']]) : $this->t('theme_custom');
             }
             if (!empty($th['from']) || !empty($th['to'])) {
-                $lines[] = $this->t('theme_compat', array(
+                $lines[] = $this->t('theme_compat', [
                     'from' => !empty($th['from']) ? $th['from'] : '?',
                     'to' => !empty($th['to']) ? $th['to'] : '?',
-                ));
+                ]);
             }
             $findings = $this->findingsOf($th);
             $status = !empty($th['native']) ? 'native' : $this->statusOf($findings);
@@ -271,19 +271,19 @@ class MnvPs9Pdf
 
     protected function overrides()
     {
-        $ov = (array) $this->get($this->report, 'overrides', array());
-        $files = (array) $this->get($ov, 'files', array());
+        $ov = (array) $this->get($this->report, 'overrides', []);
+        $files = (array) $this->get($ov, 'files', []);
         $html = $this->section($this->t('sec_overrides'), $files ? count($files) : null);
         if (!$files) {
             return $html . '<p style="color:' . self::SOFT . ';">' . $this->e($this->t('no_overrides')) . '</p>';
         }
-        $list = array();
+        $list = [];
         foreach ($files as $f) {
             $list[] = 'override/' . $f;
         }
 
         return $html . '<p style="color:' . self::SOFT . ';">' . $this->e($this->t('override_note')) . '</p>'
-            . '<p style="font-family:courier;font-size:8px;color:' . self::SOFT . ';">' . implode('<br>', array_map(array($this, 'e'), $list)) . '</p>'
+            . '<p style="font-family:courier;font-size:8px;color:' . self::SOFT . ';">' . implode('<br>', array_map([$this, 'e'], $list)) . '</p>'
             . $this->findings($this->findingsOf($ov));
     }
 
@@ -302,14 +302,14 @@ class MnvPs9Pdf
         });
         $rows = '';
         foreach ($findings as $f) {
-            $text = $this->t('f_' . $f['code'], array('subject' => $f['subject'], 'extra' => isset($f['extra']) ? $f['extra'] : ''));
-            $lines = isset($f['lines']) ? (array) $f['lines'] : array();
+            $text = $this->t('f_' . $f['code'], ['subject' => $f['subject'], 'extra' => isset($f['extra']) ? $f['extra'] : '']);
+            $lines = isset($f['lines']) ? (array) $f['lines'] : [];
             $where = $f['file'] . ($lines ? ' · ' . $this->t('line') . ' ' . implode(', ', $lines)
                 . (isset($f['count']) && $f['count'] > count($lines) ? '…' : '') : '');
             $note = '';
             if (!empty($f['library'])) {
                 $note = ' · ' . $this->t('library_note');
-            } elseif ($f['severity'] === 'warning' && !in_array($f['code'], array('compliancy', 'tplvar', 'removed_service', 'admin_silent'), true)) {
+            } elseif ($f['severity'] === 'warning' && !in_array($f['code'], ['compliancy', 'tplvar', 'removed_service', 'admin_silent'], true)) {
                 $note = ' · ' . $this->t('f_guarded');
             }
             $bg = $f['severity'] === 'error' ? '#fdf0f0' : '#fdf6e6';
@@ -336,9 +336,9 @@ class MnvPs9Pdf
         if (strpos($ps, '1.7') === 0) {
             $points += 2;
         } elseif (strpos($ps, '8.0') === 0 || strpos($ps, '8.1') === 0) {
-            $points += 1;
+            ++$points;
         }
-        foreach ((array) $this->get($this->get($this->report, 'env', array()), 'checks', array()) as $c) {
+        foreach ((array) $this->get($this->get($this->report, 'env', []), 'checks', []) as $c) {
             if ($c[1] === 'error') {
                 ++$errors;
                 $points += $c[0] === 'asm' ? 2 : 1;
@@ -346,14 +346,14 @@ class MnvPs9Pdf
                 ++$warnings;
             }
         }
-        foreach ((array) $this->get($this->report, 'modules', array()) as $m) {
+        foreach ((array) $this->get($this->report, 'modules', []) as $m) {
             $c = $this->counts($this->findingsOf($m));
             $errors += $c['error'];
             $warnings += $c['warning'];
             $points += $c['error'] ? 1 : 0;
         }
-        $ov = (array) $this->get($this->report, 'overrides', array());
-        $files = (array) $this->get($ov, 'files', array());
+        $ov = (array) $this->get($this->report, 'overrides', []);
+        $files = (array) $this->get($ov, 'files', []);
         if ($files) {
             $points += 1 + (int) floor(count($files) / 5);
             $c = $this->counts($this->findingsOf($ov));
@@ -361,7 +361,7 @@ class MnvPs9Pdf
             $warnings += $c['warning'];
             $points += $c['error'] ? 1 : 0;
         }
-        foreach ((array) $this->get($this->report, 'themes', array()) as $th) {
+        foreach ((array) $this->get($this->report, 'themes', []) as $th) {
             if (!empty($th['native'])) {
                 continue;
             }
@@ -372,11 +372,11 @@ class MnvPs9Pdf
             $points += $c['error'] ? 1 : 0;
         }
 
-        return array(
+        return [
             'errors' => $errors,
             'warnings' => $warnings,
             'level' => $points <= 2 ? 'simple' : ($points <= 6 ? 'medium' : 'complex'),
-        );
+        ];
     }
 
     /**
@@ -387,7 +387,7 @@ class MnvPs9Pdf
     public function moduleStatus(array $m)
     {
         $kind = isset($m['kind']) ? $m['kind'] : '';
-        if (in_array($kind, array('native', 'prestashop', 'missing'), true)) {
+        if (in_array($kind, ['native', 'prestashop', 'missing'], true)) {
             return $kind;
         }
 
@@ -403,7 +403,7 @@ class MnvPs9Pdf
 
     protected function counts(array $findings)
     {
-        $c = array('error' => 0, 'warning' => 0);
+        $c = ['error' => 0, 'warning' => 0];
         foreach ($findings as $f) {
             if (isset($f['severity'], $c[$f['severity']])) {
                 ++$c[$f['severity']];
@@ -415,9 +415,9 @@ class MnvPs9Pdf
 
     protected function findingsOf($item)
     {
-        $result = $this->get((array) $item, 'result', array());
+        $result = $this->get((array) $item, 'result', []);
 
-        return (array) $this->get((array) $result, 'findings', array());
+        return (array) $this->get((array) $result, 'findings', []);
     }
 
     // ---- Helpers ----------------------------------------------------------
@@ -433,7 +433,7 @@ class MnvPs9Pdf
 
     protected function color($status)
     {
-        $map = array('error' => self::RED, 'warning' => self::AMBER, 'ok' => self::GREEN, 'native' => self::BLUE, 'prestashop' => self::BLUE);
+        $map = ['error' => self::RED, 'warning' => self::AMBER, 'ok' => self::GREEN, 'native' => self::BLUE, 'prestashop' => self::BLUE];
 
         return isset($map[$status]) ? $map[$status] : '#999999';
     }
@@ -452,7 +452,7 @@ class MnvPs9Pdf
     /**
      * A text with its {placeholders} filled.
      */
-    protected function t($key, array $vars = array())
+    protected function t($key, array $vars = [])
     {
         $text = isset($this->texts[$key]) ? (string) $this->texts[$key] : $key;
         foreach ($vars as $k => $v) {
@@ -477,4 +477,3 @@ class MnvPs9Pdf
         return is_array($array) && array_key_exists($key, $array) && $array[$key] !== null ? $array[$key] : $default;
     }
 }
-

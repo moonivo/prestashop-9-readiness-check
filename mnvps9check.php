@@ -35,7 +35,10 @@ require_once dirname(__FILE__) . '/classes/MnvPs9Inventory.php';
  */
 class Mnvps9check extends Module
 {
-    /** Where the "get it done" offer leads (moonivo.com, fixed-price upgrade); Lithuanian has its own page. */
+    /**
+     * Where the "get it done" offer leads (moonivo.com, fixed-price upgrade); Lithuanian has its own page.
+     * An empty address hides that offer in the report.
+     */
     const OFFER_URL = 'https://moonivo.com/prestashop-9-upgrade';
     const OFFER_URL_LT = 'https://moonivo.com/lt/prestashop-9-atnaujinimas';
 
@@ -50,11 +53,11 @@ class Mnvps9check extends Module
     {
         $this->name = 'mnvps9check';
         $this->tab = 'administration';
-        $this->version = '1.1.3';
+        $this->version = '1.1.4';
         $this->author = 'Moonivo';
         $this->need_instance = 0;
         $this->bootstrap = true;
-        $this->ps_versions_compliancy = array('min' => '1.7.0.0', 'max' => _PS_VERSION_);
+        $this->ps_versions_compliancy = ['min' => '1.7.0.0', 'max' => _PS_VERSION_];
 
         parent::__construct();
 
@@ -84,11 +87,11 @@ class Mnvps9check extends Module
             return true;
         }
         $tab = new Tab();
-        $tab->active = 1;
+        $tab->active = true;
         $tab->class_name = self::TAB;
         $tab->module = $this->name;
         $tab->id_parent = (int) $this->tabId('AdminAdvancedParameters');
-        $names = array(
+        $names = [
             'lt' => 'PrestaShop 9 patikra',
             'fr' => 'Diagnostic PrestaShop 9',
             'es' => 'Diagnóstico PrestaShop 9',
@@ -96,8 +99,8 @@ class Mnvps9check extends Module
             'de' => 'PrestaShop 9 Prüfung',
             'nl' => 'PrestaShop 9 check',
             'pl' => 'Sprawdzenie PrestaShop 9',
-        );
-        $tab->name = array();
+        ];
+        $tab->name = [];
         foreach (Language::getLanguages(false) as $lang) {
             $tab->name[$lang['id_lang']] = isset($names[$lang['iso_code']]) ? $names[$lang['iso_code']] : 'PrestaShop 9 check';
         }
@@ -146,7 +149,7 @@ class Mnvps9check extends Module
             $this->pdf();
         }
 
-        $this->context->smarty->assign(array(
+        $this->context->smarty->assign([
             'mnv_ajax_url' => $pageUrl . '&mnv_ajax=1',
             'mnv_texts' => json_encode($this->texts()),
             'mnv_last' => $this->lastReport(),
@@ -157,7 +160,7 @@ class Mnvps9check extends Module
             'mnv_shop' => Configuration::get('PS_SHOP_NAME'),
             'mnv_css' => $this->_path . 'views/css/admin.css?v=' . $this->version,
             'mnv_js' => $this->_path . 'views/js/admin.js?v=' . $this->version,
-        ));
+        ]);
 
         return $this->display(__FILE__, 'views/templates/admin/report.tpl');
     }
@@ -212,7 +215,7 @@ class Mnvps9check extends Module
         }
         $step = (string) Tools::getValue('step');
         $rules = $this->rules();
-        $out = array('ok' => true);
+        $out = ['ok' => true];
 
         if ($step === 'env') {
             $env = new MnvPs9Environment(Db::getInstance());
@@ -230,7 +233,7 @@ class Mnvps9check extends Module
                 @file_put_contents($this->reportFile(), $report);
             }
         } else {
-            $out = array('ok' => false);
+            $out = ['ok' => false];
         }
 
         header('Content-Type: application/json; charset=utf-8');
@@ -249,17 +252,17 @@ class Mnvps9check extends Module
     {
         $scanner = new MnvPs9Scanner($rules, $this->php8());
         $inventory = new MnvPs9Inventory(Db::getInstance(), $rules);
-        $findings = array();
+        $findings = [];
         $files = 0;
 
         if ($type === 'module') {
             // Names come from the module table; still, only a plain directory name is accepted.
             if (!preg_match('/^[a-zA-Z0-9_-]+$/', $name) || !is_dir(_PS_MODULE_DIR_ . $name)) {
-                return array('missing' => true);
+                return ['missing' => true];
             }
             $dir = _PS_MODULE_DIR_ . $name;
             $scanner->setModuleRoot($dir);
-            list($findings, $files) = $scanner->scanDirectory($dir, $dir, array('node_modules', 'tests', 'test'));
+            list($findings, $files) = $scanner->scanDirectory($dir, $dir, ['node_modules', 'tests', 'test']);
             $module = null;
             foreach ($inventory->modules() as $row) {
                 if ($row['name'] === $name) {
@@ -270,17 +273,17 @@ class Mnvps9check extends Module
             $findings = array_merge(array_values($findings), $inventory->extraFindings($dir, 'module', $module));
         } elseif ($type === 'theme') {
             if (!preg_match('/^[a-zA-Z0-9_.-]+$/', $name) || !is_dir(_PS_ALL_THEMES_DIR_ . $name)) {
-                return array('missing' => true);
+                return ['missing' => true];
             }
             $dir = _PS_ALL_THEMES_DIR_ . $name;
-            list($findings, $files) = $scanner->scanDirectory($dir, $dir, array('node_modules', '_dev'));
+            list($findings, $files) = $scanner->scanDirectory($dir, $dir, ['node_modules', '_dev']);
             $findings = array_merge(array_values($findings), $inventory->extraFindings($dir, 'theme'));
         } elseif ($type === 'overrides') {
             $dir = rtrim(_PS_OVERRIDE_DIR_, '/\\');
             list($findings, $files) = $scanner->scanDirectory($dir, $dir);
         }
 
-        return array('findings' => array_values($findings), 'files' => $files);
+        return ['findings' => array_values($findings), 'files' => $files];
     }
 
     protected function rules()
@@ -306,7 +309,7 @@ class Mnvps9check extends Module
         }
         $data = json_decode((string) @file_get_contents($file));
 
-        // Re-encoded: json_encode escapes "/", so nothing in it can close the <script> tag.
+        // Re-encoded, so the page gets clean JSON (it is escaped again in the template).
         return $data !== null ? json_encode($data) : 'null';
     }
 
@@ -316,7 +319,7 @@ class Mnvps9check extends Module
      */
     protected function texts()
     {
-        return array(
+        return [
             'run' => $this->l('Check my store'),
             'rerun' => $this->l('Check again'),
             'running' => $this->l('Checking…'),
@@ -431,6 +434,6 @@ class Mnvps9check extends Module
             'care_ok_text' => $this->l('To keep it that way, Moonivo checks and maintains PrestaShop stores and builds the modules they need.'),
             'care_ok_button' => $this->l('See plans and prices'),
             'privacy' => $this->l('This check runs in your store only. Nothing is sent anywhere.'),
-        );
+        ];
     }
 }

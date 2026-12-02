@@ -38,7 +38,9 @@ class AdminMnvPs9CheckController extends ModuleAdminController
     public function initContent()
     {
         parent::initContent();
-        $this->content .= $this->module->renderReport($this->context->link->getAdminLink('AdminMnvPs9Check', true));
+        /** @var Mnvps9check $module */
+        $module = $this->module;
+        $this->content .= $module->renderReport($this->context->link->getAdminLink('AdminMnvPs9Check', true));
         $this->context->smarty->assign('content', $this->content);
     }
 }

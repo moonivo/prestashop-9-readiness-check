@@ -26,8 +26,8 @@ if (!defined('_PS_VERSION_')) {
  * PHP functions that no longer exist on PHP 8.1 (the minimum for PrestaShop 9), with the
  * PHP version that removed them. Calls to them are fatal errors.
  */
-return array(
-    'functions' => array(
+return [
+    'functions' => [
         'create_function' => '8.0',
         'each' => '8.0',
         'money_format' => '8.0',
@@ -80,5 +80,5 @@ return array(
         'mcrypt_module_open' => '7.2',
         'mcrypt_generic' => '7.2',
         'mdecrypt_generic' => '7.2',
-    ),
-);
+    ],
+];

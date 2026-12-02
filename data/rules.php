@@ -26,4257 +26,4257 @@ if (!defined('_PS_VERSION_')) {
     exit;
 }
 
-return array(
+return [
     'generated' => '2026-11-05',
     'compared' => '1.7.8.11 + 8.2.8 -> 9.0.0 / 9.2.0',
-    'classes' => array(
-        'adminattributegeneratorcontroller' => array(
+    'classes' => [
+        'adminattributegeneratorcontroller' => [
             'AdminAttributeGeneratorController',
             '8.0',
-        ),
-        'adminattributesgroupscontroller' => array(
+        ],
+        'adminattributesgroupscontroller' => [
             'AdminAttributesGroupsController',
             '9.0',
-        ),
-        'admincartscontroller' => array(
+        ],
+        'admincartscontroller' => [
             'AdminCartsController',
             '9.0',
-        ),
-        'adminfeaturescontroller' => array(
+        ],
+        'adminfeaturescontroller' => [
             'AdminFeaturesController',
             '9.0',
-        ),
-        'admingenderscontroller' => array(
+        ],
+        'admingenderscontroller' => [
             'AdminGendersController',
             '9.0',
-        ),
-        'adminimagescontroller' => array(
+        ],
+        'adminimagescontroller' => [
             'AdminImagesController',
             '9.0',
-        ),
-        'adminlegacylayoutcontroller' => array(
+        ],
+        'adminlegacylayoutcontroller' => [
             'AdminLegacyLayoutController',
             '9.0',
-        ),
-        'adminlogincontroller' => array(
+        ],
+        'adminlogincontroller' => [
             'AdminLoginController',
             '9.0',
-        ),
-        'adminmodulescontroller' => array(
+        ],
+        'adminmodulescontroller' => [
             'AdminModulesController',
             '9.0',
-        ),
-        'adminpatternscontroller' => array(
+        ],
+        'adminpatternscontroller' => [
             'AdminPatternsController',
             '8.0',
-        ),
-        'adminproductscontroller' => array(
+        ],
+        'adminproductscontroller' => [
             'AdminProductsController',
             '9.0',
-        ),
-        'adminreferrerscontroller' => array(
+        ],
+        'adminreferrerscontroller' => [
             'AdminReferrersController',
             '8.0',
-        ),
-        'adminrequestsqlcontroller' => array(
+        ],
+        'adminrequestsqlcontroller' => [
             'AdminRequestSqlController',
             '9.0',
-        ),
-        'adminsearchenginescontroller' => array(
+        ],
+        'adminsearchenginescontroller' => [
             'AdminSearchEnginesController',
             '8.0',
-        ),
-        'adminstatescontroller' => array(
+        ],
+        'adminstatescontroller' => [
             'AdminStatesController',
             '9.0',
-        ),
-        'adminstatusescontroller' => array(
+        ],
+        'adminstatusescontroller' => [
             'AdminStatusesController',
             '9.0',
-        ),
-        'adminsupplierscontroller' => array(
+        ],
+        'adminsupplierscontroller' => [
             'AdminSuppliersController',
             '9.0',
-        ),
-        'attribute' => array(
+        ],
+        'attribute' => [
             'Attribute',
             '8.0',
-        ),
-        'fileuploader' => array(
+        ],
+        'fileuploader' => [
             'FileUploader',
             '9.0',
-        ),
-        'orderdiscount' => array(
+        ],
+        'orderdiscount' => [
             'OrderDiscount',
             '8.0',
-        ),
-        'prestashopautoload' => array(
+        ],
+        'prestashopautoload' => [
             'PrestaShopAutoload',
             '9.0',
-        ),
-        'prestashopbundle\\api\\api' => array(
+        ],
+        'prestashopbundle\\api\\api' => [
             'PrestaShopBundle\\Api\\Api',
             '9.0',
-        ),
-        'prestashopbundle\\api\\resource\\hookstatus' => array(
+        ],
+        'prestashopbundle\\api\\resource\\hookstatus' => [
             'PrestaShopBundle\\Api\\Resource\\HookStatus',
             '9.0',
-        ),
-        'prestashopbundle\\api\\stateprovider\\hookstatusprovider' => array(
+        ],
+        'prestashopbundle\\api\\stateprovider\\hookstatusprovider' => [
             'PrestaShopBundle\\Api\\StateProvider\\HookStatusProvider',
             '9.0',
-        ),
-        'prestashopbundle\\bridge\\admincontroller\\controllerconfiguration' => array(
+        ],
+        'prestashopbundle\\bridge\\admincontroller\\controllerconfiguration' => [
             'PrestaShopBundle\\Bridge\\AdminController\\ControllerConfiguration',
             '9.0',
-        ),
-        'prestashopbundle\\bridge\\admincontroller\\controllerconfigurationfactory' => array(
+        ],
+        'prestashopbundle\\bridge\\admincontroller\\controllerconfigurationfactory' => [
             'PrestaShopBundle\\Bridge\\AdminController\\ControllerConfigurationFactory',
             '9.0',
-        ),
-        'prestashopbundle\\bridge\\admincontroller\\frameworkbridgecontrollerinterface' => array(
+        ],
+        'prestashopbundle\\bridge\\admincontroller\\frameworkbridgecontrollerinterface' => [
             'PrestaShopBundle\\Bridge\\AdminController\\FrameworkBridgeControllerInterface',
             '9.0',
-        ),
-        'prestashopbundle\\bridge\\admincontroller\\frameworkbridgecontrollerlisttrait' => array(
+        ],
+        'prestashopbundle\\bridge\\admincontroller\\frameworkbridgecontrollerlisttrait' => [
             'PrestaShopBundle\\Bridge\\AdminController\\FrameworkBridgeControllerListTrait',
             '9.0',
-        ),
-        'prestashopbundle\\bridge\\admincontroller\\frameworkbridgecontrollertrait' => array(
+        ],
+        'prestashopbundle\\bridge\\admincontroller\\frameworkbridgecontrollertrait' => [
             'PrestaShopBundle\\Bridge\\AdminController\\FrameworkBridgeControllerTrait',
             '9.0',
-        ),
-        'prestashopbundle\\bridge\\admincontroller\\legacycontrollerbridge' => array(
+        ],
+        'prestashopbundle\\bridge\\admincontroller\\legacycontrollerbridge' => [
             'PrestaShopBundle\\Bridge\\AdminController\\LegacyControllerBridge',
             '9.0',
-        ),
-        'prestashopbundle\\bridge\\admincontroller\\legacycontrollerbridgefactory' => array(
+        ],
+        'prestashopbundle\\bridge\\admincontroller\\legacycontrollerbridgefactory' => [
             'PrestaShopBundle\\Bridge\\AdminController\\LegacyControllerBridgeFactory',
             '9.0',
-        ),
-        'prestashopbundle\\bridge\\admincontroller\\legacycontrollerbridgeinterface' => array(
+        ],
+        'prestashopbundle\\bridge\\admincontroller\\legacycontrollerbridgeinterface' => [
             'PrestaShopBundle\\Bridge\\AdminController\\LegacyControllerBridgeInterface',
             '9.0',
-        ),
-        'prestashopbundle\\bridge\\admincontroller\\listener\\initframeworkbridgecontrollerlistener' => array(
+        ],
+        'prestashopbundle\\bridge\\admincontroller\\listener\\initframeworkbridgecontrollerlistener' => [
             'PrestaShopBundle\\Bridge\\AdminController\\Listener\\InitFrameworkBridgeControllerListener',
             '9.0',
-        ),
-        'prestashopbundle\\bridge\\exception\\bridgeexception' => array(
+        ],
+        'prestashopbundle\\bridge\\exception\\bridgeexception' => [
             'PrestaShopBundle\\Bridge\\Exception\\BridgeException',
             '9.0',
-        ),
-        'prestashopbundle\\bridge\\exception\\failedtofetchlistrecordsexception' => array(
+        ],
+        'prestashopbundle\\bridge\\exception\\failedtofetchlistrecordsexception' => [
             'PrestaShopBundle\\Bridge\\Exception\\FailedToFetchListRecordsException',
             '9.0',
-        ),
-        'prestashopbundle\\bridge\\helper\\listing\\filterprefix' => array(
+        ],
+        'prestashopbundle\\bridge\\helper\\listing\\filterprefix' => [
             'PrestaShopBundle\\Bridge\\Helper\\Listing\\FilterPrefix',
             '9.0',
-        ),
-        'prestashopbundle\\bridge\\helper\\listing\\filtersprocessor' => array(
+        ],
+        'prestashopbundle\\bridge\\helper\\listing\\filtersprocessor' => [
             'PrestaShopBundle\\Bridge\\Helper\\Listing\\FiltersProcessor',
             '9.0',
-        ),
-        'prestashopbundle\\bridge\\helper\\listing\\helperbridge\\featurehelperlistbridge' => array(
+        ],
+        'prestashopbundle\\bridge\\helper\\listing\\helperbridge\\featurehelperlistbridge' => [
             'PrestaShopBundle\\Bridge\\Helper\\Listing\\HelperBridge\\FeatureHelperListBridge',
             '9.0',
-        ),
-        'prestashopbundle\\bridge\\helper\\listing\\helperbridge\\helperlistbridge' => array(
+        ],
+        'prestashopbundle\\bridge\\helper\\listing\\helperbridge\\helperlistbridge' => [
             'PrestaShopBundle\\Bridge\\Helper\\Listing\\HelperBridge\\HelperListBridge',
             '9.0',
-        ),
-        'prestashopbundle\\bridge\\helper\\listing\\helperlistconfiguration' => array(
+        ],
+        'prestashopbundle\\bridge\\helper\\listing\\helperlistconfiguration' => [
             'PrestaShopBundle\\Bridge\\Helper\\Listing\\HelperListConfiguration',
             '9.0',
-        ),
-        'prestashopbundle\\bridge\\helper\\listing\\helperlistconfigurationfactory' => array(
+        ],
+        'prestashopbundle\\bridge\\helper\\listing\\helperlistconfigurationfactory' => [
             'PrestaShopBundle\\Bridge\\Helper\\Listing\\HelperListConfigurationFactory',
             '9.0',
-        ),
-        'prestashopbundle\\bridge\\smarty\\breadcrumbsandtitleconfigurator' => array(
+        ],
+        'prestashopbundle\\bridge\\smarty\\breadcrumbsandtitleconfigurator' => [
             'PrestaShopBundle\\Bridge\\Smarty\\BreadcrumbsAndTitleConfigurator',
             '9.0',
-        ),
-        'prestashopbundle\\bridge\\smarty\\configuratorinterface' => array(
+        ],
+        'prestashopbundle\\bridge\\smarty\\configuratorinterface' => [
             'PrestaShopBundle\\Bridge\\Smarty\\ConfiguratorInterface',
             '9.0',
-        ),
-        'prestashopbundle\\bridge\\smarty\\footerconfigurator' => array(
+        ],
+        'prestashopbundle\\bridge\\smarty\\footerconfigurator' => [
             'PrestaShopBundle\\Bridge\\Smarty\\FooterConfigurator',
             '9.0',
-        ),
-        'prestashopbundle\\bridge\\smarty\\frameworkcontrollersmartytrait' => array(
+        ],
+        'prestashopbundle\\bridge\\smarty\\frameworkcontrollersmartytrait' => [
             'PrestaShopBundle\\Bridge\\Smarty\\FrameworkControllerSmartyTrait',
             '9.0',
-        ),
-        'prestashopbundle\\bridge\\smarty\\headerconfigurator' => array(
+        ],
+        'prestashopbundle\\bridge\\smarty\\headerconfigurator' => [
             'PrestaShopBundle\\Bridge\\Smarty\\HeaderConfigurator',
             '9.0',
-        ),
-        'prestashopbundle\\bridge\\smarty\\modalconfigurator' => array(
+        ],
+        'prestashopbundle\\bridge\\smarty\\modalconfigurator' => [
             'PrestaShopBundle\\Bridge\\Smarty\\ModalConfigurator',
             '9.0',
-        ),
-        'prestashopbundle\\bridge\\smarty\\notificationsconfigurator' => array(
+        ],
+        'prestashopbundle\\bridge\\smarty\\notificationsconfigurator' => [
             'PrestaShopBundle\\Bridge\\Smarty\\NotificationsConfigurator',
             '9.0',
-        ),
-        'prestashopbundle\\bridge\\smarty\\smartybridge' => array(
+        ],
+        'prestashopbundle\\bridge\\smarty\\smartybridge' => [
             'PrestaShopBundle\\Bridge\\Smarty\\SmartyBridge',
             '9.0',
-        ),
-        'prestashopbundle\\bridge\\smarty\\toolbarflagsconfigurator' => array(
+        ],
+        'prestashopbundle\\bridge\\smarty\\toolbarflagsconfigurator' => [
             'PrestaShopBundle\\Bridge\\Smarty\\ToolbarFlagsConfigurator',
             '9.0',
-        ),
-        'prestashopbundle\\cache\\factory\\cachesubscriberfactory' => array(
+        ],
+        'prestashopbundle\\cache\\factory\\cachesubscriberfactory' => [
             'PrestaShopBundle\\Cache\\Factory\\CacheSubscriberFactory',
             '8.0',
-        ),
-        'prestashopbundle\\cache\\moduletemplatecachewarmer' => array(
+        ],
+        'prestashopbundle\\cache\\moduletemplatecachewarmer' => [
             'PrestaShopBundle\\Cache\\ModuleTemplateCacheWarmer',
             '8.0',
-        ),
-        'prestashopbundle\\command\\securityannotationlintercommand' => array(
+        ],
+        'prestashopbundle\\command\\securityannotationlintercommand' => [
             'PrestaShopBundle\\Command\\SecurityAnnotationLinterCommand',
             '9.0',
-        ),
-        'prestashopbundle\\controller\\admin\\addonscontroller' => array(
+        ],
+        'prestashopbundle\\controller\\admin\\addonscontroller' => [
             'PrestaShopBundle\\Controller\\Admin\\AddonsController',
             '8.0',
-        ),
-        'prestashopbundle\\controller\\admin\\attachementproductcontroller' => array(
+        ],
+        'prestashopbundle\\controller\\admin\\attachementproductcontroller' => [
             'PrestaShopBundle\\Controller\\Admin\\AttachementProductController',
             '9.0',
-        ),
-        'prestashopbundle\\controller\\admin\\attributecontroller' => array(
+        ],
+        'prestashopbundle\\controller\\admin\\attributecontroller' => [
             'PrestaShopBundle\\Controller\\Admin\\AttributeController',
             '9.0',
-        ),
-        'prestashopbundle\\controller\\admin\\categorycontroller' => array(
+        ],
+        'prestashopbundle\\controller\\admin\\categorycontroller' => [
             'PrestaShopBundle\\Controller\\Admin\\CategoryController',
             '9.0',
-        ),
-        'prestashopbundle\\controller\\admin\\combinationcontroller' => array(
+        ],
+        'prestashopbundle\\controller\\admin\\combinationcontroller' => [
             'PrestaShopBundle\\Controller\\Admin\\CombinationController',
             '9.0',
-        ),
-        'prestashopbundle\\controller\\admin\\configure\\advancedparameters\\authorizationserver\\apiaccesscontroller' => array(
+        ],
+        'prestashopbundle\\controller\\admin\\configure\\advancedparameters\\authorizationserver\\apiaccesscontroller' => [
             'PrestaShopBundle\\Controller\\Admin\\Configure\\AdvancedParameters\\AuthorizationServer\\ApiAccessController',
             '9.0',
-        ),
-        'prestashopbundle\\controller\\admin\\configure\\advancedparameters\\authorizationserver\\applicationcontroller' => array(
+        ],
+        'prestashopbundle\\controller\\admin\\configure\\advancedparameters\\authorizationserver\\applicationcontroller' => [
             'PrestaShopBundle\\Controller\\Admin\\Configure\\AdvancedParameters\\AuthorizationServer\\ApplicationController',
             '9.0',
-        ),
-        'prestashopbundle\\controller\\admin\\featurecontroller' => array(
+        ],
+        'prestashopbundle\\controller\\admin\\featurecontroller' => [
             'PrestaShopBundle\\Controller\\Admin\\FeatureController',
             '9.0',
-        ),
-        'prestashopbundle\\controller\\admin\\improve\\design\\themecatalogcontroller' => array(
+        ],
+        'prestashopbundle\\controller\\admin\\improve\\design\\themecatalogcontroller' => [
             'PrestaShopBundle\\Controller\\Admin\\Improve\\Design\\ThemeCatalogController',
             '8.0',
-        ),
-        'prestashopbundle\\controller\\admin\\improve\\modules\\addonsstorecontroller' => array(
+        ],
+        'prestashopbundle\\controller\\admin\\improve\\modules\\addonsstorecontroller' => [
             'PrestaShopBundle\\Controller\\Admin\\Improve\\Modules\\AddonsStoreController',
             '8.0',
-        ),
-        'prestashopbundle\\controller\\admin\\improve\\shipping\\carrierscontroller' => array(
+        ],
+        'prestashopbundle\\controller\\admin\\improve\\shipping\\carrierscontroller' => [
             'PrestaShopBundle\\Controller\\Admin\\Improve\\Shipping\\CarriersController',
             '9.0',
-        ),
-        'prestashopbundle\\controller\\admin\\multistorecontroller' => array(
+        ],
+        'prestashopbundle\\controller\\admin\\multistorecontroller' => [
             'PrestaShopBundle\\Controller\\Admin\\MultistoreController',
             '9.0',
-        ),
-        'prestashopbundle\\controller\\admin\\productcontroller' => array(
+        ],
+        'prestashopbundle\\controller\\admin\\productcontroller' => [
             'PrestaShopBundle\\Controller\\Admin\\ProductController',
             '9.0',
-        ),
-        'prestashopbundle\\controller\\admin\\productimagecontroller' => array(
+        ],
+        'prestashopbundle\\controller\\admin\\productimagecontroller' => [
             'PrestaShopBundle\\Controller\\Admin\\ProductImageController',
             '9.0',
-        ),
-        'prestashopbundle\\controller\\admin\\sell\\order\\actionsbarbutton' => array(
+        ],
+        'prestashopbundle\\controller\\admin\\sell\\order\\actionsbarbutton' => [
             'PrestaShopBundle\\Controller\\Admin\\Sell\\Order\\ActionsBarButton',
             '9.0',
-        ),
-        'prestashopbundle\\controller\\admin\\sell\\order\\actionsbarbuttoninterface' => array(
+        ],
+        'prestashopbundle\\controller\\admin\\sell\\order\\actionsbarbuttoninterface' => [
             'PrestaShopBundle\\Controller\\Admin\\Sell\\Order\\ActionsBarButtonInterface',
             '9.0',
-        ),
-        'prestashopbundle\\controller\\admin\\sell\\order\\actionsbarbuttonscollection' => array(
+        ],
+        'prestashopbundle\\controller\\admin\\sell\\order\\actionsbarbuttonscollection' => [
             'PrestaShopBundle\\Controller\\Admin\\Sell\\Order\\ActionsBarButtonsCollection',
             '9.0',
-        ),
-        'prestashopbundle\\controller\\admin\\specificpricecontroller' => array(
+        ],
+        'prestashopbundle\\controller\\admin\\specificpricecontroller' => [
             'PrestaShopBundle\\Controller\\Admin\\SpecificPriceController',
             '9.0',
-        ),
-        'prestashopbundle\\controller\\admin\\stockcontroller' => array(
+        ],
+        'prestashopbundle\\controller\\admin\\stockcontroller' => [
             'PrestaShopBundle\\Controller\\Admin\\StockController',
             '8.0',
-        ),
-        'prestashopbundle\\controller\\admin\\suppliercontroller' => array(
+        ],
+        'prestashopbundle\\controller\\admin\\suppliercontroller' => [
             'PrestaShopBundle\\Controller\\Admin\\SupplierController',
             '9.0',
-        ),
-        'prestashopbundle\\controller\\admin\\translationscontroller' => array(
+        ],
+        'prestashopbundle\\controller\\admin\\translationscontroller' => [
             'PrestaShopBundle\\Controller\\Admin\\TranslationsController',
             '8.0',
-        ),
-        'prestashopbundle\\controller\\admin\\virtualproductcontroller' => array(
+        ],
+        'prestashopbundle\\controller\\admin\\virtualproductcontroller' => [
             'PrestaShopBundle\\Controller\\Admin\\VirtualProductController',
             '9.0',
-        ),
-        'prestashopbundle\\controller\\admin\\warehousecontroller' => array(
+        ],
+        'prestashopbundle\\controller\\admin\\warehousecontroller' => [
             'PrestaShopBundle\\Controller\\Admin\\WarehouseController',
             '9.0',
-        ),
-        'prestashopbundle\\controller\\argumentresolver\\searchparametersresolver' => array(
+        ],
+        'prestashopbundle\\controller\\argumentresolver\\searchparametersresolver' => [
             'PrestaShopBundle\\Controller\\ArgumentResolver\\SearchParametersResolver',
             '9.0',
-        ),
-        'prestashopbundle\\dependencyinjection\\compiler\\containerinjectionpass' => array(
+        ],
+        'prestashopbundle\\dependencyinjection\\compiler\\containerinjectionpass' => [
             'PrestaShopBundle\\DependencyInjection\\Compiler\\ContainerInjectionPass',
             '9.0',
-        ),
-        'prestashopbundle\\dependencyinjection\\compiler\\overridetwigservicecompilerpass' => array(
+        ],
+        'prestashopbundle\\dependencyinjection\\compiler\\overridetwigservicecompilerpass' => [
             'PrestaShopBundle\\DependencyInjection\\Compiler\\OverrideTwigServiceCompilerPass',
             '8.0',
-        ),
-        'prestashopbundle\\entity\\apiaccess' => array(
+        ],
+        'prestashopbundle\\entity\\apiaccess' => [
             'PrestaShopBundle\\Entity\\ApiAccess',
             '9.0',
-        ),
-        'prestashopbundle\\entity\\authorizedapplication' => array(
+        ],
+        'prestashopbundle\\entity\\authorizedapplication' => [
             'PrestaShopBundle\\Entity\\AuthorizedApplication',
             '9.0',
-        ),
-        'prestashopbundle\\entity\\repository\\apiaccessrepository' => array(
+        ],
+        'prestashopbundle\\entity\\repository\\apiaccessrepository' => [
             'PrestaShopBundle\\Entity\\Repository\\ApiAccessRepository',
             '9.0',
-        ),
-        'prestashopbundle\\entity\\repository\\authorizedapplicationrepository' => array(
+        ],
+        'prestashopbundle\\entity\\repository\\authorizedapplicationrepository' => [
             'PrestaShopBundle\\Entity\\Repository\\AuthorizedApplicationRepository',
             '9.0',
-        ),
-        'prestashopbundle\\eventlistener\\accessdeniedlistener' => array(
+        ],
+        'prestashopbundle\\eventlistener\\accessdeniedlistener' => [
             'PrestaShopBundle\\EventListener\\AccessDeniedListener',
             '9.0',
-        ),
-        'prestashopbundle\\eventlistener\\backurlredirectresponselistener' => array(
+        ],
+        'prestashopbundle\\eventlistener\\backurlredirectresponselistener' => [
             'PrestaShopBundle\\EventListener\\BackUrlRedirectResponseListener',
             '9.0',
-        ),
-        'prestashopbundle\\eventlistener\\demomodeenabledlistener' => array(
+        ],
+        'prestashopbundle\\eventlistener\\demomodeenabledlistener' => [
             'PrestaShopBundle\\EventListener\\DemoModeEnabledListener',
             '9.0',
-        ),
-        'prestashopbundle\\eventlistener\\legacyparameterslistener' => array(
+        ],
+        'prestashopbundle\\eventlistener\\legacyparameterslistener' => [
             'PrestaShopBundle\\EventListener\\LegacyParametersListener',
             '9.0',
-        ),
-        'prestashopbundle\\eventlistener\\legacyurllistener' => array(
+        ],
+        'prestashopbundle\\eventlistener\\legacyurllistener' => [
             'PrestaShopBundle\\EventListener\\LegacyUrlListener',
             '9.0',
-        ),
-        'prestashopbundle\\eventlistener\\moduleactivatedlistener' => array(
+        ],
+        'prestashopbundle\\eventlistener\\moduleactivatedlistener' => [
             'PrestaShopBundle\\EventListener\\ModuleActivatedListener',
             '9.0',
-        ),
-        'prestashopbundle\\eventlistener\\multishopcommandlistener' => array(
+        ],
+        'prestashopbundle\\eventlistener\\multishopcommandlistener' => [
             'PrestaShopBundle\\EventListener\\MultishopCommandListener',
             '9.0',
-        ),
-        'prestashopbundle\\eventlistener\\shopconstraintlistener' => array(
+        ],
+        'prestashopbundle\\eventlistener\\shopconstraintlistener' => [
             'PrestaShopBundle\\EventListener\\ShopConstraintListener',
             '9.0',
-        ),
-        'prestashopbundle\\eventlistener\\tokenizedurlslistener' => array(
+        ],
+        'prestashopbundle\\eventlistener\\tokenizedurlslistener' => [
             'PrestaShopBundle\\EventListener\\TokenizedUrlsListener',
             '9.0',
-        ),
-        'prestashopbundle\\eventlistener\\userlocalelistener' => array(
+        ],
+        'prestashopbundle\\eventlistener\\userlocalelistener' => [
             'PrestaShopBundle\\EventListener\\UserLocaleListener',
             '9.0',
-        ),
-        'prestashopbundle\\event\\modulezipmanagementevent' => array(
+        ],
+        'prestashopbundle\\event\\modulezipmanagementevent' => [
             'PrestaShopBundle\\Event\\ModuleZipManagementEvent',
             '8.0',
-        ),
-        'prestashopbundle\\form\\admin\\advancedparameters\\performance\\performanceformhandler' => array(
+        ],
+        'prestashopbundle\\form\\admin\\advancedparameters\\performance\\performanceformhandler' => [
             'PrestaShopBundle\\Form\\Admin\\AdvancedParameters\\Performance\\PerformanceFormHandler',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\category\\simplecategory' => array(
+        ],
+        'prestashopbundle\\form\\admin\\category\\simplecategory' => [
             'PrestaShopBundle\\Form\\Admin\\Category\\SimpleCategory',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\configure\\advancedparameters\\featureflag\\eventlistener\\featureflagtypelistener' => array(
+        ],
+        'prestashopbundle\\form\\admin\\configure\\advancedparameters\\featureflag\\eventlistener\\featureflagtypelistener' => [
             'PrestaShopBundle\\Form\\Admin\\Configure\\AdvancedParameters\\FeatureFlag\\EventListener\\FeatureFlagTypeListener',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\configure\\advancedparameters\\featureflag\\featureflagstype' => array(
+        ],
+        'prestashopbundle\\form\\admin\\configure\\advancedparameters\\featureflag\\featureflagstype' => [
             'PrestaShopBundle\\Form\\Admin\\Configure\\AdvancedParameters\\FeatureFlag\\FeatureFlagsType',
             '8.0',
-        ),
-        'prestashopbundle\\form\\admin\\configure\\advancedparameters\\requestsql\\sqlrequestformdataprovider' => array(
+        ],
+        'prestashopbundle\\form\\admin\\configure\\advancedparameters\\requestsql\\sqlrequestformdataprovider' => [
             'PrestaShopBundle\\Form\\Admin\\Configure\\AdvancedParameters\\RequestSql\\SqlRequestFormDataProvider',
             '8.0',
-        ),
-        'prestashopbundle\\form\\admin\\configure\\advancedparameters\\requestsql\\sqlrequestformhandler' => array(
+        ],
+        'prestashopbundle\\form\\admin\\configure\\advancedparameters\\requestsql\\sqlrequestformhandler' => [
             'PrestaShopBundle\\Form\\Admin\\Configure\\AdvancedParameters\\RequestSql\\SqlRequestFormHandler',
             '8.0',
-        ),
-        'prestashopbundle\\form\\admin\\configure\\shopparameters\\orderpreferences\\orderpreferencesformdataprovider' => array(
+        ],
+        'prestashopbundle\\form\\admin\\configure\\shopparameters\\orderpreferences\\orderpreferencesformdataprovider' => [
             'PrestaShopBundle\\Form\\Admin\\Configure\\ShopParameters\\OrderPreferences\\OrderPreferencesFormDataProvider',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\configure\\shopparameters\\productpreferences\\productpreferencesformdataprovider' => array(
+        ],
+        'prestashopbundle\\form\\admin\\configure\\shopparameters\\productpreferences\\productpreferencesformdataprovider' => [
             'PrestaShopBundle\\Form\\Admin\\Configure\\ShopParameters\\ProductPreferences\\ProductPreferencesFormDataProvider',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\configure\\shopparameters\\trafficseo\\meta\\metasettingsformdataprovider' => array(
+        ],
+        'prestashopbundle\\form\\admin\\configure\\shopparameters\\trafficseo\\meta\\metasettingsformdataprovider' => [
             'PrestaShopBundle\\Form\\Admin\\Configure\\ShopParameters\\TrafficSeo\\Meta\\MetaSettingsFormDataProvider',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\extension\\alertextension' => array(
+        ],
+        'prestashopbundle\\form\\admin\\extension\\alertextension' => [
             'PrestaShopBundle\\Form\\Admin\\Extension\\AlertExtension',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\extension\\alertstrackingextension' => array(
+        ],
+        'prestashopbundle\\form\\admin\\extension\\alertstrackingextension' => [
             'PrestaShopBundle\\Form\\Admin\\Extension\\AlertsTrackingExtension',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\extension\\columnsnumberextension' => array(
+        ],
+        'prestashopbundle\\form\\admin\\extension\\columnsnumberextension' => [
             'PrestaShopBundle\\Form\\Admin\\Extension\\ColumnsNumberExtension',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\extension\\commatransformerextension' => array(
+        ],
+        'prestashopbundle\\form\\admin\\extension\\commatransformerextension' => [
             'PrestaShopBundle\\Form\\Admin\\Extension\\CommaTransformerExtension',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\extension\\defaultemptydataextension' => array(
+        ],
+        'prestashopbundle\\form\\admin\\extension\\defaultemptydataextension' => [
             'PrestaShopBundle\\Form\\Admin\\Extension\\DefaultEmptyDataExtension',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\extension\\disablingswitchextension' => array(
+        ],
+        'prestashopbundle\\form\\admin\\extension\\disablingswitchextension' => [
             'PrestaShopBundle\\Form\\Admin\\Extension\\DisablingSwitchExtension',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\extension\\disablingswitchtrait' => array(
+        ],
+        'prestashopbundle\\form\\admin\\extension\\disablingswitchtrait' => [
             'PrestaShopBundle\\Form\\Admin\\Extension\\DisablingSwitchTrait',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\extension\\downloadfileextension' => array(
+        ],
+        'prestashopbundle\\form\\admin\\extension\\downloadfileextension' => [
             'PrestaShopBundle\\Form\\Admin\\Extension\\DownloadFileExtension',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\extension\\externallinkextension' => array(
+        ],
+        'prestashopbundle\\form\\admin\\extension\\externallinkextension' => [
             'PrestaShopBundle\\Form\\Admin\\Extension\\ExternalLinkExtension',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\extension\\formthemeextension' => array(
+        ],
+        'prestashopbundle\\form\\admin\\extension\\formthemeextension' => [
             'PrestaShopBundle\\Form\\Admin\\Extension\\FormThemeExtension',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\extension\\helptextextension' => array(
+        ],
+        'prestashopbundle\\form\\admin\\extension\\helptextextension' => [
             'PrestaShopBundle\\Form\\Admin\\Extension\\HelpTextExtension',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\extension\\hinttextextension' => array(
+        ],
+        'prestashopbundle\\form\\admin\\extension\\hinttextextension' => [
             'PrestaShopBundle\\Form\\Admin\\Extension\\HintTextExtension',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\extension\\labeloptionsextension' => array(
+        ],
+        'prestashopbundle\\form\\admin\\extension\\labeloptionsextension' => [
             'PrestaShopBundle\\Form\\Admin\\Extension\\LabelOptionsExtension',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\extension\\modifyallshopsextension' => array(
+        ],
+        'prestashopbundle\\form\\admin\\extension\\modifyallshopsextension' => [
             'PrestaShopBundle\\Form\\Admin\\Extension\\ModifyAllShopsExtension',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\extension\\multistoreconfigurationtypeextension' => array(
+        ],
+        'prestashopbundle\\form\\admin\\extension\\multistoreconfigurationtypeextension' => [
             'PrestaShopBundle\\Form\\Admin\\Extension\\MultistoreConfigurationTypeExtension',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\extension\\multistoreextension' => array(
+        ],
+        'prestashopbundle\\form\\admin\\extension\\multistoreextension' => [
             'PrestaShopBundle\\Form\\Admin\\Extension\\MultistoreExtension',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\extension\\rowattributesextension' => array(
+        ],
+        'prestashopbundle\\form\\admin\\extension\\rowattributesextension' => [
             'PrestaShopBundle\\Form\\Admin\\Extension\\RowAttributesExtension',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\extension\\unittypeextension' => array(
+        ],
+        'prestashopbundle\\form\\admin\\extension\\unittypeextension' => [
             'PrestaShopBundle\\Form\\Admin\\Extension\\UnitTypeExtension',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\feature\\productfeature' => array(
+        ],
+        'prestashopbundle\\form\\admin\\feature\\productfeature' => [
             'PrestaShopBundle\\Form\\Admin\\Feature\\ProductFeature',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\improve\\international\\geolocation\\geolocationformdataprovider' => array(
+        ],
+        'prestashopbundle\\form\\admin\\improve\\international\\geolocation\\geolocationformdataprovider' => [
             'PrestaShopBundle\\Form\\Admin\\Improve\\International\\Geolocation\\GeolocationFormDataProvider',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\improve\\shipping\\preferences\\preferencesformdataprovider' => array(
+        ],
+        'prestashopbundle\\form\\admin\\improve\\shipping\\preferences\\preferencesformdataprovider' => [
             'PrestaShopBundle\\Form\\Admin\\Improve\\Shipping\\Preferences\\PreferencesFormDataProvider',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\product\\productattachement' => array(
+        ],
+        'prestashopbundle\\form\\admin\\product\\productattachement' => [
             'PrestaShopBundle\\Form\\Admin\\Product\\ProductAttachement',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\product\\productcategories' => array(
+        ],
+        'prestashopbundle\\form\\admin\\product\\productcategories' => [
             'PrestaShopBundle\\Form\\Admin\\Product\\ProductCategories',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\product\\productcombination' => array(
+        ],
+        'prestashopbundle\\form\\admin\\product\\productcombination' => [
             'PrestaShopBundle\\Form\\Admin\\Product\\ProductCombination',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\product\\productcombinationbulk' => array(
+        ],
+        'prestashopbundle\\form\\admin\\product\\productcombinationbulk' => [
             'PrestaShopBundle\\Form\\Admin\\Product\\ProductCombinationBulk',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\product\\productcustomfield' => array(
+        ],
+        'prestashopbundle\\form\\admin\\product\\productcustomfield' => [
             'PrestaShopBundle\\Form\\Admin\\Product\\ProductCustomField',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\product\\productinformation' => array(
+        ],
+        'prestashopbundle\\form\\admin\\product\\productinformation' => [
             'PrestaShopBundle\\Form\\Admin\\Product\\ProductInformation',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\product\\productoptions' => array(
+        ],
+        'prestashopbundle\\form\\admin\\product\\productoptions' => [
             'PrestaShopBundle\\Form\\Admin\\Product\\ProductOptions',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\product\\productprice' => array(
+        ],
+        'prestashopbundle\\form\\admin\\product\\productprice' => [
             'PrestaShopBundle\\Form\\Admin\\Product\\ProductPrice',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\product\\productquantity' => array(
+        ],
+        'prestashopbundle\\form\\admin\\product\\productquantity' => [
             'PrestaShopBundle\\Form\\Admin\\Product\\ProductQuantity',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\product\\productseo' => array(
+        ],
+        'prestashopbundle\\form\\admin\\product\\productseo' => [
             'PrestaShopBundle\\Form\\Admin\\Product\\ProductSeo',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\product\\productshipping' => array(
+        ],
+        'prestashopbundle\\form\\admin\\product\\productshipping' => [
             'PrestaShopBundle\\Form\\Admin\\Product\\ProductShipping',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\product\\productspecificprice' => array(
+        ],
+        'prestashopbundle\\form\\admin\\product\\productspecificprice' => [
             'PrestaShopBundle\\Form\\Admin\\Product\\ProductSpecificPrice',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\product\\productsuppliercombination' => array(
+        ],
+        'prestashopbundle\\form\\admin\\product\\productsuppliercombination' => [
             'PrestaShopBundle\\Form\\Admin\\Product\\ProductSupplierCombination',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\product\\productvirtual' => array(
+        ],
+        'prestashopbundle\\form\\admin\\product\\productvirtual' => [
             'PrestaShopBundle\\Form\\Admin\\Product\\ProductVirtual',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\product\\productwarehousecombination' => array(
+        ],
+        'prestashopbundle\\form\\admin\\product\\productwarehousecombination' => [
             'PrestaShopBundle\\Form\\Admin\\Product\\ProductWarehouseCombination',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\sell\\product\\basic\\basictype' => array(
+        ],
+        'prestashopbundle\\form\\admin\\sell\\product\\basic\\basictype' => [
             'PrestaShopBundle\\Form\\Admin\\Sell\\Product\\Basic\\BasicType',
             '8.0',
-        ),
-        'prestashopbundle\\form\\admin\\sell\\product\\basic\\featurevaluetype' => array(
+        ],
+        'prestashopbundle\\form\\admin\\sell\\product\\basic\\featurevaluetype' => [
             'PrestaShopBundle\\Form\\Admin\\Sell\\Product\\Basic\\FeatureValueType',
             '8.0',
-        ),
-        'prestashopbundle\\form\\admin\\sell\\product\\basic\\featurestype' => array(
+        ],
+        'prestashopbundle\\form\\admin\\sell\\product\\basic\\featurestype' => [
             'PrestaShopBundle\\Form\\Admin\\Sell\\Product\\Basic\\FeaturesType',
             '8.0',
-        ),
-        'prestashopbundle\\form\\admin\\sell\\product\\basic\\manufacturertype' => array(
+        ],
+        'prestashopbundle\\form\\admin\\sell\\product\\basic\\manufacturertype' => [
             'PrestaShopBundle\\Form\\Admin\\Sell\\Product\\Basic\\ManufacturerType',
             '8.0',
-        ),
-        'prestashopbundle\\form\\admin\\sell\\product\\category\\categoriescollectiontype' => array(
+        ],
+        'prestashopbundle\\form\\admin\\sell\\product\\category\\categoriescollectiontype' => [
             'PrestaShopBundle\\Form\\Admin\\Sell\\Product\\Category\\CategoriesCollectionType',
             '8.0',
-        ),
-        'prestashopbundle\\form\\admin\\sell\\product\\datatransformer\\typeaheadredirectiontargettransformer' => array(
+        ],
+        'prestashopbundle\\form\\admin\\sell\\product\\datatransformer\\typeaheadredirectiontargettransformer' => [
             'PrestaShopBundle\\Form\\Admin\\Sell\\Product\\DataTransformer\\TypeaheadRedirectionTargetTransformer',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\sell\\product\\description\\relatedproducttype' => array(
+        ],
+        'prestashopbundle\\form\\admin\\sell\\product\\description\\relatedproducttype' => [
             'PrestaShopBundle\\Form\\Admin\\Sell\\Product\\Description\\RelatedProductType',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\sell\\product\\eventlistener\\featurevaluelistener' => array(
+        ],
+        'prestashopbundle\\form\\admin\\sell\\product\\eventlistener\\featurevaluelistener' => [
             'PrestaShopBundle\\Form\\Admin\\Sell\\Product\\EventListener\\FeatureValueListener',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\sell\\product\\options\\customizationstype' => array(
+        ],
+        'prestashopbundle\\form\\admin\\sell\\product\\options\\customizationstype' => [
             'PrestaShopBundle\\Form\\Admin\\Sell\\Product\\Options\\CustomizationsType',
             '8.0',
-        ),
-        'prestashopbundle\\form\\admin\\sell\\product\\options\\referencestype' => array(
+        ],
+        'prestashopbundle\\form\\admin\\sell\\product\\options\\referencestype' => [
             'PrestaShopBundle\\Form\\Admin\\Sell\\Product\\Options\\ReferencesType',
             '8.0',
-        ),
-        'prestashopbundle\\form\\admin\\sell\\product\\productformtype' => array(
+        ],
+        'prestashopbundle\\form\\admin\\sell\\product\\productformtype' => [
             'PrestaShopBundle\\Form\\Admin\\Sell\\Product\\ProductFormType',
             '8.0',
-        ),
-        'prestashopbundle\\form\\admin\\sell\\product\\shortcut\\priceshortcuttype' => array(
+        ],
+        'prestashopbundle\\form\\admin\\sell\\product\\shortcut\\priceshortcuttype' => [
             'PrestaShopBundle\\Form\\Admin\\Sell\\Product\\Shortcut\\PriceShortcutType',
             '8.0',
-        ),
-        'prestashopbundle\\form\\admin\\sell\\product\\shortcut\\shortcutstype' => array(
+        ],
+        'prestashopbundle\\form\\admin\\sell\\product\\shortcut\\shortcutstype' => [
             'PrestaShopBundle\\Form\\Admin\\Sell\\Product\\Shortcut\\ShortcutsType',
             '8.0',
-        ),
-        'prestashopbundle\\form\\admin\\sell\\product\\shortcut\\stockshortcuttype' => array(
+        ],
+        'prestashopbundle\\form\\admin\\sell\\product\\shortcut\\stockshortcuttype' => [
             'PrestaShopBundle\\Form\\Admin\\Sell\\Product\\Shortcut\\StockShortcutType',
             '8.0',
-        ),
-        'prestashopbundle\\form\\admin\\type\\addonsconnecttype' => array(
+        ],
+        'prestashopbundle\\form\\admin\\type\\addonsconnecttype' => [
             'PrestaShopBundle\\Form\\Admin\\Type\\AddonsConnectType',
             '8.0',
-        ),
-        'prestashopbundle\\form\\admin\\type\\reductiontype' => array(
+        ],
+        'prestashopbundle\\form\\admin\\type\\reductiontype' => [
             'PrestaShopBundle\\Form\\Admin\\Type\\ReductionType',
             '8.0',
-        ),
-        'prestashopbundle\\form\\admin\\type\\textemptytype' => array(
+        ],
+        'prestashopbundle\\form\\admin\\type\\textemptytype' => [
             'PrestaShopBundle\\Form\\Admin\\Type\\TextEmptyType',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\type\\textwithunittype' => array(
+        ],
+        'prestashopbundle\\form\\admin\\type\\textwithunittype' => [
             'PrestaShopBundle\\Form\\Admin\\Type\\TextWithUnitType',
             '8.0',
-        ),
-        'prestashopbundle\\form\\admin\\type\\textareaemptytype' => array(
+        ],
+        'prestashopbundle\\form\\admin\\type\\textareaemptytype' => [
             'PrestaShopBundle\\Form\\Admin\\Type\\TextareaEmptyType',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\type\\translatetexttype' => array(
+        ],
+        'prestashopbundle\\form\\admin\\type\\translatetexttype' => [
             'PrestaShopBundle\\Form\\Admin\\Type\\TranslateTextType',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\type\\typeaheadproductcollectiontype' => array(
+        ],
+        'prestashopbundle\\form\\admin\\type\\typeaheadproductcollectiontype' => [
             'PrestaShopBundle\\Form\\Admin\\Type\\TypeaheadProductCollectionType',
             '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\type\\typeaheadproductpackcollectiontype' => array(
+        ],
+        'prestashopbundle\\form\\admin\\type\\typeaheadproductpackcollectiontype' => [
             'PrestaShopBundle\\Form\\Admin\\Type\\TypeaheadProductPackCollectionType',
             '9.0',
-        ),
-        'prestashopbundle\\form\\datatransformer\\moneytolocalizedstringtransformer' => array(
+        ],
+        'prestashopbundle\\form\\datatransformer\\moneytolocalizedstringtransformer' => [
             'PrestaShopBundle\\Form\\DataTransformer\\MoneyToLocalizedStringTransformer',
             '9.0',
-        ),
-        'prestashopbundle\\install\\databasedump' => array(
+        ],
+        'prestashopbundle\\install\\databasedump' => [
             'PrestaShopBundle\\Install\\DatabaseDump',
             '8.0',
-        ),
-        'prestashopbundle\\install\\upgrade' => array(
+        ],
+        'prestashopbundle\\install\\upgrade' => [
             'PrestaShopBundle\\Install\\Upgrade',
             '8.0',
-        ),
-        'prestashopbundle\\kernel\\modulerepository' => array(
+        ],
+        'prestashopbundle\\kernel\\modulerepository' => [
             'PrestaShopBundle\\Kernel\\ModuleRepository',
             '9.0',
-        ),
-        'prestashopbundle\\kernel\\modulerepositoryfactory' => array(
+        ],
+        'prestashopbundle\\kernel\\modulerepositoryfactory' => [
             'PrestaShopBundle\\Kernel\\ModuleRepositoryFactory',
             '9.0',
-        ),
-        'prestashopbundle\\model\\adminmodeladapter' => array(
+        ],
+        'prestashopbundle\\model\\adminmodeladapter' => [
             'PrestaShopBundle\\Model\\AdminModelAdapter',
             '9.0',
-        ),
-        'prestashopbundle\\model\\product\\adminmodeladapter' => array(
+        ],
+        'prestashopbundle\\model\\product\\adminmodeladapter' => [
             'PrestaShopBundle\\Model\\Product\\AdminModelAdapter',
             '9.0',
-        ),
-        'prestashopbundle\\routing\\linter\\securityannotationlinter' => array(
+        ],
+        'prestashopbundle\\routing\\linter\\securityannotationlinter' => [
             'PrestaShopBundle\\Routing\\Linter\\SecurityAnnotationLinter',
             '9.0',
-        ),
-        'prestashopbundle\\security\\admin\\employee' => array(
+        ],
+        'prestashopbundle\\security\\admin\\employee' => [
             'PrestaShopBundle\\Security\\Admin\\Employee',
             '9.0',
-        ),
-        'prestashopbundle\\security\\annotation\\demorestricted' => array(
+        ],
+        'prestashopbundle\\security\\annotation\\demorestricted' => [
             'PrestaShopBundle\\Security\\Annotation\\DemoRestricted',
             '9.0',
-        ),
-        'prestashopbundle\\security\\annotation\\moduleactivated' => array(
+        ],
+        'prestashopbundle\\security\\annotation\\moduleactivated' => [
             'PrestaShopBundle\\Security\\Annotation\\ModuleActivated',
             '9.0',
-        ),
-        'prestashopbundle\\security\\oauth2\\repository\\nullscoperepository' => array(
+        ],
+        'prestashopbundle\\security\\oauth2\\repository\\nullscoperepository' => [
             'PrestaShopBundle\\Security\\OAuth2\\Repository\\NullScopeRepository',
             '9.0',
-        ),
-        'prestashopbundle\\security\\oauth2\\resourceserver' => array(
+        ],
+        'prestashopbundle\\security\\oauth2\\resourceserver' => [
             'PrestaShopBundle\\Security\\OAuth2\\ResourceServer',
             '9.0',
-        ),
-        'prestashopbundle\\service\\cache\\refresh' => array(
+        ],
+        'prestashopbundle\\service\\cache\\refresh' => [
             'PrestaShopBundle\\Service\\Cache\\Refresh',
             '9.0',
-        ),
-        'prestashopbundle\\service\\dataprovider\\admin\\addonsinterface' => array(
+        ],
+        'prestashopbundle\\service\\dataprovider\\admin\\addonsinterface' => [
             'PrestaShopBundle\\Service\\DataProvider\\Admin\\AddonsInterface',
             '8.0',
-        ),
-        'prestashopbundle\\service\\dataprovider\\admin\\productinterface' => array(
+        ],
+        'prestashopbundle\\service\\dataprovider\\admin\\productinterface' => [
             'PrestaShopBundle\\Service\\DataProvider\\Admin\\ProductInterface',
             '9.0',
-        ),
-        'prestashopbundle\\service\\dataprovider\\admin\\recommendedmodules' => array(
+        ],
+        'prestashopbundle\\service\\dataprovider\\admin\\recommendedmodules' => [
             'PrestaShopBundle\\Service\\DataProvider\\Admin\\RecommendedModules',
             '8.0',
-        ),
-        'prestashopbundle\\service\\dataprovider\\marketplace\\apiclient' => array(
+        ],
+        'prestashopbundle\\service\\dataprovider\\marketplace\\apiclient' => [
             'PrestaShopBundle\\Service\\DataProvider\\Marketplace\\ApiClient',
             '8.0',
-        ),
-        'prestashopbundle\\service\\dataprovider\\stockinterface' => array(
+        ],
+        'prestashopbundle\\service\\dataprovider\\stockinterface' => [
             'PrestaShopBundle\\Service\\DataProvider\\StockInterface',
             '9.0',
-        ),
-        'prestashopbundle\\service\\dataupdater\\admin\\productinterface' => array(
+        ],
+        'prestashopbundle\\service\\dataupdater\\admin\\productinterface' => [
             'PrestaShopBundle\\Service\\DataUpdater\\Admin\\ProductInterface',
             '9.0',
-        ),
-        'prestashopbundle\\service\\database\\upgrade' => array(
+        ],
+        'prestashopbundle\\service\\database\\upgrade' => [
             'PrestaShopBundle\\Service\\Database\\Upgrade',
             '9.0',
-        ),
-        'prestashopbundle\\service\\hook\\hookdispatcher' => array(
+        ],
+        'prestashopbundle\\service\\hook\\hookdispatcher' => [
             'PrestaShopBundle\\Service\\Hook\\HookDispatcher',
             '8.0',
-        ),
-        'prestashopbundle\\service\\productservice' => array(
+        ],
+        'prestashopbundle\\service\\productservice' => [
             'PrestaShopBundle\\Service\\ProductService',
             '9.0',
-        ),
-        'prestashopbundle\\service\\transitionalbehavior\\adminpagepreferenceinterface' => array(
+        ],
+        'prestashopbundle\\service\\transitionalbehavior\\adminpagepreferenceinterface' => [
             'PrestaShopBundle\\Service\\TransitionalBehavior\\AdminPagePreferenceInterface',
             '9.0',
-        ),
-        'prestashopbundle\\translation\\provider\\translationfindertrait' => array(
+        ],
+        'prestashopbundle\\translation\\provider\\translationfindertrait' => [
             'PrestaShopBundle\\Translation\\Provider\\TranslationFinderTrait',
             '9.0',
-        ),
-        'prestashopbundle\\twig\\adminextension' => array(
+        ],
+        'prestashopbundle\\twig\\adminextension' => [
             'PrestaShopBundle\\Twig\\AdminExtension',
             '8.0',
-        ),
-        'prestashopbundle\\twig\\extension\\multistorecomponentsextension' => array(
+        ],
+        'prestashopbundle\\twig\\extension\\multistorecomponentsextension' => [
             'PrestaShopBundle\\Twig\\Extension\\MultistoreComponentsExtension',
             '9.0',
-        ),
-        'prestashopbundle\\twig\\extension\\multistoreheaderextension' => array(
+        ],
+        'prestashopbundle\\twig\\extension\\multistoreheaderextension' => [
             'PrestaShopBundle\\Twig\\Extension\\MultistoreHeaderExtension',
             '8.0',
-        ),
-        'prestashopbundle\\twig\\localeextension' => array(
+        ],
+        'prestashopbundle\\twig\\localeextension' => [
             'PrestaShopBundle\\Twig\\LocaleExtension',
             '9.0',
-        ),
-        'prestashopbundle\\twig\\locator\\moduletemplateiterator' => array(
+        ],
+        'prestashopbundle\\twig\\locator\\moduletemplateiterator' => [
             'PrestaShopBundle\\Twig\\Locator\\ModuleTemplateIterator',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\abstractobjectmodelrepository' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\abstractobjectmodelrepository' => [
             'PrestaShop\\PrestaShop\\Adapter\\AbstractObjectModelRepository',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\addons\\addonsdataprovider' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\addons\\addonsdataprovider' => [
             'PrestaShop\\PrestaShop\\Adapter\\Addons\\AddonsDataProvider',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\address\\abstractmanufactureraddresshandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\address\\abstractmanufactureraddresshandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\Address\\AbstractManufacturerAddressHandler',
             '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\admin\\abstractadminquerybuilder' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\admin\\abstractadminquerybuilder' => [
             'PrestaShop\\PrestaShop\\Adapter\\Admin\\AbstractAdminQueryBuilder',
             '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\admin\\pagepreference' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\admin\\pagepreference' => [
             'PrestaShop\\PrestaShop\\Adapter\\Admin\\PagePreference',
             '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\attachment\\queryhandler\\getattachmentinformationlisthandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\attachment\\queryhandler\\getattachmentinformationlisthandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\Attachment\\QueryHandler\\GetAttachmentInformationListHandler',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\attribute\\adminattributegeneratorcontrollerwrapper' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\attribute\\adminattributegeneratorcontrollerwrapper' => [
             'PrestaShop\\PrestaShop\\Adapter\\Attribute\\AdminAttributeGeneratorControllerWrapper',
             '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\cache\\cacheclearer' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\cache\\cacheclearer' => [
             'PrestaShop\\PrestaShop\\Adapter\\Cache\\CacheClearer',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\carrier\\abstractcarrierhandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\carrier\\abstractcarrierhandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\Carrier\\AbstractCarrierHandler',
             '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\cart\\cartpresenter' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\cart\\cartpresenter' => [
             'PrestaShop\\PrestaShop\\Adapter\\Cart\\CartPresenter',
             '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\category\\commandhandler\\deletecategorymenuthumbnailimagehandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\category\\commandhandler\\deletecategorymenuthumbnailimagehandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\Category\\CommandHandler\\DeleteCategoryMenuThumbnailImageHandler',
             '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\classlang' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\classlang' => [
             'PrestaShop\\PrestaShop\\Adapter\\ClassLang',
             '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\combinationdataprovider' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\combinationdataprovider' => [
             'PrestaShop\\PrestaShop\\Adapter\\CombinationDataProvider',
             '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\country\\abstractcountryhandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\country\\abstractcountryhandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\Country\\AbstractCountryHandler',
             '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\currency\\commandhandler\\toggleexchangerateautomatizationhandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\currency\\commandhandler\\toggleexchangerateautomatizationhandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\Currency\\CommandHandler\\ToggleExchangeRateAutomatizationHandler',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\customerservice\\commandhandler\\addordercustomermessagehandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\customerservice\\commandhandler\\addordercustomermessagehandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\CustomerService\\CommandHandler\\AddOrderCustomerMessageHandler',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\customerservice\\commandhandler\\forwardcustomerthreadhandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\customerservice\\commandhandler\\forwardcustomerthreadhandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\CustomerService\\CommandHandler\\ForwardCustomerThreadHandler',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\customerservice\\commandhandler\\replytocustomerthreadhandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\customerservice\\commandhandler\\replytocustomerthreadhandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\CustomerService\\CommandHandler\\ReplyToCustomerThreadHandler',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\customerservice\\queryhandler\\getcustomerthreadforviewinghandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\customerservice\\queryhandler\\getcustomerthreadforviewinghandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\CustomerService\\QueryHandler\\GetCustomerThreadForViewingHandler',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\feature\\featuredataprovider' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\feature\\featuredataprovider' => [
             'PrestaShop\\PrestaShop\\Adapter\\Feature\\FeatureDataProvider',
             '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\image\\uploader\\categorymenuthumbnailuploader' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\image\\uploader\\categorymenuthumbnailuploader' => [
             'PrestaShop\\PrestaShop\\Adapter\\Image\\Uploader\\CategoryMenuThumbnailUploader',
             '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\module\\modulepresenter' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\module\\modulepresenter' => [
             'PrestaShop\\PrestaShop\\Adapter\\Module\\ModulePresenter',
             '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\module\\modulezip' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\module\\modulezip' => [
             'PrestaShop\\PrestaShop\\Adapter\\Module\\ModuleZip',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\module\\modulezipmanager' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\module\\modulezipmanager' => [
             'PrestaShop\\PrestaShop\\Adapter\\Module\\ModuleZipManager',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\module\\presenter\\paymentmodulespresenter' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\module\\presenter\\paymentmodulespresenter' => [
             'PrestaShop\\PrestaShop\\Adapter\\Module\\Presenter\\PaymentModulesPresenter',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\module\\prestatrust\\moduleeventsubscriber' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\module\\prestatrust\\moduleeventsubscriber' => [
             'PrestaShop\\PrestaShop\\Adapter\\Module\\PrestaTrust\\ModuleEventSubscriber',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\module\\prestatrust\\prestatrustchecker' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\module\\prestatrust\\prestatrustchecker' => [
             'PrestaShop\\PrestaShop\\Adapter\\Module\\PrestaTrust\\PrestaTrustChecker',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\module\\tabmodulelistprovider' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\module\\tabmodulelistprovider' => [
             'PrestaShop\\PrestaShop\\Adapter\\Module\\TabModuleListProvider',
             '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\news\\newsdataprovider' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\news\\newsdataprovider' => [
             'PrestaShop\\PrestaShop\\Adapter\\News\\NewsDataProvider',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\objectpresenter' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\objectpresenter' => [
             'PrestaShop\\PrestaShop\\Adapter\\ObjectPresenter',
             '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\order\\orderpresenter' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\order\\orderpresenter' => [
             'PrestaShop\\PrestaShop\\Adapter\\Order\\OrderPresenter',
             '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\order\\orderreturnpresenter' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\order\\orderreturnpresenter' => [
             'PrestaShop\\PrestaShop\\Adapter\\Order\\OrderReturnPresenter',
             '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\pack\\packdataprovider' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\pack\\packdataprovider' => [
             'PrestaShop\\PrestaShop\\Adapter\\Pack\\PackDataProvider',
             '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\adminproductdataprovider' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\adminproductdataprovider' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\AdminProductDataProvider',
             '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\adminproductdataupdater' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\adminproductdataupdater' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\AdminProductDataUpdater',
             '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\adminproductwrapper' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\adminproductwrapper' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\AdminProductWrapper',
             '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\attachmentdataprovider' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\attachmentdataprovider' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\AttachmentDataProvider',
             '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\attributegroup\\abstractattributegrouphandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\attributegroup\\abstractattributegrouphandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\AttributeGroup\\AbstractAttributeGroupHandler',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\attributegroup\\attributegroupviewdataprovider' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\attributegroup\\attributegroupviewdataprovider' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\AttributeGroup\\AttributeGroupViewDataProvider',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\attributegroup\\commandhandler\\bulkdeleteattributegrouphandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\attributegroup\\commandhandler\\bulkdeleteattributegrouphandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\AttributeGroup\\CommandHandler\\BulkDeleteAttributeGroupHandler',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\attributegroup\\commandhandler\\deleteattributegrouphandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\attributegroup\\commandhandler\\deleteattributegrouphandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\AttributeGroup\\CommandHandler\\DeleteAttributeGroupHandler',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\attributegroup\\queryhandler\\abstractattributegroupqueryhandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\attributegroup\\queryhandler\\abstractattributegroupqueryhandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\AttributeGroup\\QueryHandler\\AbstractAttributeGroupQueryHandler',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\attributegroup\\queryhandler\\getattributegrouplisthandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\attributegroup\\queryhandler\\getattributegrouplisthandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\AttributeGroup\\QueryHandler\\GetAttributeGroupListHandler',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\combination\\commandhandler\\removeallassociatedcombinationsuppliershandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\combination\\commandhandler\\removeallassociatedcombinationsuppliershandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\Combination\\CommandHandler\\RemoveAllAssociatedCombinationSuppliersHandler',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\combination\\commandhandler\\removecombinationcommandhandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\combination\\commandhandler\\removecombinationcommandhandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\Combination\\CommandHandler\\RemoveCombinationCommandHandler',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\combination\\commandhandler\\setcombinationdefaultsupplierhandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\combination\\commandhandler\\setcombinationdefaultsupplierhandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\Combination\\CommandHandler\\SetCombinationDefaultSupplierHandler',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\combination\\commandhandler\\setcombinationsuppliershandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\combination\\commandhandler\\setcombinationsuppliershandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\Combination\\CommandHandler\\SetCombinationSuppliersHandler',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\combination\\commandhandler\\updatecombinationdetailshandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\combination\\commandhandler\\updatecombinationdetailshandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\Combination\\CommandHandler\\UpdateCombinationDetailsHandler',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\combination\\commandhandler\\updatecombinationfromlistinghandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\combination\\commandhandler\\updatecombinationfromlistinghandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\Combination\\CommandHandler\\UpdateCombinationFromListingHandler',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\combination\\commandhandler\\updatecombinationpriceshandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\combination\\commandhandler\\updatecombinationpriceshandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\Combination\\CommandHandler\\UpdateCombinationPricesHandler',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\combination\\commandhandler\\updatecombinationstockhandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\combination\\commandhandler\\updatecombinationstockhandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\Combination\\CommandHandler\\UpdateCombinationStockHandler',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\combination\\update\\combinationremover' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\combination\\update\\combinationremover' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\Combination\\Update\\CombinationRemover',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\commandhandler\\associateproductattachmenthandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\commandhandler\\associateproductattachmenthandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\CommandHandler\\AssociateProductAttachmentHandler',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\commandhandler\\removeallassociatedproductattachmentshandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\commandhandler\\removeallassociatedproductattachmentshandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\CommandHandler\\RemoveAllAssociatedProductAttachmentsHandler',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\commandhandler\\setassociatedproductattachmentshandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\commandhandler\\setassociatedproductattachmentshandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\CommandHandler\\SetAssociatedProductAttachmentsHandler',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\commandhandler\\updateproductbasicinformationhandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\commandhandler\\updateproductbasicinformationhandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\CommandHandler\\UpdateProductBasicInformationHandler',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\commandhandler\\updateproductdetailshandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\commandhandler\\updateproductdetailshandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\CommandHandler\\UpdateProductDetailsHandler',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\commandhandler\\updateproductoptionshandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\commandhandler\\updateproductoptionshandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\CommandHandler\\UpdateProductOptionsHandler',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\commandhandler\\updateproductpriceshandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\commandhandler\\updateproductpriceshandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\CommandHandler\\UpdateProductPricesHandler',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\commandhandler\\updateproductseohandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\commandhandler\\updateproductseohandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\CommandHandler\\UpdateProductSeoHandler',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\commandhandler\\updateproductshippinghandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\commandhandler\\updateproductshippinghandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\CommandHandler\\UpdateProductShippingHandler',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\commandhandler\\updateproductstatuscommandhandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\commandhandler\\updateproductstatuscommandhandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\CommandHandler\\UpdateProductStatusCommandHandler',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\commandhandler\\updateproductstatushandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\commandhandler\\updateproductstatushandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\CommandHandler\\UpdateProductStatusHandler',
             '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\filtercategoriesrequestpurifier' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\filtercategoriesrequestpurifier' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\FilterCategoriesRequestPurifier',
             '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\listparametersupdater' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\listparametersupdater' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\ListParametersUpdater',
             '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\options\\redirecttargetprovider' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\options\\redirecttargetprovider' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\Options\\RedirectTargetProvider',
             '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\productdataprovider' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\productdataprovider' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\ProductDataProvider',
             '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\productduplicator' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\productduplicator' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\ProductDuplicator',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\specificprice\\commandhandler\\addproductspecificpricehandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\specificprice\\commandhandler\\addproductspecificpricehandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\SpecificPrice\\CommandHandler\\AddProductSpecificPriceHandler',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\specificprice\\commandhandler\\setglobalspecificpricepriorityhandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\specificprice\\commandhandler\\setglobalspecificpricepriorityhandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\SpecificPrice\\CommandHandler\\SetGlobalSpecificPricePriorityHandler',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\specificprice\\queryhandler\\geteditablespecificpriceslisthandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\specificprice\\queryhandler\\geteditablespecificpriceslisthandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\SpecificPrice\\QueryHandler\\GetEditableSpecificPricesListHandler',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\stock\\commandhandler\\updateproductstockinformationhandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\stock\\commandhandler\\updateproductstockinformationhandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\Stock\\CommandHandler\\UpdateProductStockInformationHandler',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\supplier\\commandhandler\\setproductsuppliershandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\supplier\\commandhandler\\setproductsuppliershandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\Supplier\\CommandHandler\\SetProductSuppliersHandler',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\update\\productpricepropertiesfiller' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\update\\productpricepropertiesfiller' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\Update\\ProductPricePropertiesFiller',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\update\\productseopropertiesfiller' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\update\\productseopropertiesfiller' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\Update\\ProductSeoPropertiesFiller',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\product\\update\\productstockproperties' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\product\\update\\productstockproperties' => [
             'PrestaShop\\PrestaShop\\Adapter\\Product\\Update\\ProductStockProperties',
             '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\security\\admin' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\security\\admin' => [
             'PrestaShop\\PrestaShop\\Adapter\\Security\\Admin',
             '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\security\\sslmiddleware' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\security\\sslmiddleware' => [
             'PrestaShop\\PrestaShop\\Adapter\\Security\\SslMiddleware',
             '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\shop\\url\\productimagefolderprovider' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\shop\\url\\productimagefolderprovider' => [
             'PrestaShop\\PrestaShop\\Adapter\\Shop\\Url\\ProductImageFolderProvider',
             '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\specificprice\\abstractspecificpricehandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\specificprice\\abstractspecificpricehandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\SpecificPrice\\AbstractSpecificPriceHandler',
             '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\specificprice\\commandhandler\\addspecificpricehandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\specificprice\\commandhandler\\addspecificpricehandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\SpecificPrice\\CommandHandler\\AddSpecificPriceHandler',
             '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\specificprice\\commandhandler\\deletespecificpricebycartproducthandler' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\specificprice\\commandhandler\\deletespecificpricebycartproducthandler' => [
             'PrestaShop\\PrestaShop\\Adapter\\SpecificPrice\\CommandHandler\\DeleteSpecificPriceByCartProductHandler',
             '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\sqlmanager\\sqlrequestformdatavalidator' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\sqlmanager\\sqlrequestformdatavalidator' => [
             'PrestaShop\\PrestaShop\\Adapter\\SqlManager\\SqlRequestFormDataValidator',
             '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\supplier\\supplierdataprovider' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\supplier\\supplierdataprovider' => [
             'PrestaShop\\PrestaShop\\Adapter\\Supplier\\SupplierDataProvider',
             '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\tax\\taxruledataprovider' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\tax\\taxruledataprovider' => [
             'PrestaShop\\PrestaShop\\Adapter\\Tax\\TaxRuleDataProvider',
             '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\twig\\localeextension' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\twig\\localeextension' => [
             'PrestaShop\\PrestaShop\\Adapter\\Twig\\LocaleExtension',
             '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\warehouse\\warehousedataprovider' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\warehouse\\warehousedataprovider' => [
             'PrestaShop\\PrestaShop\\Adapter\\Warehouse\\WarehouseDataProvider',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\addon\\addonscollection' => array(
+        ],
+        'prestashop\\prestashop\\core\\addon\\addonscollection' => [
             'PrestaShop\\PrestaShop\\Core\\Addon\\AddonsCollection',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\addon\\login\\exception\\loginerrorexception' => array(
+        ],
+        'prestashop\\prestashop\\core\\addon\\login\\exception\\loginerrorexception' => [
             'PrestaShop\\PrestaShop\\Core\\Addon\\Login\\Exception\\LoginErrorException',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\addon\\module\\exception\\unconfirmedmoduleactionexception' => array(
+        ],
+        'prestashop\\prestashop\\core\\addon\\module\\exception\\unconfirmedmoduleactionexception' => [
             'PrestaShop\\PrestaShop\\Core\\Addon\\Module\\Exception\\UnconfirmedModuleActionException',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\addon\\module\\moduleinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\addon\\module\\moduleinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Addon\\Module\\ModuleInterface',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\addon\\module\\modulemanager' => array(
+        ],
+        'prestashop\\prestashop\\core\\addon\\module\\modulemanager' => [
             'PrestaShop\\PrestaShop\\Core\\Addon\\Module\\ModuleManager',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\addon\\module\\modulerepository' => array(
+        ],
+        'prestashop\\prestashop\\core\\addon\\module\\modulerepository' => [
             'PrestaShop\\PrestaShop\\Core\\Addon\\Module\\ModuleRepository',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\addon\\module\\modulerepositoryinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\addon\\module\\modulerepositoryinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Addon\\Module\\ModuleRepositoryInterface',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\commandbus\\middleware\\commandregistermiddleware' => array(
+        ],
+        'prestashop\\prestashop\\core\\commandbus\\middleware\\commandregistermiddleware' => [
             'PrestaShop\\PrestaShop\\Core\\CommandBus\\Middleware\\CommandRegisterMiddleware',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\commandbus\\tacticiancommandbusadapter' => array(
+        ],
+        'prestashop\\prestashop\\core\\commandbus\\tacticiancommandbusadapter' => [
             'PrestaShop\\PrestaShop\\Core\\CommandBus\\TacticianCommandBusAdapter',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\attachment\\queryhandler\\getattachmentsforlistinghandlerinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\attachment\\queryhandler\\getattachmentsforlistinghandlerinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Attachment\\QueryHandler\\GetAttachmentsForListingHandlerInterface',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\attachment\\query\\getattachmentinformationlist' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\attachment\\query\\getattachmentinformationlist' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Attachment\\Query\\GetAttachmentInformationList',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\cartrule\\queryresult\\editablecartrule' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\cartrule\\queryresult\\editablecartrule' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\CartRule\\QueryResult\\EditableCartRule',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\cartrule\\queryresult\\editablecartruleactions' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\cartrule\\queryresult\\editablecartruleactions' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\CartRule\\QueryResult\\EditableCartRuleActions',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\cartrule\\queryresult\\editablecartruleconditions' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\cartrule\\queryresult\\editablecartruleconditions' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\CartRule\\QueryResult\\EditableCartRuleConditions',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\cartrule\\queryresult\\editablecartruleinformation' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\cartrule\\queryresult\\editablecartruleinformation' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\CartRule\\QueryResult\\EditableCartRuleInformation',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\cartrule\\queryresult\\editablecartruleminimum' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\cartrule\\queryresult\\editablecartruleminimum' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\CartRule\\QueryResult\\EditableCartRuleMinimum',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\cartrule\\queryresult\\editablecartrulereduction' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\cartrule\\queryresult\\editablecartrulereduction' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\CartRule\\QueryResult\\EditableCartRuleReduction',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\cartrule\\queryresult\\editablecartrulerestrictions' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\cartrule\\queryresult\\editablecartrulerestrictions' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\CartRule\\QueryResult\\EditableCartRuleRestrictions',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\cartrule\\valueobject\\cartruleaction\\amountdiscountaction' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\cartrule\\valueobject\\cartruleaction\\amountdiscountaction' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\CartRule\\ValueObject\\CartRuleAction\\AmountDiscountAction',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\cartrule\\valueobject\\cartruleaction\\cartruleactionbuilder' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\cartrule\\valueobject\\cartruleaction\\cartruleactionbuilder' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\CartRule\\ValueObject\\CartRuleAction\\CartRuleActionBuilder',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\cartrule\\valueobject\\cartruleaction\\cartruleactionbuilderinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\cartrule\\valueobject\\cartruleaction\\cartruleactionbuilderinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\CartRule\\ValueObject\\CartRuleAction\\CartRuleActionBuilderInterface',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\cartrule\\valueobject\\cartruleaction\\cartruleactioninterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\cartrule\\valueobject\\cartruleaction\\cartruleactioninterface' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\CartRule\\ValueObject\\CartRuleAction\\CartRuleActionInterface',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\cartrule\\valueobject\\cartruleaction\\freeshippingaction' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\cartrule\\valueobject\\cartruleaction\\freeshippingaction' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\CartRule\\ValueObject\\CartRuleAction\\FreeShippingAction',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\cartrule\\valueobject\\cartruleaction\\giftproductaction' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\cartrule\\valueobject\\cartruleaction\\giftproductaction' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\CartRule\\ValueObject\\CartRuleAction\\GiftProductAction',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\cartrule\\valueobject\\cartruleaction\\percentagediscountaction' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\cartrule\\valueobject\\cartruleaction\\percentagediscountaction' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\CartRule\\ValueObject\\CartRuleAction\\PercentageDiscountAction',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\cartrule\\valueobject\\moneyamountcondition' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\cartrule\\valueobject\\moneyamountcondition' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\CartRule\\ValueObject\\MoneyAmountCondition',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\category\\commandhandler\\deletecategorymenuthumbnailimagehandlerinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\category\\commandhandler\\deletecategorymenuthumbnailimagehandlerinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Category\\CommandHandler\\DeleteCategoryMenuThumbnailImageHandlerInterface',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\category\\command\\deletecategorymenuthumbnailimagecommand' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\category\\command\\deletecategorymenuthumbnailimagecommand' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Category\\Command\\DeleteCategoryMenuThumbnailImageCommand',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\category\\exception\\menuthumbnailslimitexception' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\category\\exception\\menuthumbnailslimitexception' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Category\\Exception\\MenuThumbnailsLimitException',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\category\\valueobject\\menuthumbnailid' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\category\\valueobject\\menuthumbnailid' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Category\\ValueObject\\MenuThumbnailId',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\currency\\commandhandler\\toggleexchangerateautomatizationhandlerinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\currency\\commandhandler\\toggleexchangerateautomatizationhandlerinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Currency\\CommandHandler\\ToggleExchangeRateAutomatizationHandlerInterface',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\currency\\command\\toggleexchangerateautomatizationcommand' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\currency\\command\\toggleexchangerateautomatizationcommand' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Currency\\Command\\ToggleExchangeRateAutomatizationCommand',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\currency\\exception\\automateexchangeratesupdateexception' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\currency\\exception\\automateexchangeratesupdateexception' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Currency\\Exception\\AutomateExchangeRatesUpdateException',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\customer\\queryresult\\referrerinformation' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\customer\\queryresult\\referrerinformation' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Customer\\QueryResult\\ReferrerInformation',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\customer\\valueobject\\email' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\customer\\valueobject\\email' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Customer\\ValueObject\\Email',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\employee\\exception\\cannotdeletewarehousemanagerexception' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\employee\\exception\\cannotdeletewarehousemanagerexception' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Employee\\Exception\\CannotDeleteWarehouseManagerException',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\feature\\exception\\invalidfeatureidexception' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\feature\\exception\\invalidfeatureidexception' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Feature\\Exception\\InvalidFeatureIdException',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\mailtemplate\\commandhandler\\generatethememailtemplatescommandhandler' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\mailtemplate\\commandhandler\\generatethememailtemplatescommandhandler' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\MailTemplate\\CommandHandler\\GenerateThemeMailTemplatesCommandHandler',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\mailtemplate\\commandhandler\\generatethememailtemplatescommandhandlerinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\mailtemplate\\commandhandler\\generatethememailtemplatescommandhandlerinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\MailTemplate\\CommandHandler\\GenerateThemeMailTemplatesCommandHandlerInterface',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\attribute\\commandhandler\\bulkdeleteattributehandlerinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\attribute\\commandhandler\\bulkdeleteattributehandlerinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\AttributeGroup\\Attribute\\CommandHandler\\BulkDeleteAttributeHandlerInterface',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\attribute\\commandhandler\\deleteattributehandlerinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\attribute\\commandhandler\\deleteattributehandlerinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\AttributeGroup\\Attribute\\CommandHandler\\DeleteAttributeHandlerInterface',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\attribute\\command\\bulkdeleteattributecommand' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\attribute\\command\\bulkdeleteattributecommand' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\AttributeGroup\\Attribute\\Command\\BulkDeleteAttributeCommand',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\attribute\\command\\deleteattributecommand' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\attribute\\command\\deleteattributecommand' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\AttributeGroup\\Attribute\\Command\\DeleteAttributeCommand',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\attribute\\exception\\attributeconstraintexception' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\attribute\\exception\\attributeconstraintexception' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\AttributeGroup\\Attribute\\Exception\\AttributeConstraintException',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\attribute\\exception\\attributeexception' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\attribute\\exception\\attributeexception' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\AttributeGroup\\Attribute\\Exception\\AttributeException',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\attribute\\exception\\attributenotfoundexception' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\attribute\\exception\\attributenotfoundexception' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\AttributeGroup\\Attribute\\Exception\\AttributeNotFoundException',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\attribute\\exception\\deleteattributeexception' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\attribute\\exception\\deleteattributeexception' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\AttributeGroup\\Attribute\\Exception\\DeleteAttributeException',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\attribute\\queryresult\\attribute' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\attribute\\queryresult\\attribute' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\AttributeGroup\\Attribute\\QueryResult\\Attribute',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\attribute\\valueobject\\attributeid' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\attribute\\valueobject\\attributeid' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\AttributeGroup\\Attribute\\ValueObject\\AttributeId',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\commandhandler\\bulkdeleteattributegrouphandlerinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\commandhandler\\bulkdeleteattributegrouphandlerinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\AttributeGroup\\CommandHandler\\BulkDeleteAttributeGroupHandlerInterface',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\commandhandler\\deleteattributegrouphandlerinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\commandhandler\\deleteattributegrouphandlerinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\AttributeGroup\\CommandHandler\\DeleteAttributeGroupHandlerInterface',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\command\\bulkdeleteattributegroupcommand' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\command\\bulkdeleteattributegroupcommand' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\AttributeGroup\\Command\\BulkDeleteAttributeGroupCommand',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\command\\deleteattributegroupcommand' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\command\\deleteattributegroupcommand' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\AttributeGroup\\Command\\DeleteAttributeGroupCommand',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\exception\\attributegroupconstraintexception' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\exception\\attributegroupconstraintexception' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\AttributeGroup\\Exception\\AttributeGroupConstraintException',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\exception\\attributegroupexception' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\exception\\attributegroupexception' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\AttributeGroup\\Exception\\AttributeGroupException',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\exception\\attributegroupnotfoundexception' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\exception\\attributegroupnotfoundexception' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\AttributeGroup\\Exception\\AttributeGroupNotFoundException',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\exception\\deleteattributegroupexception' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\exception\\deleteattributegroupexception' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\AttributeGroup\\Exception\\DeleteAttributeGroupException',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\queryhandler\\getattributegrouplisthandlerinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\queryhandler\\getattributegrouplisthandlerinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\AttributeGroup\\QueryHandler\\GetAttributeGroupListHandlerInterface',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\queryresult\\attributegroup' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\queryresult\\attributegroup' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\AttributeGroup\\QueryResult\\AttributeGroup',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\query\\getattributegrouplist' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\query\\getattributegrouplist' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\AttributeGroup\\Query\\GetAttributeGroupList',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\valueobject\\attributegroupid' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\valueobject\\attributegroupid' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\AttributeGroup\\ValueObject\\AttributeGroupId',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\combination\\commandhandler\\removeallassociatedcombinationsuppliershandlerinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\combination\\commandhandler\\removeallassociatedcombinationsuppliershandlerinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\Combination\\CommandHandler\\RemoveAllAssociatedCombinationSuppliersHandlerInterface',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\combination\\commandhandler\\removecombinationcommandhandlerinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\combination\\commandhandler\\removecombinationcommandhandlerinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\Combination\\CommandHandler\\RemoveCombinationCommandHandlerInterface',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\combination\\commandhandler\\setcombinationdefaultsupplierhandlerinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\combination\\commandhandler\\setcombinationdefaultsupplierhandlerinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\Combination\\CommandHandler\\SetCombinationDefaultSupplierHandlerInterface',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\combination\\commandhandler\\setcombinationsuppliershandlerinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\combination\\commandhandler\\setcombinationsuppliershandlerinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\Combination\\CommandHandler\\SetCombinationSuppliersHandlerInterface',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\combination\\commandhandler\\updatecombinationdetailshandlerinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\combination\\commandhandler\\updatecombinationdetailshandlerinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\Combination\\CommandHandler\\UpdateCombinationDetailsHandlerInterface',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\combination\\commandhandler\\updatecombinationfromlistinghandlerinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\combination\\commandhandler\\updatecombinationfromlistinghandlerinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\Combination\\CommandHandler\\UpdateCombinationFromListingHandlerInterface',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\combination\\commandhandler\\updatecombinationpriceshandlerinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\combination\\commandhandler\\updatecombinationpriceshandlerinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\Combination\\CommandHandler\\UpdateCombinationPricesHandlerInterface',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\combination\\commandhandler\\updatecombinationstockhandlerinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\combination\\commandhandler\\updatecombinationstockhandlerinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\Combination\\CommandHandler\\UpdateCombinationStockHandlerInterface',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\combination\\command\\removeallassociatedcombinationsupplierscommand' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\combination\\command\\removeallassociatedcombinationsupplierscommand' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\Combination\\Command\\RemoveAllAssociatedCombinationSuppliersCommand',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\combination\\command\\removecombinationcommand' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\combination\\command\\removecombinationcommand' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\Combination\\Command\\RemoveCombinationCommand',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\combination\\command\\setcombinationdefaultsuppliercommand' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\combination\\command\\setcombinationdefaultsuppliercommand' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\Combination\\Command\\SetCombinationDefaultSupplierCommand',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\combination\\command\\setcombinationsupplierscommand' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\combination\\command\\setcombinationsupplierscommand' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\Combination\\Command\\SetCombinationSuppliersCommand',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\combination\\command\\updatecombinationdetailscommand' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\combination\\command\\updatecombinationdetailscommand' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\Combination\\Command\\UpdateCombinationDetailsCommand',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\combination\\command\\updatecombinationfromlistingcommand' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\combination\\command\\updatecombinationfromlistingcommand' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\Combination\\Command\\UpdateCombinationFromListingCommand',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\combination\\command\\updatecombinationpricescommand' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\combination\\command\\updatecombinationpricescommand' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\Combination\\Command\\UpdateCombinationPricesCommand',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\combination\\command\\updatecombinationstockcommand' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\combination\\command\\updatecombinationstockcommand' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\Combination\\Command\\UpdateCombinationStockCommand',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\combination\\queryresult\\combinationattributeinformation' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\combination\\queryresult\\combinationattributeinformation' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\Combination\\QueryResult\\CombinationAttributeInformation',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\commandhandler\\associateproductattachmenthandlerinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\commandhandler\\associateproductattachmenthandlerinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\CommandHandler\\AssociateProductAttachmentHandlerInterface',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\commandhandler\\removeallassociatedproductattachmentshandlerinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\commandhandler\\removeallassociatedproductattachmentshandlerinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\CommandHandler\\RemoveAllAssociatedProductAttachmentsHandlerInterface',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\commandhandler\\setassociatedproductattachmentshandlerinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\commandhandler\\setassociatedproductattachmentshandlerinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\CommandHandler\\SetAssociatedProductAttachmentsHandlerInterface',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\commandhandler\\updateproductbasicinformationhandlerinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\commandhandler\\updateproductbasicinformationhandlerinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\CommandHandler\\UpdateProductBasicInformationHandlerInterface',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\commandhandler\\updateproductdetailshandlerinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\commandhandler\\updateproductdetailshandlerinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\CommandHandler\\UpdateProductDetailsHandlerInterface',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\commandhandler\\updateproductoptionshandlerinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\commandhandler\\updateproductoptionshandlerinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\CommandHandler\\UpdateProductOptionsHandlerInterface',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\commandhandler\\updateproductpriceshandlerinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\commandhandler\\updateproductpriceshandlerinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\CommandHandler\\UpdateProductPricesHandlerInterface',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\commandhandler\\updateproductseohandlerinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\commandhandler\\updateproductseohandlerinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\CommandHandler\\UpdateProductSeoHandlerInterface',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\commandhandler\\updateproductshippinghandlerinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\commandhandler\\updateproductshippinghandlerinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\CommandHandler\\UpdateProductShippingHandlerInterface',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\commandhandler\\updateproductstatuscommandhandlerinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\commandhandler\\updateproductstatuscommandhandlerinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\CommandHandler\\UpdateProductStatusCommandHandlerInterface',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\commandhandler\\updateproductstatushandlerinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\commandhandler\\updateproductstatushandlerinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\CommandHandler\\UpdateProductStatusHandlerInterface',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\command\\associateproductattachmentcommand' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\command\\associateproductattachmentcommand' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\Command\\AssociateProductAttachmentCommand',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\command\\removeallassociatedproductattachmentscommand' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\command\\removeallassociatedproductattachmentscommand' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\Command\\RemoveAllAssociatedProductAttachmentsCommand',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\command\\setassociatedproductattachmentscommand' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\command\\setassociatedproductattachmentscommand' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\Command\\SetAssociatedProductAttachmentsCommand',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\command\\updateproductbasicinformationcommand' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\command\\updateproductbasicinformationcommand' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\Command\\UpdateProductBasicInformationCommand',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\command\\updateproductdetailscommand' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\command\\updateproductdetailscommand' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\Command\\UpdateProductDetailsCommand',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\command\\updateproductoptionscommand' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\command\\updateproductoptionscommand' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\Command\\UpdateProductOptionsCommand',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\command\\updateproductpricescommand' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\command\\updateproductpricescommand' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\Command\\UpdateProductPricesCommand',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\command\\updateproductseocommand' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\command\\updateproductseocommand' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\Command\\UpdateProductSeoCommand',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\command\\updateproductshippingcommand' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\command\\updateproductshippingcommand' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\Command\\UpdateProductShippingCommand',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\command\\updateproductstatuscommand' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\command\\updateproductstatuscommand' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\Command\\UpdateProductStatusCommand',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\queryresult\\productcategoriesinformation' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\queryresult\\productcategoriesinformation' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\QueryResult\\ProductCategoriesInformation',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\queryresult\\productredirecttarget' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\queryresult\\productredirecttarget' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\QueryResult\\ProductRedirectTarget',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\specificprice\\commandhandler\\addproductspecificpricehandlerinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\specificprice\\commandhandler\\addproductspecificpricehandlerinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\SpecificPrice\\CommandHandler\\AddProductSpecificPriceHandlerInterface',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\specificprice\\commandhandler\\setglobalspecificpricepriorityhandlerinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\specificprice\\commandhandler\\setglobalspecificpricepriorityhandlerinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\SpecificPrice\\CommandHandler\\SetGlobalSpecificPricePriorityHandlerInterface',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\specificprice\\command\\addproductspecificpricecommand' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\specificprice\\command\\addproductspecificpricecommand' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\SpecificPrice\\Command\\AddProductSpecificPriceCommand',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\specificprice\\command\\setglobalspecificpriceprioritycommand' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\specificprice\\command\\setglobalspecificpriceprioritycommand' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\SpecificPrice\\Command\\SetGlobalSpecificPricePriorityCommand',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\specificprice\\queryhandler\\geteditablespecificpriceslisthandlerinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\specificprice\\queryhandler\\geteditablespecificpriceslisthandlerinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\SpecificPrice\\QueryHandler\\GetEditableSpecificPricesListHandlerInterface',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\specificprice\\queryresult\\specificpricelistforediting' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\specificprice\\queryresult\\specificpricelistforediting' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\SpecificPrice\\QueryResult\\SpecificPriceListForEditing',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\specificprice\\query\\geteditablespecificpriceslist' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\specificprice\\query\\geteditablespecificpriceslist' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\SpecificPrice\\Query\\GetEditableSpecificPricesList',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\stock\\commandhandler\\updateproductstockinformationhandlerinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\stock\\commandhandler\\updateproductstockinformationhandlerinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\Stock\\CommandHandler\\UpdateProductStockInformationHandlerInterface',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\stock\\command\\updateproductstockinformationcommand' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\stock\\command\\updateproductstockinformationcommand' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\Stock\\Command\\UpdateProductStockInformationCommand',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\supplier\\commandhandler\\setproductsuppliershandlerinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\supplier\\commandhandler\\setproductsuppliershandlerinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\Supplier\\CommandHandler\\SetProductSuppliersHandlerInterface',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\supplier\\command\\setproductsupplierscommand' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\supplier\\command\\setproductsupplierscommand' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\Supplier\\Command\\SetProductSuppliersCommand',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\supplier\\exception\\defaultproductsuppliernotassociatedexception' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\supplier\\exception\\defaultproductsuppliernotassociatedexception' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\Supplier\\Exception\\DefaultProductSupplierNotAssociatedException',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\supplier\\productsupplier' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\supplier\\productsupplier' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\Supplier\\ProductSupplier',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\supplier\\queryresult\\productsupplierinfo' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\supplier\\queryresult\\productsupplierinfo' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Product\\Supplier\\QueryResult\\ProductSupplierInfo',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\specificprice\\commandhandler\\addspecificpricehandlerinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\specificprice\\commandhandler\\addspecificpricehandlerinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\SpecificPrice\\CommandHandler\\AddSpecificPriceHandlerInterface',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\specificprice\\commandhandler\\deletespecificpricebycartproducthandlerinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\specificprice\\commandhandler\\deletespecificpricebycartproducthandlerinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\SpecificPrice\\CommandHandler\\DeleteSpecificPriceByCartProductHandlerInterface',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\specificprice\\command\\addspecificpricecommand' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\specificprice\\command\\addspecificpricecommand' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\SpecificPrice\\Command\\AddSpecificPriceCommand',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\specificprice\\command\\deletespecificpricebycartproductcommand' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\specificprice\\command\\deletespecificpricebycartproductcommand' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\SpecificPrice\\Command\\DeleteSpecificPriceByCartProductCommand',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\specificprice\\exception\\cannotaddspecificpriceexception' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\specificprice\\exception\\cannotaddspecificpriceexception' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\SpecificPrice\\Exception\\CannotAddSpecificPriceException',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\specificprice\\exception\\cannotsetspecificpriceprioritiesexception' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\specificprice\\exception\\cannotsetspecificpriceprioritiesexception' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\SpecificPrice\\Exception\\CannotSetSpecificPricePrioritiesException',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\specificprice\\exception\\specificpriceconstraintexception' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\specificprice\\exception\\specificpriceconstraintexception' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\SpecificPrice\\Exception\\SpecificPriceConstraintException',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\specificprice\\exception\\specificpriceexception' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\specificprice\\exception\\specificpriceexception' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\SpecificPrice\\Exception\\SpecificPriceException',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\specificprice\\exception\\specificpricenotfoundexception' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\specificprice\\exception\\specificpricenotfoundexception' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\SpecificPrice\\Exception\\SpecificPriceNotFoundException',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\specificprice\\valueobject\\specificpriceid' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\specificprice\\valueobject\\specificpriceid' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\SpecificPrice\\ValueObject\\SpecificPriceId',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\title\\exception\\deletetitleexception' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\title\\exception\\deletetitleexception' => [
             'PrestaShop\\PrestaShop\\Core\\Domain\\Title\\Exception\\DeleteTitleException',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\email\\smtpdataconfigurator' => array(
+        ],
+        'prestashop\\prestashop\\core\\email\\smtpdataconfigurator' => [
             'PrestaShop\\PrestaShop\\Core\\Email\\SmtpDataConfigurator',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\email\\swiftmailervalidation' => array(
+        ],
+        'prestashop\\prestashop\\core\\email\\swiftmailervalidation' => [
             'PrestaShop\\PrestaShop\\Core\\Email\\SwiftMailerValidation',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\featureflag\\featureflagsmodifier' => array(
+        ],
+        'prestashop\\prestashop\\core\\featureflag\\featureflagsmodifier' => [
             'PrestaShop\\PrestaShop\\Core\\FeatureFlag\\FeatureFlagsModifier',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\form\\choiceprovider\\pricereductiontypechoiceprovider' => array(
+        ],
+        'prestashop\\prestashop\\core\\form\\choiceprovider\\pricereductiontypechoiceprovider' => [
             'PrestaShop\\PrestaShop\\Core\\Form\\ChoiceProvider\\PriceReductionTypeChoiceProvider',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\form\\identifiableobject\\commandbuilder\\product\\basicinformationcommandsbuilder' => array(
+        ],
+        'prestashop\\prestashop\\core\\form\\identifiableobject\\commandbuilder\\product\\basicinformationcommandsbuilder' => [
             'PrestaShop\\PrestaShop\\Core\\Form\\IdentifiableObject\\CommandBuilder\\Product\\BasicInformationCommandsBuilder',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\form\\identifiableobject\\commandbuilder\\product\\combination\\combinationdetailscommandsbuilder' => array(
+        ],
+        'prestashop\\prestashop\\core\\form\\identifiableobject\\commandbuilder\\product\\combination\\combinationdetailscommandsbuilder' => [
             'PrestaShop\\PrestaShop\\Core\\Form\\IdentifiableObject\\CommandBuilder\\Product\\Combination\\CombinationDetailsCommandsBuilder',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\form\\identifiableobject\\commandbuilder\\product\\combination\\combinationpricecommandsbuilder' => array(
+        ],
+        'prestashop\\prestashop\\core\\form\\identifiableobject\\commandbuilder\\product\\combination\\combinationpricecommandsbuilder' => [
             'PrestaShop\\PrestaShop\\Core\\Form\\IdentifiableObject\\CommandBuilder\\Product\\Combination\\CombinationPriceCommandsBuilder',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\form\\identifiableobject\\commandbuilder\\product\\combination\\combinationstockcommandsbuilder' => array(
+        ],
+        'prestashop\\prestashop\\core\\form\\identifiableobject\\commandbuilder\\product\\combination\\combinationstockcommandsbuilder' => [
             'PrestaShop\\PrestaShop\\Core\\Form\\IdentifiableObject\\CommandBuilder\\Product\\Combination\\CombinationStockCommandsBuilder',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\form\\identifiableobject\\commandbuilder\\product\\optionscommandsbuilder' => array(
+        ],
+        'prestashop\\prestashop\\core\\form\\identifiableobject\\commandbuilder\\product\\optionscommandsbuilder' => [
             'PrestaShop\\PrestaShop\\Core\\Form\\IdentifiableObject\\CommandBuilder\\Product\\OptionsCommandsBuilder',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\form\\identifiableobject\\commandbuilder\\product\\pricescommandsbuilder' => array(
+        ],
+        'prestashop\\prestashop\\core\\form\\identifiableobject\\commandbuilder\\product\\pricescommandsbuilder' => [
             'PrestaShop\\PrestaShop\\Core\\Form\\IdentifiableObject\\CommandBuilder\\Product\\PricesCommandsBuilder',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\form\\identifiableobject\\commandbuilder\\product\\seocommandsbuilder' => array(
+        ],
+        'prestashop\\prestashop\\core\\form\\identifiableobject\\commandbuilder\\product\\seocommandsbuilder' => [
             'PrestaShop\\PrestaShop\\Core\\Form\\IdentifiableObject\\CommandBuilder\\Product\\SEOCommandsBuilder',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\form\\identifiableobject\\commandbuilder\\product\\shippingcommandsbuilder' => array(
+        ],
+        'prestashop\\prestashop\\core\\form\\identifiableobject\\commandbuilder\\product\\shippingcommandsbuilder' => [
             'PrestaShop\\PrestaShop\\Core\\Form\\IdentifiableObject\\CommandBuilder\\Product\\ShippingCommandsBuilder',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\form\\identifiableobject\\commandbuilder\\product\\stockcommandsbuilder' => array(
+        ],
+        'prestashop\\prestashop\\core\\form\\identifiableobject\\commandbuilder\\product\\stockcommandsbuilder' => [
             'PrestaShop\\PrestaShop\\Core\\Form\\IdentifiableObject\\CommandBuilder\\Product\\StockCommandsBuilder',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\form\\identifiableobject\\datahandler\\combinationitemformdatahandler' => array(
+        ],
+        'prestashop\\prestashop\\core\\form\\identifiableobject\\datahandler\\combinationitemformdatahandler' => [
             'PrestaShop\\PrestaShop\\Core\\Form\\IdentifiableObject\\DataHandler\\CombinationItemFormDataHandler',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\grid\\column\\type\\authorizationserver\\apiaccessesstatescolumn' => array(
+        ],
+        'prestashop\\prestashop\\core\\grid\\column\\type\\authorizationserver\\apiaccessesstatescolumn' => [
             'PrestaShop\\PrestaShop\\Core\\Grid\\Column\\Type\\AuthorizationServer\\ApiAccessesStatesColumn',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\grid\\definition\\factory\\authorizedapplicationgriddefinitionfactory' => array(
+        ],
+        'prestashop\\prestashop\\core\\grid\\definition\\factory\\authorizedapplicationgriddefinitionfactory' => [
             'PrestaShop\\PrestaShop\\Core\\Grid\\Definition\\Factory\\AuthorizedApplicationGridDefinitionFactory',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\grid\\query\\authorizedapplicationquerybuilder' => array(
+        ],
+        'prestashop\\prestashop\\core\\grid\\query\\authorizedapplicationquerybuilder' => [
             'PrestaShop\\PrestaShop\\Core\\Grid\\Query\\AuthorizedApplicationQueryBuilder',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\hook\\hookdispatcherawaretrait' => array(
+        ],
+        'prestashop\\prestashop\\core\\hook\\hookdispatcherawaretrait' => [
             'PrestaShop\\PrestaShop\\Core\\Hook\\HookDispatcherAwareTrait',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\kpi\\row\\kpirowfactory' => array(
+        ],
+        'prestashop\\prestashop\\core\\kpi\\row\\kpirowfactory' => [
             'PrestaShop\\PrestaShop\\Core\\Kpi\\Row\\KpiRowFactory',
             '8.0',
-        ),
-        'prestashop\\prestashop\\core\\product\\productcsvexporter' => array(
+        ],
+        'prestashop\\prestashop\\core\\product\\productcsvexporter' => [
             'PrestaShop\\PrestaShop\\Core\\Product\\ProductCsvExporter',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\product\\productexporterinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\product\\productexporterinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Product\\ProductExporterInterface',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\product\\productinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\product\\productinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Product\\ProductInterface',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\product\\productlistingpresenter' => array(
+        ],
+        'prestashop\\prestashop\\core\\product\\productlistingpresenter' => [
             'PrestaShop\\PrestaShop\\Core\\Product\\ProductListingPresenter',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\product\\productpresenter' => array(
+        ],
+        'prestashop\\prestashop\\core\\product\\productpresenter' => [
             'PrestaShop\\PrestaShop\\Core\\Product\\ProductPresenter',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\product\\search\\sortorderfactory' => array(
+        ],
+        'prestashop\\prestashop\\core\\product\\search\\sortorderfactory' => [
             'PrestaShop\\PrestaShop\\Core\\Product\\Search\\SortOrderFactory',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\product\\search\\urlfragmentserializer' => array(
+        ],
+        'prestashop\\prestashop\\core\\product\\search\\urlfragmentserializer' => [
             'PrestaShop\\PrestaShop\\Core\\Product\\Search\\URLFragmentSerializer',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\search\\filters\\authorizedapplicationsfilters' => array(
+        ],
+        'prestashop\\prestashop\\core\\search\\filters\\authorizedapplicationsfilters' => [
             'PrestaShop\\PrestaShop\\Core\\Search\\Filters\\AuthorizedApplicationsFilters',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\search\\searchparameters' => array(
+        ],
+        'prestashop\\prestashop\\core\\search\\searchparameters' => [
             'PrestaShop\\PrestaShop\\Core\\Search\\SearchParameters',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\search\\searchparametersinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\search\\searchparametersinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Search\\SearchParametersInterface',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\security\\oauth2\\resourceserverinterface' => array(
+        ],
+        'prestashop\\prestashop\\core\\security\\oauth2\\resourceserverinterface' => [
             'PrestaShop\\PrestaShop\\Core\\Security\\OAuth2\\ResourceServerInterface',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\security\\tokenauthenticator' => array(
+        ],
+        'prestashop\\prestashop\\core\\security\\tokenauthenticator' => [
             'PrestaShop\\PrestaShop\\Core\\Security\\TokenAuthenticator',
             '9.0',
-        ),
-        'prestashop\\prestashop\\core\\string\\charactercleaner' => array(
+        ],
+        'prestashop\\prestashop\\core\\string\\charactercleaner' => [
             'PrestaShop\\PrestaShop\\Core\\String\\CharacterCleaner',
             '9.0',
-        ),
-        'qquploadedfileform' => array(
+        ],
+        'qquploadedfileform' => [
             'QqUploadedFileForm',
             '9.0',
-        ),
-        'qquploadedfilexhr' => array(
+        ],
+        'qquploadedfilexhr' => [
             'QqUploadedFileXhr',
             '9.0',
-        ),
-        'referrer' => array(
+        ],
+        'referrer' => [
             'Referrer',
             '8.0',
-        ),
-        'smarty_cacheresource_mysql' => array(
+        ],
+        'smarty_cacheresource_mysql' => [
             'Smarty_CacheResource_Mysql',
             '8.0',
-        ),
-        'windows' => array(
+        ],
+        'windows' => [
             'Windows',
             '8.0',
-        ),
-    ),
-    'methods' => array(
-        'address' => array(
-            'getfieldsvalidate' => array(
+        ],
+    ],
+    'methods' => [
+        'address' => [
+            'getfieldsvalidate' => [
                 'getFieldsValidate',
                 '9.0',
-            ),
-        ),
-        'addressformat' => array(
-            '_getformatdb' => array(
+            ],
+        ],
+        'addressformat' => [
+            '_getformatdb' => [
                 '_getFormatDB',
                 '8.0',
-            ),
-        ),
-        'admincarrierwizardcontroller' => array(
-            'displayfieldname' => array(
+            ],
+        ],
+        'admincarrierwizardcontroller' => [
+            'displayfieldname' => [
                 'displayFieldName',
                 '9.0',
-            ),
-        ),
-        'admincontroller' => array(
-            'addpageheadertoolbarmoduleslistbutton' => array(
+            ],
+        ],
+        'admincontroller' => [
+            'addpageheadertoolbarmoduleslistbutton' => [
                 'addPageHeaderToolBarModulesListButton',
                 '8.0',
-            ),
-            'addtoolbarmoduleslistbutton' => array(
+            ],
+            'addtoolbarmoduleslistbutton' => [
                 'addToolBarModulesListButton',
                 '8.0',
-            ),
-            'ajaxprocessgetmodulequickview' => array(
+            ],
+            'ajaxprocessgetmodulequickview' => [
                 'ajaxProcessGetModuleQuickView',
                 '9.0',
-            ),
-            'displaymoduleoptions' => array(
+            ],
+            'displaymoduleoptions' => [
                 'displayModuleOptions',
                 '9.0',
-            ),
-            'fillmoduledata' => array(
+            ],
+            'fillmoduledata' => [
                 'fillModuleData',
                 '9.0',
-            ),
-            'filtertabmodulelist' => array(
+            ],
+            'filtertabmodulelist' => [
                 'filterTabModuleList',
                 '8.0',
-            ),
-            'getmoduleslist' => array(
+            ],
+            'getmoduleslist' => [
                 'getModulesList',
                 '9.0',
-            ),
-            'initmultistoreheader' => array(
+            ],
+            'initmultistoreheader' => [
                 'initMultistoreHeader',
                 '9.0',
-            ),
-            'inittabmodulelist' => array(
+            ],
+            'inittabmodulelist' => [
                 'initTabModuleList',
                 '8.0',
-            ),
-            'isfresh' => array(
+            ],
+            'isfresh' => [
                 'isFresh',
                 '9.0',
-            ),
-            'l' => array(
+            ],
+            'l' => [
                 'l',
                 '9.0',
-            ),
-            'refresh' => array(
+            ],
+            'refresh' => [
                 'refresh',
                 '9.0',
-            ),
-            'rendermoduleslist' => array(
+            ],
+            'rendermoduleslist' => [
                 'renderModulesList',
                 '8.0',
-            ),
-            'setdeprecatedmedia' => array(
+            ],
+            'setdeprecatedmedia' => [
                 'setDeprecatedMedia',
                 '8.0',
-            ),
-        ),
-        'admindashboardcontroller' => array(
-            'displayajaxgetblogrss' => array(
+            ],
+        ],
+        'admindashboardcontroller' => [
+            'displayajaxgetblogrss' => [
                 'displayAjaxGetBlogRss',
                 '8.0',
-            ),
-        ),
-        'adminimportcontroller' => array(
-            'supplyordersdetailsimportone' => array(
+            ],
+        ],
+        'adminimportcontroller' => [
+            'supplyordersdetailsimportone' => [
                 'supplyOrdersDetailsImportOne',
                 '9.0',
-            ),
-            'supplyordersimportone' => array(
+            ],
+            'supplyordersimportone' => [
                 'supplyOrdersImportOne',
                 '9.0',
-            ),
-        ),
-        'adminmodulespositionscontroller' => array(
-            'initmain' => array(
+            ],
+        ],
+        'adminmodulespositionscontroller' => [
+            'initmain' => [
                 'initMain',
                 '8.0',
-            ),
-        ),
-        'adminpdfcontroller' => array(
-            'generatedeliveryslippdfbyidorder' => array(
+            ],
+        ],
+        'adminpdfcontroller' => [
+            'generatedeliveryslippdfbyidorder' => [
                 'generateDeliverySlipPDFByIdOrder',
                 '9.0',
-            ),
-            'generateinvoicepdfbyidorder' => array(
+            ],
+            'generateinvoicepdfbyidorder' => [
                 'generateInvoicePDFByIdOrder',
                 '9.0',
-            ),
-        ),
-        'admintranslationscontroller' => array(
-            'fileslisttopaths' => array(
+            ],
+        ],
+        'admintranslationscontroller' => [
+            'fileslisttopaths' => [
                 'filesListToPaths',
                 '9.0',
-            ),
-            'filtertranslationfiles' => array(
+            ],
+            'filtertranslationfiles' => [
                 'filterTranslationFiles',
                 '9.0',
-            ),
-            'initformfields' => array(
+            ],
+            'initformfields' => [
                 'initFormFields',
                 '9.0',
-            ),
-            'submitexportlang' => array(
+            ],
+            'submitexportlang' => [
                 'submitExportLang',
                 '9.0',
-            ),
-            'submitimportlang' => array(
+            ],
+            'submitimportlang' => [
                 'submitImportLang',
                 '9.0',
-            ),
-        ),
-        'cms' => array(
-            'geturlrewriteinformations' => array(
+            ],
+        ],
+        'cms' => [
+            'geturlrewriteinformations' => [
                 'getUrlRewriteInformations',
                 '9.0',
-            ),
-        ),
-        'cmscategory' => array(
-            'geturlrewriteinformations' => array(
+            ],
+        ],
+        'cmscategory' => [
+            'geturlrewriteinformations' => [
                 'getUrlRewriteInformations',
                 '9.0',
-            ),
-            'searchbynameandparentcmscategoryid' => array(
+            ],
+            'searchbynameandparentcmscategoryid' => [
                 'searchByNameAndParentCMSCategoryId',
                 '8.0',
-            ),
-        ),
-        'carrier' => array(
-            'getcarriernamefromshopname' => array(
+            ],
+        ],
+        'carrier' => [
+            'getcarriernamefromshopname' => [
                 'getCarrierNameFromShopName',
                 '8.0',
-            ),
-        ),
-        'cart' => array(
-            '_updatecustomizationquantity' => array(
+            ],
+        ],
+        'cart' => [
+            '_updatecustomizationquantity' => [
                 '_updateCustomizationQuantity',
                 '9.0',
-            ),
-            'addextracarriers' => array(
+            ],
+            'addextracarriers' => [
                 'addExtraCarriers',
                 '8.0',
-            ),
-            'checkdiscountvalidity' => array(
+            ],
+            'checkdiscountvalidity' => [
                 'checkDiscountValidity',
                 '8.0',
-            ),
-            'containsproduct' => array(
+            ],
+            'containsproduct' => [
                 'containsProduct',
                 '9.0',
-            ),
-            'deletepicturetoproduct' => array(
+            ],
+            'deletepicturetoproduct' => [
                 'deletePictureToProduct',
                 '8.0',
-            ),
-            'getdeliveryaddresseswithoutcarriers' => array(
+            ],
+            'getdeliveryaddresseswithoutcarriers' => [
                 'getDeliveryAddressesWithoutCarriers',
                 '9.0',
-            ),
-            'getordershippingcost' => array(
+            ],
+            'getordershippingcost' => [
                 'getOrderShippingCost',
                 '8.0',
-            ),
-            'gettaxesaverageused' => array(
+            ],
+            'gettaxesaverageused' => [
                 'getTaxesAverageUsed',
                 '8.0',
-            ),
-            'replacezerobyshopname' => array(
+            ],
+            'replacezerobyshopname' => [
                 'replaceZeroByShopName',
                 '8.0',
-            ),
-            'simulatecarriersoutput' => array(
+            ],
+            'simulatecarriersoutput' => [
                 'simulateCarriersOutput',
                 '9.0',
-            ),
-        ),
-        'cartrule' => array(
-            'checkproductrestrictions' => array(
+            ],
+        ],
+        'cartrule' => [
+            'checkproductrestrictions' => [
                 'checkProductRestrictions',
                 '8.0',
-            ),
-        ),
-        'category' => array(
-            '_subtree' => array(
+            ],
+        ],
+        'category' => [
+            '_subtree' => [
                 '_subTree',
                 '8.0',
-            ),
-            'getcategoryinformations' => array(
+            ],
+            'getcategoryinformations' => [
                 'getCategoryInformations',
                 '8.0',
-            ),
-            'geturlrewriteinformation' => array(
+            ],
+            'geturlrewriteinformation' => [
                 'getUrlRewriteInformation',
                 '9.0',
-            ),
-            'geturlrewriteinformations' => array(
+            ],
+            'geturlrewriteinformations' => [
                 'getUrlRewriteInformations',
                 '8.0',
-            ),
-        ),
-        'combination' => array(
-            'loadstockdata' => array(
+            ],
+        ],
+        'combination' => [
+            'loadstockdata' => [
                 'loadStockData',
                 '8.0',
-            ),
-        ),
-        'configuration' => array(
-            'getint' => array(
+            ],
+        ],
+        'configuration' => [
+            'getint' => [
                 'getInt',
                 '8.0',
-            ),
-        ),
-        'controller' => array(
-            'addjquery' => array(
+            ],
+        ],
+        'controller' => [
+            'addjquery' => [
                 'addJquery',
                 '9.0',
-            ),
-            'ajaxdie' => array(
+            ],
+            'ajaxdie' => [
                 'ajaxDie',
                 '9.0',
-            ),
-        ),
-        'cookie' => array(
-            '_setcookie' => array(
+            ],
+        ],
+        'cookie' => [
+            '_setcookie' => [
                 '_setcookie',
                 '8.0',
-            ),
-            'islogged' => array(
+            ],
+            'islogged' => [
                 'isLogged',
                 '8.0',
-            ),
-            'isloggedback' => array(
+            ],
+            'isloggedback' => [
                 'isLoggedBack',
                 '8.0',
-            ),
-        ),
-        'currency' => array(
-            'getconversationrate' => array(
+            ],
+        ],
+        'currency' => [
+            'getconversationrate' => [
                 'getConversationRate',
                 '9.0',
-            ),
-        ),
-        'dbpdo' => array(
-            '_getpdo' => array(
+            ],
+        ],
+        'dbpdo' => [
+            '_getpdo' => [
                 '_getPDO',
                 '8.0',
-            ),
-        ),
-        'frontcontroller' => array(
-            'addcolorstoproductlist' => array(
+            ],
+        ],
+        'frontcontroller' => [
+            'addcolorstoproductlist' => [
                 'addColorsToProductList',
                 '9.0',
-            ),
-            'addmedia' => array(
+            ],
+            'addmedia' => [
                 'addMedia',
                 '8.0',
-            ),
-            'getcolorslistcacheid' => array(
+            ],
+            'getcolorslistcacheid' => [
                 'getColorsListCacheId',
                 '9.0',
-            ),
-            'removemedia' => array(
+            ],
+            'removemedia' => [
                 'removeMedia',
                 '8.0',
-            ),
-            'usemobiletheme' => array(
+            ],
+            'usemobiletheme' => [
                 'useMobileTheme',
                 '9.0',
-            ),
-        ),
-        'groupreduction' => array(
-            'getgroupbycategoryid' => array(
+            ],
+        ],
+        'groupreduction' => [
+            'getgroupbycategoryid' => [
                 'getGroupByCategoryId',
                 '8.0',
-            ),
-            'getgroupreductionbycategoryid' => array(
+            ],
+            'getgroupreductionbycategoryid' => [
                 'getGroupReductionByCategoryId',
                 '8.0',
-            ),
-        ),
-        'helper' => array(
-            'l' => array(
+            ],
+        ],
+        'helper' => [
+            'l' => [
                 'l',
                 '8.0',
-            ),
-            'renderadmincategorietree' => array(
+            ],
+            'renderadmincategorietree' => [
                 'renderAdminCategorieTree',
                 '8.0',
-            ),
-            'rendermoduleslist' => array(
+            ],
+            'rendermoduleslist' => [
                 'renderModulesList',
                 '8.0',
-            ),
-            'rendershoplist' => array(
+            ],
+            'rendershoplist' => [
                 'renderShopList',
                 '8.0',
-            ),
-        ),
-        'hook' => array(
-            'gethookaliaslist' => array(
+            ],
+        ],
+        'hook' => [
+            'gethookaliaslist' => [
                 'getHookAliasList',
                 '8.0',
-            ),
-            'getretrohookname' => array(
+            ],
+            'getretrohookname' => [
                 'getRetroHookName',
                 '8.0',
-            ),
-        ),
-        'imagetype' => array(
-            'getformatedname' => array(
+            ],
+        ],
+        'imagetype' => [
+            'getformatedname' => [
                 'getFormatedName',
                 '8.0',
-            ),
-        ),
-        'language' => array(
-            '_copynoneflag' => array(
+            ],
+        ],
+        'language' => [
+            '_copynoneflag' => [
                 '_copyNoneFlag',
                 '8.0',
-            ),
-            'getlanguagepacklistcontent' => array(
+            ],
+            'getlanguagepacklistcontent' => [
                 'getLanguagePackListContent',
                 '9.0',
-            ),
-            'installemailslanguagepack' => array(
+            ],
+            'installemailslanguagepack' => [
                 'installEmailsLanguagePack',
                 '8.0',
-            ),
-            'recursedeletedir' => array(
+            ],
+            'recursedeletedir' => [
                 'recurseDeleteDir',
                 '8.0',
-            ),
-        ),
-        'media' => array(
-            'ccccss' => array(
+            ],
+        ],
+        'media' => [
+            'ccccss' => [
                 'cccCss',
                 '9.0',
-            ),
-            'cccjs' => array(
+            ],
+            'cccjs' => [
                 'cccJS',
                 '9.0',
-            ),
-            'deferinlinescripts' => array(
+            ],
+            'deferinlinescripts' => [
                 'deferInlineScripts',
                 '9.0',
-            ),
-            'deferscript' => array(
+            ],
+            'deferscript' => [
                 'deferScript',
                 '9.0',
-            ),
-            'getbacktracklimit' => array(
+            ],
+            'getbacktracklimit' => [
                 'getBackTrackLimit',
                 '9.0',
-            ),
-            'getinlinescript' => array(
+            ],
+            'getinlinescript' => [
                 'getInlineScript',
                 '9.0',
-            ),
-            'getjquerypath' => array(
+            ],
+            'getjquerypath' => [
                 'getJqueryPath',
                 '8.0',
-            ),
-            'minifycss' => array(
+            ],
+            'minifycss' => [
                 'minifyCSS',
                 '9.0',
-            ),
-            'packjs' => array(
+            ],
+            'packjs' => [
                 'packJS',
                 '9.0',
-            ),
-            'replacebyabsoluteurl' => array(
+            ],
+            'replacebyabsoluteurl' => [
                 'replaceByAbsoluteURL',
                 '9.0',
-            ),
-        ),
-        'module' => array(
-            'checkmodulefromaddonsapi' => array(
+            ],
+        ],
+        'module' => [
+            'checkmodulefromaddonsapi' => [
                 'checkModuleFromAddonsApi',
                 '8.0',
-            ),
-            'copymodaddonsimg' => array(
+            ],
+            'copymodaddonsimg' => [
                 'copyModAddonsImg',
                 '9.0',
-            ),
-            'deletetrustedxmlcache' => array(
+            ],
+            'deletetrustedxmlcache' => [
                 'deleteTrustedXmlCache',
                 '8.0',
-            ),
-            'displayflags' => array(
+            ],
+            'displayflags' => [
                 'displayFlags',
                 '9.0',
-            ),
-            'generatetrustedxml' => array(
+            ],
+            'generatetrustedxml' => [
                 'generateTrustedXml',
                 '8.0',
-            ),
-            'isenabledformobiledevices' => array(
+            ],
+            'isenabledformobiledevices' => [
                 'isEnabledForMobileDevices',
                 '9.0',
-            ),
-            'ismoduletrusted' => array(
+            ],
+            'ismoduletrusted' => [
                 'isModuleTrusted',
                 '8.0',
-            ),
-        ),
-        'objectmodel' => array(
-            'gettranslationsfields' => array(
+            ],
+        ],
+        'objectmodel' => [
+            'gettranslationsfields' => [
                 'getTranslationsFields',
                 '9.0',
-            ),
-            'getvalidationrules' => array(
+            ],
+            'getvalidationrules' => [
                 'getValidationRules',
                 '9.0',
-            ),
-            'maketranslationfields' => array(
+            ],
+            'maketranslationfields' => [
                 'makeTranslationFields',
                 '9.0',
-            ),
-            'setdefinitionretrocompatibility' => array(
+            ],
+            'setdefinitionretrocompatibility' => [
                 'setDefinitionRetrocompatibility',
                 '9.0',
-            ),
-        ),
-        'order' => array(
-            'adddiscount' => array(
+            ],
+        ],
+        'order' => [
+            'adddiscount' => [
                 'addDiscount',
                 '9.0',
-            ),
-            'getdiscounts' => array(
+            ],
+            'getdiscounts' => [
                 'getDiscounts',
                 '9.0',
-            ),
-            'getinvoice' => array(
+            ],
+            'getinvoice' => [
                 'getInvoice',
                 '9.0',
-            ),
-            'getorderbycartid' => array(
+            ],
+            'getorderbycartid' => [
                 'getOrderByCartId',
                 '9.0',
-            ),
-            'getorderidsbystatus' => array(
+            ],
+            'getorderidsbystatus' => [
                 'getOrderIdsByStatus',
                 '9.0',
-            ),
-            'getordersidinvoicebydate' => array(
+            ],
+            'getordersidinvoicebydate' => [
                 'getOrdersIdInvoiceByDate',
                 '9.0',
-            ),
-            'getwscurrentstate' => array(
+            ],
+            'getwscurrentstate' => [
                 'getWsCurrentState',
                 '9.0',
-            ),
-        ),
-        'orderdetail' => array(
-            'checkproductstock' => array(
+            ],
+        ],
+        'orderdetail' => [
+            'checkproductstock' => [
                 'checkProductStock',
                 '8.0',
-            ),
-        ),
-        'orderhistory' => array(
-            'getlastorderstate' => array(
+            ],
+        ],
+        'orderhistory' => [
+            'getlastorderstate' => [
                 'getLastOrderState',
                 '8.0',
-            ),
-        ),
-        'orderpayment' => array(
-            'getbyorderid' => array(
+            ],
+        ],
+        'orderpayment' => [
+            'getbyorderid' => [
                 'getByOrderId',
                 '8.0',
-            ),
-        ),
-        'orderslip' => array(
-            'createorderslip' => array(
+            ],
+        ],
+        'orderslip' => [
+            'createorderslip' => [
                 'createOrderSlip',
                 '8.0',
-            ),
-        ),
-        'paymentmodule' => array(
-            'formatproductandvoucherforemail' => array(
+            ],
+        ],
+        'paymentmodule' => [
+            'formatproductandvoucherforemail' => [
                 'formatProductAndVoucherForEmail',
                 '8.0',
-            ),
-        ),
-        'prestashopbundle\\command\\themeenablercommand' => array(
-            'init' => array(
+            ],
+        ],
+        'prestashopbundle\\command\\themeenablercommand' => [
+            'init' => [
                 'init',
                 '8.0',
-            ),
-        ),
-        'prestashopbundle\\controller\\admin\\commoncontroller' => array(
-            'recommendedmodulesaction' => array(
+            ],
+        ],
+        'prestashopbundle\\controller\\admin\\commoncontroller' => [
+            'recommendedmodulesaction' => [
                 'recommendedModulesAction',
                 '8.0',
-            ),
-            'renderfieldaction' => array(
+            ],
+            'renderfieldaction' => [
                 'renderFieldAction',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\controller\\admin\\configure\\advancedparameters\\administrationcontroller' => array(
-            'getgeneralformhandler' => array(
+            ],
+        ],
+        'prestashopbundle\\controller\\admin\\configure\\advancedparameters\\administrationcontroller' => [
+            'getgeneralformhandler' => [
                 'getGeneralFormHandler',
                 '9.0',
-            ),
-            'getnotificationsformhandler' => array(
+            ],
+            'getnotificationsformhandler' => [
                 'getNotificationsFormHandler',
                 '9.0',
-            ),
-            'getuploadquotaformhandler' => array(
+            ],
+            'getuploadquotaformhandler' => [
                 'getUploadQuotaFormHandler',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\controller\\admin\\configure\\advancedparameters\\backupcontroller' => array(
-            'getbackupformhandler' => array(
+            ],
+        ],
+        'prestashopbundle\\controller\\admin\\configure\\advancedparameters\\backupcontroller' => [
+            'getbackupformhandler' => [
                 'getBackupFormHandler',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\controller\\admin\\configure\\advancedparameters\\emailcontroller' => array(
-            'getemailconfigurationformhandler' => array(
+            ],
+        ],
+        'prestashopbundle\\controller\\admin\\configure\\advancedparameters\\emailcontroller' => [
+            'getemailconfigurationformhandler' => [
                 'getEmailConfigurationFormHandler',
                 '9.0',
-            ),
-            'searchaction' => array(
+            ],
+            'searchaction' => [
                 'searchAction',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\controller\\admin\\configure\\advancedparameters\\employeecontroller' => array(
-            'getemployeeformbuilder' => array(
+            ],
+        ],
+        'prestashopbundle\\controller\\admin\\configure\\advancedparameters\\employeecontroller' => [
+            'getemployeeformbuilder' => [
                 'getEmployeeFormBuilder',
                 '9.0',
-            ),
-            'getemployeeformhandler' => array(
+            ],
+            'getemployeeformhandler' => [
                 'getEmployeeFormHandler',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\controller\\admin\\configure\\advancedparameters\\performancecontroller' => array(
-            'getcachingformhandler' => array(
+            ],
+        ],
+        'prestashopbundle\\controller\\admin\\configure\\advancedparameters\\performancecontroller' => [
+            'getcachingformhandler' => [
                 'getCachingFormHandler',
                 '9.0',
-            ),
-            'getcombinecompresscacheformhandler' => array(
+            ],
+            'getcombinecompresscacheformhandler' => [
                 'getCombineCompressCacheFormHandler',
                 '9.0',
-            ),
-            'getdebugmodeformhandler' => array(
+            ],
+            'getdebugmodeformhandler' => [
                 'getDebugModeFormHandler',
                 '9.0',
-            ),
-            'getmediaserversformhandler' => array(
+            ],
+            'getmediaserversformhandler' => [
                 'getMediaServersFormHandler',
                 '9.0',
-            ),
-            'getmemcacheformbuilder' => array(
+            ],
+            'getmemcacheformbuilder' => [
                 'getMemcacheFormBuilder',
                 '9.0',
-            ),
-            'getoptionalfeaturesformhandler' => array(
+            ],
+            'getoptionalfeaturesformhandler' => [
                 'getOptionalFeaturesFormHandler',
                 '9.0',
-            ),
-            'getsmartyformhandler' => array(
+            ],
+            'getsmartyformhandler' => [
                 'getSmartyFormHandler',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\controller\\admin\\configure\\advancedparameters\\securitycontroller' => array(
-            'getgeneralformhandler' => array(
+            ],
+        ],
+        'prestashopbundle\\controller\\admin\\configure\\advancedparameters\\securitycontroller' => [
+            'getgeneralformhandler' => [
                 'getGeneralFormHandler',
                 '9.0',
-            ),
-            'getpasswordpolicyformhandler' => array(
+            ],
+            'getpasswordpolicyformhandler' => [
                 'getPasswordPolicyFormHandler',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\controller\\admin\\configure\\advancedparameters\\sqlmanagercontroller' => array(
-            'getrepository' => array(
+            ],
+        ],
+        'prestashopbundle\\controller\\admin\\configure\\advancedparameters\\sqlmanagercontroller' => [
+            'getrepository' => [
                 'getRepository',
                 '9.0',
-            ),
-            'getsettingsformhandler' => array(
+            ],
+            'getsettingsformhandler' => [
                 'getSettingsFormHandler',
                 '9.0',
-            ),
-            'getsqlrequestformbuilder' => array(
+            ],
+            'getsqlrequestformbuilder' => [
                 'getSqlRequestFormBuilder',
                 '9.0',
-            ),
-            'getsqlrequestformhandler' => array(
+            ],
+            'getsqlrequestformhandler' => [
                 'getSqlRequestFormHandler',
                 '9.0',
-            ),
-            'searchaction' => array(
+            ],
+            'searchaction' => [
                 'searchAction',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\controller\\admin\\configure\\advancedparameters\\webservicecontroller' => array(
-            'searchaction' => array(
+            ],
+        ],
+        'prestashopbundle\\controller\\admin\\configure\\advancedparameters\\webservicecontroller' => [
+            'searchaction' => [
                 'searchAction',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\controller\\admin\\configure\\shopparameters\\contactscontroller' => array(
-            'searchaction' => array(
+            ],
+        ],
+        'prestashopbundle\\controller\\admin\\configure\\shopparameters\\contactscontroller' => [
+            'searchaction' => [
                 'searchAction',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\controller\\admin\\configure\\shopparameters\\metacontroller' => array(
-            'getseooptionsformhandler' => array(
+            ],
+        ],
+        'prestashopbundle\\controller\\admin\\configure\\shopparameters\\metacontroller' => [
+            'getseooptionsformhandler' => [
                 'getSeoOptionsFormHandler',
                 '9.0',
-            ),
-            'getsetupurlsformhandler' => array(
+            ],
+            'getsetupurlsformhandler' => [
                 'getSetUpUrlsFormHandler',
                 '9.0',
-            ),
-            'getshopurlsformhandler' => array(
+            ],
+            'getshopurlsformhandler' => [
                 'getShopUrlsFormHandler',
                 '9.0',
-            ),
-            'geturlschemaformhandler' => array(
+            ],
+            'geturlschemaformhandler' => [
                 'getUrlSchemaFormHandler',
                 '9.0',
-            ),
-            'renderform' => array(
+            ],
+            'renderform' => [
                 'renderForm',
                 '9.0',
-            ),
-            'searchaction' => array(
+            ],
+            'searchaction' => [
                 'searchAction',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\controller\\admin\\configure\\shopparameters\\orderpreferencescontroller' => array(
-            'getgeneralformhandler' => array(
+            ],
+        ],
+        'prestashopbundle\\controller\\admin\\configure\\shopparameters\\orderpreferencescontroller' => [
+            'getgeneralformhandler' => [
                 'getGeneralFormHandler',
                 '9.0',
-            ),
-            'getgiftoptionsformhandler' => array(
+            ],
+            'getgiftoptionsformhandler' => [
                 'getGiftOptionsFormHandler',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\controller\\admin\\configure\\shopparameters\\productpreferencescontroller' => array(
-            'getgeneralformhandler' => array(
+            ],
+        ],
+        'prestashopbundle\\controller\\admin\\configure\\shopparameters\\productpreferencescontroller' => [
+            'getgeneralformhandler' => [
                 'getGeneralFormHandler',
                 '9.0',
-            ),
-            'getpageformhandler' => array(
+            ],
+            'getpageformhandler' => [
                 'getPageFormHandler',
                 '9.0',
-            ),
-            'getpaginationformhandler' => array(
+            ],
+            'getpaginationformhandler' => [
                 'getPaginationFormHandler',
                 '9.0',
-            ),
-            'getstockformhandler' => array(
+            ],
+            'getstockformhandler' => [
                 'getStockFormHandler',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\controller\\admin\\frameworkbundleadmincontroller' => array(
-            'overviewaction' => array(
+            ],
+        ],
+        'prestashopbundle\\controller\\admin\\frameworkbundleadmincontroller' => [
+            'overviewaction' => [
                 'overviewAction',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\controller\\admin\\improve\\design\\themecontroller' => array(
-            'getlogosuploadform' => array(
+            ],
+        ],
+        'prestashopbundle\\controller\\admin\\improve\\design\\themecontroller' => [
+            'getlogosuploadform' => [
                 'getLogosUploadForm',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\controller\\admin\\improve\\international\\currencycontroller' => array(
-            'searchaction' => array(
+            ],
+        ],
+        'prestashopbundle\\controller\\admin\\improve\\international\\currencycontroller' => [
+            'searchaction' => [
                 'searchAction',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\controller\\admin\\improve\\international\\geolocationcontroller' => array(
-            'getgeolocationbyipaddressformhandler' => array(
+            ],
+        ],
+        'prestashopbundle\\controller\\admin\\improve\\international\\geolocationcontroller' => [
+            'getgeolocationbyipaddressformhandler' => [
                 'getGeolocationByIpAddressFormHandler',
                 '9.0',
-            ),
-            'getgeolocationoptionsformhandler' => array(
+            ],
+            'getgeolocationoptionsformhandler' => [
                 'getGeolocationOptionsFormHandler',
                 '9.0',
-            ),
-            'getgeolocationwhitelistformhandler' => array(
+            ],
+            'getgeolocationwhitelistformhandler' => [
                 'getGeolocationWhitelistFormHandler',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\controller\\admin\\improve\\international\\languagecontroller' => array(
-            'searchgridaction' => array(
+            ],
+        ],
+        'prestashopbundle\\controller\\admin\\improve\\international\\languagecontroller' => [
+            'searchgridaction' => [
                 'searchGridAction',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\controller\\admin\\improve\\international\\taxcontroller' => array(
-            'searchaction' => array(
+            ],
+        ],
+        'prestashopbundle\\controller\\admin\\improve\\international\\taxcontroller' => [
+            'searchaction' => [
                 'searchAction',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\controller\\admin\\improve\\international\\taxrulesgroupcontroller' => array(
-            'getformbuilder' => array(
+            ],
+        ],
+        'prestashopbundle\\controller\\admin\\improve\\international\\taxrulesgroupcontroller' => [
+            'getformbuilder' => [
                 'getFormBuilder',
                 '9.0',
-            ),
-            'getformhandler' => array(
+            ],
+            'getformhandler' => [
                 'getFormHandler',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\controller\\admin\\improve\\modulecontroller' => array(
-            'catalogaction' => array(
+            ],
+        ],
+        'prestashopbundle\\controller\\admin\\improve\\modulecontroller' => [
+            'catalogaction' => [
                 'catalogAction',
                 '8.0',
-            ),
-            'getmodulecartaction' => array(
+            ],
+            'getmodulecartaction' => [
                 'getModuleCartAction',
                 '8.0',
-            ),
-            'getpreferredmodulesaction' => array(
+            ],
+            'getpreferredmodulesaction' => [
                 'getPreferredModulesAction',
                 '8.0',
-            ),
-            'refreshcatalogaction' => array(
+            ],
+            'refreshcatalogaction' => [
                 'refreshCatalogAction',
                 '8.0',
-            ),
-        ),
-        'prestashopbundle\\controller\\admin\\improve\\modules\\moduleabstractcontroller' => array(
-            'getaddonsconnecttoolbar' => array(
+            ],
+        ],
+        'prestashopbundle\\controller\\admin\\improve\\modules\\moduleabstractcontroller' => [
+            'getaddonsconnecttoolbar' => [
                 'getAddonsConnectToolbar',
                 '8.0',
-            ),
-        ),
-        'prestashopbundle\\controller\\admin\\improve\\shipping\\preferencescontroller' => array(
-            'getcarrieroptionsformhandler' => array(
+            ],
+        ],
+        'prestashopbundle\\controller\\admin\\improve\\shipping\\preferencescontroller' => [
+            'getcarrieroptionsformhandler' => [
                 'getCarrierOptionsFormHandler',
                 '9.0',
-            ),
-            'gethandlingformhandler' => array(
+            ],
+            'gethandlingformhandler' => [
                 'getHandlingFormHandler',
                 '9.0',
-            ),
-            'renderform' => array(
+            ],
+            'renderform' => [
                 'renderForm',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\controller\\admin\\sell\\catalog\\categorycontroller' => array(
-            'deletemenuthumbnailaction' => array(
+            ],
+        ],
+        'prestashopbundle\\controller\\admin\\sell\\catalog\\categorycontroller' => [
+            'deletemenuthumbnailaction' => [
                 'deleteMenuThumbnailAction',
                 '9.0',
-            ),
-            'searchgridaction' => array(
+            ],
+            'searchgridaction' => [
                 'searchGridAction',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\controller\\admin\\sell\\catalog\\featurecontroller' => array(
-            'getcontrollerconfiguration' => array(
+            ],
+        ],
+        'prestashopbundle\\controller\\admin\\sell\\catalog\\featurecontroller' => [
+            'getcontrollerconfiguration' => [
                 'getControllerConfiguration',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\controller\\admin\\sell\\catalog\\product\\combinationcontroller' => array(
-            'getlistidsaction' => array(
+            ],
+        ],
+        'prestashopbundle\\controller\\admin\\sell\\catalog\\product\\combinationcontroller' => [
+            'getlistidsaction' => [
                 'getListIdsAction',
                 '8.0',
-            ),
-            'removeaction' => array(
+            ],
+            'removeaction' => [
                 'removeAction',
                 '8.0',
-            ),
-        ),
-        'prestashopbundle\\controller\\admin\\sell\\catalog\\product\\imagecontroller' => array(
-            'getimagesaction' => array(
+            ],
+        ],
+        'prestashopbundle\\controller\\admin\\sell\\catalog\\product\\imagecontroller' => [
+            'getimagesaction' => [
                 'getImagesAction',
                 '8.0',
-            ),
-        ),
-        'prestashopbundle\\controller\\admin\\sell\\customerservice\\customerthreadcontroller' => array(
-            'updatestatusaction' => array(
+            ],
+        ],
+        'prestashopbundle\\controller\\admin\\sell\\customerservice\\customerthreadcontroller' => [
+            'updatestatusaction' => [
                 'updateStatusAction',
                 '8.0',
-            ),
-        ),
-        'prestashopbundle\\controller\\admin\\sell\\customer\\customercontroller' => array(
-            'searchgridaction' => array(
+            ],
+        ],
+        'prestashopbundle\\controller\\admin\\sell\\customer\\customercontroller' => [
+            'searchgridaction' => [
                 'searchGridAction',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\controller\\admin\\sell\\order\\creditslipcontroller' => array(
-            'searchaction' => array(
+            ],
+        ],
+        'prestashopbundle\\controller\\admin\\sell\\order\\creditslipcontroller' => [
+            'searchaction' => [
                 'searchAction',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\datacollector\\hookdatacollector' => array(
-            'getcasters' => array(
+            ],
+        ],
+        'prestashopbundle\\datacollector\\hookdatacollector' => [
+            'getcasters' => [
                 'getCasters',
                 '9.0',
-            ),
-            'unserialize' => array(
+            ],
+            'unserialize' => [
                 'unserialize',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\entity\\attributegrouplang' => array(
-            'getid' => array(
+            ],
+        ],
+        'prestashopbundle\\entity\\attributegrouplang' => [
+            'getid' => [
                 'getId',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\entity\\attributelang' => array(
-            'getid' => array(
+            ],
+        ],
+        'prestashopbundle\\entity\\attributelang' => [
+            'getid' => [
                 'getId',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\entity\\productdownload' => array(
-            'setid' => array(
+            ],
+        ],
+        'prestashopbundle\\entity\\productdownload' => [
+            'setid' => [
                 'setId',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\entity\\repository\\attributegrouprepository' => array(
-            'listorderedattributegroups' => array(
+            ],
+        ],
+        'prestashopbundle\\entity\\repository\\attributegrouprepository' => [
+            'listorderedattributegroups' => [
                 'listOrderedAttributeGroups',
                 '8.0',
-            ),
-        ),
-        'prestashopbundle\\entity\\repository\\logrepository' => array(
-            'getcountquerybuilder' => array(
+            ],
+        ],
+        'prestashopbundle\\entity\\repository\\logrepository' => [
+            'getcountquerybuilder' => [
                 'getCountQueryBuilder',
                 '9.0',
-            ),
-            'getsearchquerybuilder' => array(
+            ],
+            'getsearchquerybuilder' => [
                 'getSearchQueryBuilder',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\entity\\repository\\requestsqlrepository' => array(
-            'getcountquerybuilder' => array(
+            ],
+        ],
+        'prestashopbundle\\entity\\repository\\requestsqlrepository' => [
+            'getcountquerybuilder' => [
                 'getCountQueryBuilder',
                 '9.0',
-            ),
-            'getsearchquerybuilder' => array(
+            ],
+            'getsearchquerybuilder' => [
                 'getSearchQueryBuilder',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\entity\\tab' => array(
-            'gethidehostmode' => array(
+            ],
+        ],
+        'prestashopbundle\\entity\\tab' => [
+            'gethidehostmode' => [
                 'getHideHostMode',
                 '8.0',
-            ),
-        ),
-        'prestashopbundle\\entity\\tablang' => array(
-            'getid' => array(
+            ],
+        ],
+        'prestashopbundle\\entity\\tablang' => [
+            'getid' => [
                 'getId',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\form\\admin\\configure\\advancedparameters\\employee\\employeetype' => array(
-            'buildview' => array(
+            ],
+        ],
+        'prestashopbundle\\form\\admin\\configure\\advancedparameters\\employee\\employeetype' => [
+            'buildview' => [
                 'buildView',
                 '8.0',
-            ),
-        ),
-        'prestashopbundle\\form\\admin\\configure\\shopparameters\\general\\preferencestype' => array(
-            'setissecure' => array(
+            ],
+        ],
+        'prestashopbundle\\form\\admin\\configure\\shopparameters\\general\\preferencestype' => [
+            'setissecure' => [
                 'setIsSecure',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\form\\admin\\configure\\shopparameters\\productpreferences\\pageformdataprovider' => array(
-            'validate' => array(
+            ],
+        ],
+        'prestashopbundle\\form\\admin\\configure\\shopparameters\\productpreferences\\pageformdataprovider' => [
+            'validate' => [
                 'validate',
                 '8.0',
-            ),
-        ),
-        'prestashopbundle\\form\\admin\\sell\\product\\combination\\combinationlisttype' => array(
-            'buildform' => array(
+            ],
+        ],
+        'prestashopbundle\\form\\admin\\sell\\product\\combination\\combinationlisttype' => [
+            'buildform' => [
                 'buildForm',
                 '8.0',
-            ),
-        ),
-        'prestashopbundle\\form\\admin\\sell\\product\\stock\\virtualproductfiletype' => array(
-            'adaptself' => array(
+            ],
+        ],
+        'prestashopbundle\\form\\admin\\sell\\product\\stock\\virtualproductfiletype' => [
+            'adaptself' => [
                 'adaptSelf',
                 '8.0',
-            ),
-            'getsubscribedevents' => array(
+            ],
+            'getsubscribedevents' => [
                 'getSubscribedEvents',
                 '8.0',
-            ),
-        ),
-        'prestashopbundle\\form\\admin\\type\\changepasswordtype' => array(
-            'configureoptions' => array(
+            ],
+        ],
+        'prestashopbundle\\form\\admin\\type\\changepasswordtype' => [
+            'configureoptions' => [
                 'configureOptions',
                 '8.0',
-            ),
-        ),
-        'prestashopbundle\\form\\admin\\type\\commonabstracttype' => array(
-            'getconfiguration' => array(
+            ],
+        ],
+        'prestashopbundle\\form\\admin\\type\\commonabstracttype' => [
+            'getconfiguration' => [
                 'getConfiguration',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\form\\admin\\type\\custommoneytype' => array(
-            'buildform' => array(
+            ],
+        ],
+        'prestashopbundle\\form\\admin\\type\\custommoneytype' => [
+            'buildform' => [
                 'buildForm',
                 '9.0',
-            ),
-            'buildview' => array(
+            ],
+            'buildview' => [
                 'buildView',
                 '9.0',
-            ),
-            'configureoptions' => array(
+            ],
+            'configureoptions' => [
                 'configureOptions',
                 '9.0',
-            ),
-            'getextendedtype' => array(
+            ],
+            'getextendedtype' => [
                 'getExtendedType',
                 '8.0',
-            ),
-            'getextendedtypes' => array(
+            ],
+            'getextendedtypes' => [
                 'getExtendedTypes',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\form\\admin\\type\\resizabletexttype' => array(
-            'buildview' => array(
+            ],
+        ],
+        'prestashopbundle\\form\\admin\\type\\resizabletexttype' => [
+            'buildview' => [
                 'buildView',
                 '9.0',
-            ),
-            'configureoptions' => array(
+            ],
+            'configureoptions' => [
                 'configureOptions',
                 '9.0',
-            ),
-            'getextendedtype' => array(
+            ],
+            'getextendedtype' => [
                 'getExtendedType',
                 '8.0',
-            ),
-            'getextendedtypes' => array(
+            ],
+            'getextendedtypes' => [
                 'getExtendedTypes',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\form\\extension\\datalistextension' => array(
-            'getextendedtype' => array(
+            ],
+        ],
+        'prestashopbundle\\form\\extension\\datalistextension' => [
+            'getextendedtype' => [
                 'getExtendedType',
                 '8.0',
-            ),
-        ),
-        'prestashopbundle\\install\\install' => array(
-            'getaddonsmoduleslist' => array(
+            ],
+        ],
+        'prestashopbundle\\install\\install' => [
+            'getaddonsmoduleslist' => [
                 'getAddonsModulesList',
                 '8.0',
-            ),
-            'getmoduleslist' => array(
+            ],
+            'getmoduleslist' => [
                 'getModulesList',
                 '8.0',
-            ),
-            'installmodulesaddons' => array(
+            ],
+            'installmodulesaddons' => [
                 'installModulesAddons',
                 '8.0',
-            ),
-            'updateschema' => array(
+            ],
+            'updateschema' => [
                 'updateSchema',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\security\\admin\\employeeprovider' => array(
-            'loaduserbyusername' => array(
+            ],
+        ],
+        'prestashopbundle\\security\\admin\\employeeprovider' => [
+            'loaduserbyusername' => [
                 'loadUserByUsername',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\security\\annotation\\adminsecurity' => array(
-            'getdomain' => array(
+            ],
+        ],
+        'prestashopbundle\\security\\annotation\\adminsecurity' => [
+            'getdomain' => [
                 'getDomain',
                 '9.0',
-            ),
-            'getredirectqueryparamstokeep' => array(
+            ],
+            'getredirectqueryparamstokeep' => [
                 'getRedirectQueryParamsToKeep',
                 '9.0',
-            ),
-            'getredirectroute' => array(
+            ],
+            'getredirectroute' => [
                 'getRedirectRoute',
                 '9.0',
-            ),
-            'geturl' => array(
+            ],
+            'geturl' => [
                 'getUrl',
                 '9.0',
-            ),
-            'setdomain' => array(
+            ],
+            'setdomain' => [
                 'setDomain',
                 '9.0',
-            ),
-            'setredirectqueryparamstokeep' => array(
+            ],
+            'setredirectqueryparamstokeep' => [
                 'setRedirectQueryParamsToKeep',
                 '9.0',
-            ),
-            'setredirectroute' => array(
+            ],
+            'setredirectroute' => [
                 'setRedirectRoute',
                 '9.0',
-            ),
-            'seturl' => array(
+            ],
+            'seturl' => [
                 'setUrl',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\security\\role\\dynamicrolehierarchy' => array(
-            'getreachableroles' => array(
+            ],
+        ],
+        'prestashopbundle\\security\\role\\dynamicrolehierarchy' => [
+            'getreachableroles' => [
                 'getReachableRoles',
                 '8.0',
-            ),
-        ),
-        'prestashopbundle\\security\\voter\\pagevoter' => array(
-            'can' => array(
+            ],
+        ],
+        'prestashopbundle\\security\\voter\\pagevoter' => [
+            'can' => [
                 'can',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\service\\dataprovider\\userprovider' => array(
-            'getusername' => array(
+            ],
+        ],
+        'prestashopbundle\\service\\dataprovider\\userprovider' => [
+            'getusername' => [
                 'getUsername',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\service\\routing\\router' => array(
-            'settokenmanager' => array(
+            ],
+        ],
+        'prestashopbundle\\service\\routing\\router' => [
+            'settokenmanager' => [
                 'setTokenManager',
                 '9.0',
-            ),
-            'setuserprovider' => array(
+            ],
+            'setuserprovider' => [
                 'setUserProvider',
                 '9.0',
-            ),
-        ),
-        'prestashopbundle\\translation\\provider\\abstractprovider' => array(
-            'getprestashoplocale' => array(
+            ],
+        ],
+        'prestashopbundle\\translation\\provider\\abstractprovider' => [
+            'getprestashoplocale' => [
                 'getPrestaShopLocale',
                 '8.0',
-            ),
-        ),
-        'prestashopbundle\\translation\\provider\\searchprovider' => array(
-            'getdomain' => array(
+            ],
+        ],
+        'prestashopbundle\\translation\\provider\\searchprovider' => [
+            'getdomain' => [
                 'getDomain',
                 '8.0',
-            ),
-            'getmoduledirectory' => array(
+            ],
+            'getmoduledirectory' => [
                 'getModuleDirectory',
                 '8.0',
-            ),
-        ),
-        'prestashopbundle\\translation\\provider\\themeprovider' => array(
-            'getdomain' => array(
+            ],
+        ],
+        'prestashopbundle\\translation\\provider\\themeprovider' => [
+            'getdomain' => [
                 'getDomain',
                 '8.0',
-            ),
-        ),
-        'prestashopbundle\\twig\\hookextension' => array(
-            'hookcount' => array(
+            ],
+        ],
+        'prestashopbundle\\twig\\hookextension' => [
+            'hookcount' => [
                 'hookCount',
                 '8.0',
-            ),
-        ),
-        'prestashopbundle\\twig\\layoutextension' => array(
-            'getlegacylayout' => array(
+            ],
+        ],
+        'prestashopbundle\\twig\\layoutextension' => [
+            'getlegacylayout' => [
                 'getLegacyLayout',
                 '9.0',
-            ),
-        ),
-        'prestashopexception' => array(
-            'getexentedmessage' => array(
+            ],
+        ],
+        'prestashopexception' => [
+            'getexentedmessage' => [
                 'getExentedMessage',
                 '8.0',
-            ),
-        ),
-        'prestashoplogger' => array(
-            '_ispresent' => array(
+            ],
+        ],
+        'prestashoplogger' => [
+            '_ispresent' => [
                 '_isPresent',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\adapter\\attribute\\repository\\attributerepository' => array(
-            'getproductattributesids' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\adapter\\attribute\\repository\\attributerepository' => [
+            'getproductattributesids' => [
                 'getProductAttributesIds',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\adapter\\carrier\\carrieroptionsconfiguration' => array(
-            'validateconfiguration' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\adapter\\carrier\\carrieroptionsconfiguration' => [
+            'validateconfiguration' => [
                 'validateConfiguration',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\adapter\\carrier\\handlingconfiguration' => array(
-            'validateconfiguration' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\adapter\\carrier\\handlingconfiguration' => [
+            'validateconfiguration' => [
                 'validateConfiguration',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\adapter\\category\\commandhandler\\abstractdeletecategoryhandler' => array(
-            'handleproductsupdate' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\adapter\\category\\commandhandler\\abstractdeletecategoryhandler' => [
+            'handleproductsupdate' => [
                 'handleProductsUpdate',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\adapter\\customer\\customerconfiguration' => array(
-            'validateconfiguration' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\adapter\\customer\\customerconfiguration' => [
+            'validateconfiguration' => [
                 'validateConfiguration',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\adapter\\employee\\employeeformaccesschecker' => array(
-            'canaccessaddonsconnect' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\adapter\\employee\\employeeformaccesschecker' => [
+            'canaccessaddonsconnect' => [
                 'canAccessAddonsConnect',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\adapter\\hosting\\hostinginformation' => array(
-            'ishostmode' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\adapter\\hosting\\hostinginformation' => [
+            'ishostmode' => [
                 'isHostMode',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\adapter\\invoice\\invoiceoptionsconfiguration' => array(
-            'validateconfiguration' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\adapter\\invoice\\invoiceoptionsconfiguration' => [
+            'validateconfiguration' => [
                 'validateConfiguration',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\adapter\\legacycontext' => array(
-            'getlegacylayout' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\adapter\\legacycontext' => [
+            'getlegacylayout' => [
                 'getLegacyLayout',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\adapter\\meta\\seooptionsdataconfiguration' => array(
-            'validateconfiguration' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\adapter\\meta\\seooptionsdataconfiguration' => [
+            'validateconfiguration' => [
                 'validateConfiguration',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\adapter\\meta\\setupurlsdataconfiguration' => array(
-            'validateconfiguration' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\adapter\\meta\\setupurlsdataconfiguration' => [
+            'validateconfiguration' => [
                 'validateConfiguration',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\adapter\\meta\\urlschemadataconfiguration' => array(
-            'validateconfiguration' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\adapter\\meta\\urlschemadataconfiguration' => [
+            'validateconfiguration' => [
                 'validateConfiguration',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\adapter\\module\\adminmoduledataprovider' => array(
-            'clearcatalogcache' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\adapter\\module\\adminmoduledataprovider' => [
+            'clearcatalogcache' => [
                 'clearCatalogCache',
                 '8.0',
-            ),
-            'clearmodulelistcache' => array(
+            ],
+            'clearmodulelistcache' => [
                 'clearModuleListCache',
                 '8.0',
-            ),
-            'fallbackoncatalogcache' => array(
+            ],
+            'fallbackoncatalogcache' => [
                 'fallbackOnCatalogCache',
                 '8.0',
-            ),
-            'generateaddonsurls' => array(
+            ],
+            'generateaddonsurls' => [
                 'generateAddonsUrls',
                 '8.0',
-            ),
-            'getcatalogmodules' => array(
+            ],
+            'getcatalogmodules' => [
                 'getCatalogModules',
                 '8.0',
-            ),
-            'getcatalogmodulesnames' => array(
+            ],
+            'getcatalogmodulesnames' => [
                 'getCatalogModulesNames',
                 '8.0',
-            ),
-            'getmoduleattributesbyid' => array(
+            ],
+            'getmoduleattributesbyid' => [
                 'getModuleAttributesById',
                 '8.0',
-            ),
-            'loadcatalogdata' => array(
+            ],
+            'loadcatalogdata' => [
                 'loadCatalogData',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\adapter\\module\\module' => array(
-            'canbeupgradedfromaddons' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\adapter\\module\\module' => [
+            'canbeupgradedfromaddons' => [
                 'canBeUpgradedFromAddons',
                 '8.0',
-            ),
-            'isactiveonmobile' => array(
+            ],
+            'isactiveonmobile' => [
                 'isActiveOnMobile',
                 '9.0',
-            ),
-            'onmobiledisable' => array(
+            ],
+            'onmobiledisable' => [
                 'onMobileDisable',
                 '9.0',
-            ),
-            'onmobileenable' => array(
+            ],
+            'onmobileenable' => [
                 'onMobileEnable',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\adapter\\module\\moduledataupdater' => array(
-            'setmoduleondiskfromaddons' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\adapter\\module\\moduledataupdater' => [
+            'setmoduleondiskfromaddons' => [
                 'setModuleOnDiskFromAddons',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\adapter\\order\\generalconfiguration' => array(
-            'validateconfiguration' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\adapter\\order\\generalconfiguration' => [
+            'validateconfiguration' => [
                 'validateConfiguration',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\adapter\\order\\giftoptionsconfiguration' => array(
-            'validateconfiguration' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\adapter\\order\\giftoptionsconfiguration' => [
+            'validateconfiguration' => [
                 'validateConfiguration',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\adapter\\presenter\\product\\productlazyarray' => array(
-            'applylastitemsinstockdisplayrule' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\adapter\\presenter\\product\\productlazyarray' => [
+            'applylastitemsinstockdisplayrule' => [
                 'applyLastItemsInStockDisplayRule',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\adapter\\product\\combination\\repository\\combinationrepository' => array(
-            'finddefaultcombination' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\adapter\\product\\combination\\repository\\combinationrepository' => [
+            'finddefaultcombination' => [
                 'findDefaultCombination',
                 '8.0',
-            ),
-            'getcombinationidsbyattributes' => array(
+            ],
+            'getcombinationidsbyattributes' => [
                 'getCombinationIdsByAttributes',
                 '8.0',
-            ),
-            'getcombinationidsbyproductid' => array(
+            ],
+            'getcombinationidsbyproductid' => [
                 'getCombinationIdsByProductId',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\adapter\\product\\combination\\update\\combinationstockproperties' => array(
-            'getavailabledate' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\adapter\\product\\combination\\update\\combinationstockproperties' => [
+            'getavailabledate' => [
                 'getAvailableDate',
                 '8.0',
-            ),
-            'getlowstockthreshold' => array(
+            ],
+            'getlowstockthreshold' => [
                 'getLowStockThreshold',
                 '8.0',
-            ),
-            'getminimalquantity' => array(
+            ],
+            'getminimalquantity' => [
                 'getMinimalQuantity',
                 '8.0',
-            ),
-            'getquantity' => array(
+            ],
+            'getquantity' => [
                 'getQuantity',
                 '8.0',
-            ),
-            'islowstockalertenabled' => array(
+            ],
+            'islowstockalertenabled' => [
                 'isLowStockAlertEnabled',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\adapter\\product\\image\\repository\\productimagerepository' => array(
-            'findcover' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\adapter\\product\\image\\repository\\productimagerepository' => [
+            'findcover' => [
                 'findCover',
                 '8.0',
-            ),
-            'getimagesids' => array(
+            ],
+            'getimagesids' => [
                 'getImagesIds',
                 '8.0',
-            ),
-            'getimagesidsforcombinations' => array(
+            ],
+            'getimagesidsforcombinations' => [
                 'getImagesIdsForCombinations',
                 '8.0',
-            ),
-            'partialupdate' => array(
+            ],
+            'partialupdate' => [
                 'partialUpdate',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\adapter\\product\\repository\\productrepository' => array(
-            'bulkdelete' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\adapter\\product\\repository\\productrepository' => [
+            'bulkdelete' => [
                 'bulkDelete',
                 '8.0',
-            ),
-            'delete' => array(
+            ],
+            'delete' => [
                 'delete',
                 '8.0',
-            ),
-            'duplicate' => array(
+            ],
+            'duplicate' => [
                 'duplicate',
                 '8.0',
-            ),
-            'getpricebyshop' => array(
+            ],
+            'getpricebyshop' => [
                 'getPriceByShop',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\adapter\\product\\repository\\productsupplierrepository' => array(
-            'getassociatedproductsuppliers' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\adapter\\product\\repository\\productsupplierrepository' => [
+            'getassociatedproductsuppliers' => [
                 'getAssociatedProductSuppliers',
                 '8.0',
-            ),
-            'getproductdefaultsupplierid' => array(
+            ],
+            'getproductdefaultsupplierid' => [
                 'getProductDefaultSupplierId',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\adapter\\product\\specificprice\\repository\\specificpricerepository' => array(
-            'getproductspecificpricescount' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\adapter\\product\\specificprice\\repository\\specificpricerepository' => [
+            'getproductspecificpricescount' => [
                 'getProductSpecificPricesCount',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\adapter\\product\\specificprice\\update\\specificpricepriorityupdater' => array(
-            'setglobalpriorities' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\adapter\\product\\specificprice\\update\\specificpricepriorityupdater' => [
+            'setglobalpriorities' => [
                 'setGlobalPriorities',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\adapter\\product\\stock\\repository\\stockavailablerepository' => array(
-            'create' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\adapter\\product\\stock\\repository\\stockavailablerepository' => [
+            'create' => [
                 'create',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\adapter\\product\\update\\productsupplierupdater' => array(
-            'removeallforcombination' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\adapter\\product\\update\\productsupplierupdater' => [
+            'removeallforcombination' => [
                 'removeAllForCombination',
                 '8.0',
-            ),
-            'resetdefaultsupplier' => array(
+            ],
+            'resetdefaultsupplier' => [
                 'resetDefaultSupplier',
                 '8.0',
-            ),
-            'setcombinationsuppliers' => array(
+            ],
+            'setcombinationsuppliers' => [
                 'setCombinationSuppliers',
                 '8.0',
-            ),
-            'setproductsuppliers' => array(
+            ],
+            'setproductsuppliers' => [
                 'setProductSuppliers',
                 '8.0',
-            ),
-            'updatecombinationdefaultsupplier' => array(
+            ],
+            'updatecombinationdefaultsupplier' => [
                 'updateCombinationDefaultSupplier',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\adapter\\profile\\employee\\commandhandler\\abstractemployeehandler' => array(
-            'assertemployeedoesnotmanagewarehouse' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\adapter\\profile\\employee\\commandhandler\\abstractemployeehandler' => [
+            'assertemployeedoesnotmanagewarehouse' => [
                 'assertEmployeeDoesNotManageWarehouse',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\adapter\\shop\\context' => array(
-            'isallcontext' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\adapter\\shop\\context' => [
+            'isallcontext' => [
                 'isAllContext',
                 '9.0',
-            ),
-            'isshopgroupcontext' => array(
+            ],
+            'isshopgroupcontext' => [
                 'isShopGroupContext',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\adapter\\shop\\maintenanceconfiguration' => array(
-            'validateconfiguration' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\adapter\\shop\\maintenanceconfiguration' => [
+            'validateconfiguration' => [
                 'validateConfiguration',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\adapter\\taxrulesgroup\\repository\\taxrulesgrouprepository' => array(
-            'gettaxrulesgroupdetails' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\adapter\\taxrulesgroup\\repository\\taxrulesgrouprepository' => [
+            'gettaxrulesgroupdetails' => [
                 'getTaxRulesGroupDetails',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\adapter\\tools' => array(
-            'bcadd' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\adapter\\tools' => [
+            'bcadd' => [
                 'bcadd',
                 '8.0',
-            ),
-            'cleannonunicodesupport' => array(
+            ],
+            'cleannonunicodesupport' => [
                 'cleanNonUnicodeSupport',
                 '9.0',
-            ),
-            'copyfromuntrustedsource' => array(
+            ],
+            'copyfromuntrustedsource' => [
                 'copyFromUntrustedSource',
                 '9.0',
-            ),
-            'link_rewrite' => array(
+            ],
+            'link_rewrite' => [
                 'link_rewrite',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\adapter\\webservice\\webserviceconfiguration' => array(
-            'validateconfiguration' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\adapter\\webservice\\webserviceconfiguration' => [
+            'validateconfiguration' => [
                 'validateConfiguration',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\addon\\theme\\themeexporter' => array(
-            'protectdirectory' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\addon\\theme\\themeexporter' => [
+            'protectdirectory' => [
                 'protectDirectory',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\attachment\\queryresult\\attachmentinformation' => array(
-            'getname' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\attachment\\queryresult\\attachmentinformation' => [
+            'getname' => [
                 'getName',
                 '8.0',
-            ),
-            'gettype' => array(
+            ],
+            'gettype' => [
                 'getType',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\attributegroup\\valueobject\\attributegroupid' => array(
-            'getattributegroupid' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\attributegroup\\valueobject\\attributegroupid' => [
+            'getattributegroupid' => [
                 'getAttributeGroupId',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\cartrule\\command\\addcartrulecommand' => array(
-            'getdiscountapplicationtype' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\cartrule\\command\\addcartrulecommand' => [
+            'getdiscountapplicationtype' => [
                 'getDiscountApplicationType',
                 '9.0',
-            ),
-            'getdiscountproductid' => array(
+            ],
+            'getdiscountproductid' => [
                 'getDiscountProductId',
                 '9.0',
-            ),
-            'getminimumamountcondition' => array(
+            ],
+            'getminimumamountcondition' => [
                 'getMinimumAmountCondition',
                 '9.0',
-            ),
-            'hascarrierrestriction' => array(
+            ],
+            'hascarrierrestriction' => [
                 'hasCarrierRestriction',
                 '9.0',
-            ),
-            'hascartrulerestriction' => array(
+            ],
+            'hascartrulerestriction' => [
                 'hasCartRuleRestriction',
                 '9.0',
-            ),
-            'hascountryrestriction' => array(
+            ],
+            'hascountryrestriction' => [
                 'hasCountryRestriction',
                 '9.0',
-            ),
-            'hasgrouprestriction' => array(
+            ],
+            'hasgrouprestriction' => [
                 'hasGroupRestriction',
                 '9.0',
-            ),
-            'hasproductrestriction' => array(
+            ],
+            'hasproductrestriction' => [
                 'hasProductRestriction',
                 '9.0',
-            ),
-            'hasshoprestriction' => array(
+            ],
+            'hasshoprestriction' => [
                 'hasShopRestriction',
                 '9.0',
-            ),
-            'isallowpartialuse' => array(
+            ],
+            'isallowpartialuse' => [
                 'isAllowPartialUse',
                 '9.0',
-            ),
-            'setdiscountapplicationtype' => array(
+            ],
+            'setdiscountapplicationtype' => [
                 'setDiscountApplicationType',
                 '9.0',
-            ),
-            'setdiscountproductid' => array(
+            ],
+            'setdiscountproductid' => [
                 'setDiscountProductId',
                 '9.0',
-            ),
-            'sethascarrierrestriction' => array(
+            ],
+            'sethascarrierrestriction' => [
                 'setHasCarrierRestriction',
                 '9.0',
-            ),
-            'sethascartrulerestriction' => array(
+            ],
+            'sethascartrulerestriction' => [
                 'setHasCartRuleRestriction',
                 '9.0',
-            ),
-            'sethascountryrestriction' => array(
+            ],
+            'sethascountryrestriction' => [
                 'setHasCountryRestriction',
                 '9.0',
-            ),
-            'sethasgrouprestriction' => array(
+            ],
+            'sethasgrouprestriction' => [
                 'setHasGroupRestriction',
                 '9.0',
-            ),
-            'sethasproductrestriction' => array(
+            ],
+            'sethasproductrestriction' => [
                 'setHasProductRestriction',
                 '9.0',
-            ),
-            'sethasshoprestriction' => array(
+            ],
+            'sethasshoprestriction' => [
                 'setHasShopRestriction',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\cartrule\\query\\getcartruleforediting' => array(
-            'getcartruleid' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\cartrule\\query\\getcartruleforediting' => [
+            'getcartruleid' => [
                 'getCartRuleId',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\cartrule\\valueobject\\discountapplicationtype' => array(
-            'getvalue' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\cartrule\\valueobject\\discountapplicationtype' => [
+            'getvalue' => [
                 'getValue',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\cartrule\\valueobject\\giftproduct' => array(
-            'getproductattributeid' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\cartrule\\valueobject\\giftproduct' => [
+            'getproductattributeid' => [
                 'getProductAttributeId',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\cartrule\\valueobject\\percentagediscount' => array(
-            'appliestodiscountedproducts' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\cartrule\\valueobject\\percentagediscount' => [
+            'appliestodiscountedproducts' => [
                 'appliesToDiscountedProducts',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\category\\command\\addcategorycommand' => array(
-            'getlocalizedmetakeywords' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\category\\command\\addcategorycommand' => [
+            'getlocalizedmetakeywords' => [
                 'getLocalizedMetaKeywords',
                 '9.0',
-            ),
-            'setlocalizedmetakeywords' => array(
+            ],
+            'setlocalizedmetakeywords' => [
                 'setLocalizedMetaKeywords',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\category\\command\\addrootcategorycommand' => array(
-            'getlocalizedmetakeywords' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\category\\command\\addrootcategorycommand' => [
+            'getlocalizedmetakeywords' => [
                 'getLocalizedMetaKeywords',
                 '9.0',
-            ),
-            'setlocalizedmetakeywords' => array(
+            ],
+            'setlocalizedmetakeywords' => [
                 'setLocalizedMetaKeywords',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\category\\command\\editcategorycommand' => array(
-            'getlocalizedmetakeywords' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\category\\command\\editcategorycommand' => [
+            'getlocalizedmetakeywords' => [
                 'getLocalizedMetaKeywords',
                 '9.0',
-            ),
-            'setlocalizedmetakeywords' => array(
+            ],
+            'setlocalizedmetakeywords' => [
                 'setLocalizedMetaKeywords',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\category\\command\\editrootcategorycommand' => array(
-            'getlocalizedmetakeywords' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\category\\command\\editrootcategorycommand' => [
+            'getlocalizedmetakeywords' => [
                 'getLocalizedMetaKeywords',
                 '9.0',
-            ),
-            'setlocalizedmetakeywords' => array(
+            ],
+            'setlocalizedmetakeywords' => [
                 'setLocalizedMetaKeywords',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\category\\queryresult\\categoryfortree' => array(
-            'getlocalizednames' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\category\\queryresult\\categoryfortree' => [
+            'getlocalizednames' => [
                 'getLocalizedNames',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\category\\queryresult\\editablecategory' => array(
-            'cancontainmoremenuthumbnails' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\category\\queryresult\\editablecategory' => [
+            'cancontainmoremenuthumbnails' => [
                 'canContainMoreMenuThumbnails',
                 '9.0',
-            ),
-            'getmenuthumbnailimages' => array(
+            ],
+            'getmenuthumbnailimages' => [
                 'getMenuThumbnailImages',
                 '9.0',
-            ),
-            'getmetakeywords' => array(
+            ],
+            'getmetakeywords' => [
                 'getMetaKeywords',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\cmspagecategory\\command\\abstractcmspagecategorycommand' => array(
-            'assertisgenericnameformetakeywords' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\cmspagecategory\\command\\abstractcmspagecategorycommand' => [
+            'assertisgenericnameformetakeywords' => [
                 'assertIsGenericNameForMetaKeywords',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\cmspagecategory\\command\\addcmspagecategorycommand' => array(
-            'getlocalisedmetakeywords' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\cmspagecategory\\command\\addcmspagecategorycommand' => [
+            'getlocalisedmetakeywords' => [
                 'getLocalisedMetaKeywords',
                 '9.0',
-            ),
-            'setlocalisedmetakeywords' => array(
+            ],
+            'setlocalisedmetakeywords' => [
                 'setLocalisedMetaKeywords',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\cmspagecategory\\command\\editcmspagecategorycommand' => array(
-            'getlocalisedmetakeywords' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\cmspagecategory\\command\\editcmspagecategorycommand' => [
+            'getlocalisedmetakeywords' => [
                 'getLocalisedMetaKeywords',
                 '9.0',
-            ),
-            'setlocalisedmetakeywords' => array(
+            ],
+            'setlocalisedmetakeywords' => [
                 'setLocalisedMetaKeywords',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\cmspagecategory\\queryresult\\editablecmspagecategory' => array(
-            'getlocalisedmetakeywords' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\cmspagecategory\\queryresult\\editablecmspagecategory' => [
+            'getlocalisedmetakeywords' => [
                 'getLocalisedMetaKeywords',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\cmspage\\command\\addcmspagecommand' => array(
-            'getlocalizedmetakeyword' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\cmspage\\command\\addcmspagecommand' => [
+            'getlocalizedmetakeyword' => [
                 'getLocalizedMetaKeyword',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\cmspage\\command\\editcmspagecommand' => array(
-            'getlocalizedmetakeyword' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\cmspage\\command\\editcmspagecommand' => [
+            'getlocalizedmetakeyword' => [
                 'getLocalizedMetaKeyword',
                 '9.0',
-            ),
-            'setlocalizedmetakeyword' => array(
+            ],
+            'setlocalizedmetakeyword' => [
                 'setLocalizedMetaKeyword',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\cmspage\\queryresult\\editablecmspage' => array(
-            'getlocalizedmetakeyword' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\cmspage\\queryresult\\editablecmspage' => [
+            'getlocalizedmetakeyword' => [
                 'getLocalizedMetaKeyword',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\currency\\command\\addcurrencycommand' => array(
-            'getexchangerate' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\currency\\command\\addcurrencycommand' => [
+            'getexchangerate' => [
                 'getExchangeRate',
                 '9.0',
-            ),
-            'getisocode' => array(
+            ],
+            'getisocode' => [
                 'getIsoCode',
                 '9.0',
-            ),
-            'getlocalizednames' => array(
+            ],
+            'getlocalizednames' => [
                 'getLocalizedNames',
                 '9.0',
-            ),
-            'getlocalizedsymbols' => array(
+            ],
+            'getlocalizedsymbols' => [
                 'getLocalizedSymbols',
                 '9.0',
-            ),
-            'getlocalizedtransformations' => array(
+            ],
+            'getlocalizedtransformations' => [
                 'getLocalizedTransformations',
                 '9.0',
-            ),
-            'getprecision' => array(
+            ],
+            'getprecision' => [
                 'getPrecision',
                 '9.0',
-            ),
-            'getshopids' => array(
+            ],
+            'getshopids' => [
                 'getShopIds',
                 '9.0',
-            ),
-            'isenabled' => array(
+            ],
+            'isenabled' => [
                 'isEnabled',
                 '9.0',
-            ),
-            'setlocalizednames' => array(
+            ],
+            'setlocalizednames' => [
                 'setLocalizedNames',
                 '9.0',
-            ),
-            'setlocalizedsymbols' => array(
+            ],
+            'setlocalizedsymbols' => [
                 'setLocalizedSymbols',
                 '9.0',
-            ),
-            'setlocalizedtransformations' => array(
+            ],
+            'setlocalizedtransformations' => [
                 'setLocalizedTransformations',
                 '9.0',
-            ),
-            'setprecision' => array(
+            ],
+            'setprecision' => [
                 'setPrecision',
                 '9.0',
-            ),
-            'setshopids' => array(
+            ],
+            'setshopids' => [
                 'setShopIds',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\currency\\command\\editcurrencycommand' => array(
-            'getcurrencyid' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\currency\\command\\editcurrencycommand' => [
+            'getcurrencyid' => [
                 'getCurrencyId',
                 '9.0',
-            ),
-            'getexchangerate' => array(
+            ],
+            'getexchangerate' => [
                 'getExchangeRate',
                 '9.0',
-            ),
-            'getlocalizednames' => array(
+            ],
+            'getlocalizednames' => [
                 'getLocalizedNames',
                 '9.0',
-            ),
-            'getlocalizedsymbols' => array(
+            ],
+            'getlocalizedsymbols' => [
                 'getLocalizedSymbols',
                 '9.0',
-            ),
-            'getlocalizedtransformations' => array(
+            ],
+            'getlocalizedtransformations' => [
                 'getLocalizedTransformations',
                 '9.0',
-            ),
-            'getprecision' => array(
+            ],
+            'getprecision' => [
                 'getPrecision',
                 '9.0',
-            ),
-            'getshopids' => array(
+            ],
+            'getshopids' => [
                 'getShopIds',
                 '9.0',
-            ),
-            'isenabled' => array(
+            ],
+            'isenabled' => [
                 'isEnabled',
                 '9.0',
-            ),
-            'setexchangerate' => array(
+            ],
+            'setexchangerate' => [
                 'setExchangeRate',
                 '9.0',
-            ),
-            'setisenabled' => array(
+            ],
+            'setisenabled' => [
                 'setIsEnabled',
                 '9.0',
-            ),
-            'setlocalizednames' => array(
+            ],
+            'setlocalizednames' => [
                 'setLocalizedNames',
                 '9.0',
-            ),
-            'setlocalizedsymbols' => array(
+            ],
+            'setlocalizedsymbols' => [
                 'setLocalizedSymbols',
                 '9.0',
-            ),
-            'setlocalizedtransformations' => array(
+            ],
+            'setlocalizedtransformations' => [
                 'setLocalizedTransformations',
                 '9.0',
-            ),
-            'setprecision' => array(
+            ],
+            'setprecision' => [
                 'setPrecision',
                 '9.0',
-            ),
-            'setshopids' => array(
+            ],
+            'setshopids' => [
                 'setShopIds',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\customer\\exception\\customernotfoundexception' => array(
-            'getcustomerid' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\customer\\exception\\customernotfoundexception' => [
+            'getcustomerid' => [
                 'getCustomerId',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\customer\\queryresult\\viewablecustomer' => array(
-            'getreferrersinformation' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\customer\\queryresult\\viewablecustomer' => [
+            'getreferrersinformation' => [
                 'getReferrersInformation',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\feature\\command\\addfeaturecommand' => array(
-            'getshopassociation' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\feature\\command\\addfeaturecommand' => [
+            'getshopassociation' => [
                 'getShopAssociation',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\hook\\command\\updatehookstatuscommand' => array(
-            'getstatus' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\hook\\command\\updatehookstatuscommand' => [
+            'getstatus' => [
                 'getStatus',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\hook\\query\\gethookstatus' => array(
-            'gethookid' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\hook\\query\\gethookstatus' => [
+            'gethookid' => [
                 'getHookId',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\manufacturer\\command\\addmanufacturercommand' => array(
-            'getlocalizedmetakeywords' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\manufacturer\\command\\addmanufacturercommand' => [
+            'getlocalizedmetakeywords' => [
                 'getLocalizedMetaKeywords',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\manufacturer\\command\\editmanufacturercommand' => array(
-            'getlocalizedmetakeywords' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\manufacturer\\command\\editmanufacturercommand' => [
+            'getlocalizedmetakeywords' => [
                 'getLocalizedMetaKeywords',
                 '9.0',
-            ),
-            'setlocalizedmetakeywords' => array(
+            ],
+            'setlocalizedmetakeywords' => [
                 'setLocalizedMetaKeywords',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\manufacturer\\queryresult\\editablemanufacturer' => array(
-            'getlocalizedmetakeywords' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\manufacturer\\queryresult\\editablemanufacturer' => [
+            'getlocalizedmetakeywords' => [
                 'getLocalizedMetaKeywords',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\meta\\command\\addmetacommand' => array(
-            'getlocalisedmetakeywords' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\meta\\command\\addmetacommand' => [
+            'getlocalisedmetakeywords' => [
                 'getLocalisedMetaKeywords',
                 '9.0',
-            ),
-            'setlocalisedmetakeywords' => array(
+            ],
+            'setlocalisedmetakeywords' => [
                 'setLocalisedMetaKeywords',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\meta\\command\\editmetacommand' => array(
-            'getlocalisedmetakeywords' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\meta\\command\\editmetacommand' => [
+            'getlocalisedmetakeywords' => [
                 'getLocalisedMetaKeywords',
                 '9.0',
-            ),
-            'setlocalisedmetakeywords' => array(
+            ],
+            'setlocalisedmetakeywords' => [
                 'setLocalisedMetaKeywords',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\meta\\queryresult\\editablemeta' => array(
-            'getlocalisedmetakeywords' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\meta\\queryresult\\editablemeta' => [
+            'getlocalisedmetakeywords' => [
                 'getLocalisedMetaKeywords',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\order\\queryresult\\orderreturnforviewing' => array(
-            'getcarrierid' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\order\\queryresult\\orderreturnforviewing' => [
+            'getcarrierid' => [
                 'getCarrierId',
                 '8.0',
-            ),
-            'gettrackingnumber' => array(
+            ],
+            'gettrackingnumber' => [
                 'getTrackingNumber',
                 '8.0',
-            ),
-            'gettrackingurl' => array(
+            ],
+            'gettrackingurl' => [
                 'getTrackingUrl',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\query\\getproductattributegroups' => array(
-            'withattributes' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\attributegroup\\query\\getproductattributegroups' => [
+            'withattributes' => [
                 'withAttributes',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\combination\\exception\\cannotbulkdeletecombinationexception' => array(
-            'getcombinationids' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\combination\\exception\\cannotbulkdeletecombinationexception' => [
+            'getcombinationids' => [
                 'getCombinationIds',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\exception\\cannotbulkdeleteproductexception' => array(
-            'getproductids' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\exception\\cannotbulkdeleteproductexception' => [
+            'getproductids' => [
                 'getProductIds',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\queryresult\\productforediting' => array(
-            'getassociatedattachmentids' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\queryresult\\productforediting' => [
+            'getassociatedattachmentids' => [
                 'getAssociatedAttachmentIds',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\queryresult\\productoptions' => array(
-            'isactive' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\queryresult\\productoptions' => [
+            'isactive' => [
                 'isActive',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\queryresult\\productstockinformation' => array(
-            'dependsonstock' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\queryresult\\productstockinformation' => [
+            'dependsonstock' => [
                 'dependsOnStock',
                 '8.0',
-            ),
-            'useadvancedstockmanagement' => array(
+            ],
+            'useadvancedstockmanagement' => [
                 'useAdvancedStockManagement',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\specificprice\\queryresult\\specificpriceforediting' => array(
-            'getcustomerid' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\specificprice\\queryresult\\specificpriceforediting' => [
+            'getcustomerid' => [
                 'getCustomerId',
                 '8.0',
-            ),
-            'getprice' => array(
+            ],
+            'getprice' => [
                 'getPrice',
                 '8.0',
-            ),
-            'getshopgroupid' => array(
+            ],
+            'getshopgroupid' => [
                 'getShopGroupId',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\supplier\\queryresult\\productsupplieroptions' => array(
-            'getsuppliersinfo' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\supplier\\queryresult\\productsupplieroptions' => [
+            'getsuppliersinfo' => [
                 'getSuppliersInfo',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\supplier\\command\\addsuppliercommand' => array(
-            'getlocalizedmetakeywords' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\supplier\\command\\addsuppliercommand' => [
+            'getlocalizedmetakeywords' => [
                 'getLocalizedMetaKeywords',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\supplier\\command\\editsuppliercommand' => array(
-            'getlocalizedmetakeywords' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\supplier\\command\\editsuppliercommand' => [
+            'getlocalizedmetakeywords' => [
                 'getLocalizedMetaKeywords',
                 '9.0',
-            ),
-            'setlocalizedmetakeywords' => array(
+            ],
+            'setlocalizedmetakeywords' => [
                 'setLocalizedMetaKeywords',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\domain\\supplier\\queryresult\\editablesupplier' => array(
-            'getlocalizedmetakeywords' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\domain\\supplier\\queryresult\\editablesupplier' => [
+            'getlocalizedmetakeywords' => [
                 'getLocalizedMetaKeywords',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\employee\\access\\employeeformaccesscheckerinterface' => array(
-            'canaccessaddonsconnect' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\employee\\access\\employeeformaccesscheckerinterface' => [
+            'canaccessaddonsconnect' => [
                 'canAccessAddonsConnect',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\foundation\\version' => array(
-            'getreleaseversion' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\foundation\\version' => [
+            'getreleaseversion' => [
                 'getReleaseVersion',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\grid\\column\\type\\booleancolumn' => array(
-            'configureoptions' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\grid\\column\\type\\booleancolumn' => [
+            'configureoptions' => [
                 'configureOptions',
                 '9.0',
-            ),
-            'gettype' => array(
+            ],
+            'gettype' => [
                 'getType',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\grid\\column\\type\\colorcolumn' => array(
-            'configureoptions' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\grid\\column\\type\\colorcolumn' => [
+            'configureoptions' => [
                 'configureOptions',
                 '9.0',
-            ),
-            'gettype' => array(
+            ],
+            'gettype' => [
                 'getType',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\grid\\column\\type\\datacolumn' => array(
-            'configureoptions' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\grid\\column\\type\\datacolumn' => [
+            'configureoptions' => [
                 'configureOptions',
                 '9.0',
-            ),
-            'gettype' => array(
+            ],
+            'gettype' => [
                 'getType',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\grid\\column\\type\\disableablelinkcolumn' => array(
-            'configureoptions' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\grid\\column\\type\\disableablelinkcolumn' => [
+            'configureoptions' => [
                 'configureOptions',
                 '9.0',
-            ),
-            'getoptions' => array(
+            ],
+            'getoptions' => [
                 'getOptions',
                 '9.0',
-            ),
-            'gettype' => array(
+            ],
+            'gettype' => [
                 'getType',
                 '9.0',
-            ),
-            'setoptions' => array(
+            ],
+            'setoptions' => [
                 'setOptions',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\grid\\column\\type\\linkgroupcolumn' => array(
-            'configureoptions' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\grid\\column\\type\\linkgroupcolumn' => [
+            'configureoptions' => [
                 'configureOptions',
                 '9.0',
-            ),
-            'gettype' => array(
+            ],
+            'gettype' => [
                 'getType',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\grid\\column\\type\\orderpricecolumn' => array(
-            'configureoptions' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\grid\\column\\type\\orderpricecolumn' => [
+            'configureoptions' => [
                 'configureOptions',
                 '9.0',
-            ),
-            'gettype' => array(
+            ],
+            'gettype' => [
                 'getType',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\grid\\column\\type\\previewcolumn' => array(
-            'configureoptions' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\grid\\column\\type\\previewcolumn' => [
+            'configureoptions' => [
                 'configureOptions',
                 '9.0',
-            ),
-            'gettype' => array(
+            ],
+            'gettype' => [
                 'getType',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\grid\\data\\factory\\categorydatafactory' => array(
-            'getdata' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\grid\\data\\factory\\categorydatafactory' => [
+            'getdata' => [
                 'getData',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\grid\\data\\factory\\emptycategorygriddatafactory' => array(
-            'getdata' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\grid\\data\\factory\\emptycategorygriddatafactory' => [
+            'getdata' => [
                 'getData',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\grid\\definition\\factory\\abstractgriddefinitionfactory' => array(
-            'sethookdispatcher' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\grid\\definition\\factory\\abstractgriddefinitionfactory' => [
+            'sethookdispatcher' => [
                 'setHookDispatcher',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\grid\\presenter\\gridpresenter' => array(
-            'getorderingposition' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\grid\\presenter\\gridpresenter' => [
+            'getorderingposition' => [
                 'getOrderingPosition',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\localization\\rtl\\processor' => array(
-            'setisinstall' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\localization\\rtl\\processor' => [
+            'setisinstall' => [
                 'setIsInstall',
                 '8.0',
-            ),
-            'setregenerate' => array(
+            ],
+            'setregenerate' => [
                 'setRegenerate',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\merchandisereturn\\configuration\\merchandisereturnoptionsconfiguration' => array(
-            'validateconfiguration' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\merchandisereturn\\configuration\\merchandisereturnoptionsconfiguration' => [
+            'validateconfiguration' => [
                 'validateConfiguration',
                 '8.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\module\\eventsubscriber' => array(
-            'onmoduleinstalledoruninstalled' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\module\\eventsubscriber' => [
+            'onmoduleinstalledoruninstalled' => [
                 'onModuleInstalledOrUninstalled',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\module\\moduleinterface' => array(
-            'onmobiledisable' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\module\\moduleinterface' => [
+            'onmobiledisable' => [
                 'onMobileDisable',
                 '9.0',
-            ),
-            'onmobileenable' => array(
+            ],
+            'onmobileenable' => [
                 'onMobileEnable',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\module\\modulemanager' => array(
-            'disablemobile' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\module\\modulemanager' => [
+            'disablemobile' => [
                 'disableMobile',
                 '9.0',
-            ),
-            'enablemobile' => array(
+            ],
+            'enablemobile' => [
                 'enableMobile',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\module\\modulemanagerinterface' => array(
-            'disablemobile' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\module\\modulemanagerinterface' => [
+            'disablemobile' => [
                 'disableMobile',
                 '9.0',
-            ),
-            'enablemobile' => array(
+            ],
+            'enablemobile' => [
                 'enableMobile',
                 '9.0',
-            ),
-        ),
-        'prestashop\\prestashop\\core\\tax\\taxoptionsconfiguration' => array(
-            'validateconfiguration' => array(
+            ],
+        ],
+        'prestashop\\prestashop\\core\\tax\\taxoptionsconfiguration' => [
+            'validateconfiguration' => [
                 'validateConfiguration',
                 '8.0',
-            ),
-        ),
-        'product' => array(
-            'addattributecombinaison' => array(
+            ],
+        ],
+        'product' => [
+            'addattributecombinaison' => [
                 'addAttributeCombinaison',
                 '8.0',
-            ),
-            'addattributecombinationmultiple' => array(
+            ],
+            'addattributecombinationmultiple' => [
                 'addAttributeCombinationMultiple',
                 '8.0',
-            ),
-            'addproductattribute' => array(
+            ],
+            'addproductattribute' => [
                 'addProductAttribute',
                 '9.0',
-            ),
-            'addproductattributemultiple' => array(
+            ],
+            'addproductattributemultiple' => [
                 'addProductAttributeMultiple',
                 '8.0',
-            ),
-            'addstockmvt' => array(
+            ],
+            'addstockmvt' => [
                 'addStockMvt',
                 '9.0',
-            ),
-            'deleteattributecombinaison' => array(
+            ],
+            'deleteattributecombinaison' => [
                 'deleteAttributeCombinaison',
                 '8.0',
-            ),
-            'deleteattributesimpacts' => array(
+            ],
+            'deleteattributesimpacts' => [
                 'deleteAttributesImpacts',
                 '8.0',
-            ),
-            'getattributecombinaisons' => array(
+            ],
+            'getattributecombinaisons' => [
                 'getAttributeCombinaisons',
                 '8.0',
-            ),
-            'getattributesimpacts' => array(
+            ],
+            'getattributesimpacts' => [
                 'getAttributesImpacts',
                 '8.0',
-            ),
-            'getcolorslistcacheid' => array(
+            ],
+            'getcolorslistcacheid' => [
                 'getColorsListCacheId',
                 '9.0',
-            ),
-            'getidproductattributesbyidattributes' => array(
+            ],
+            'getidproductattributesbyidattributes' => [
                 'getIdProductAttributesByIdAttributes',
                 '8.0',
-            ),
-            'getstockmvts' => array(
+            ],
+            'getstockmvts' => [
                 'getStockMvts',
                 '9.0',
-            ),
-            'geturlrewriteinformations' => array(
+            ],
+            'geturlrewriteinformations' => [
                 'getUrlRewriteInformations',
                 '9.0',
-            ),
-            'reinjectquantities' => array(
+            ],
+            'reinjectquantities' => [
                 'reinjectQuantities',
                 '8.0',
-            ),
-            'updateproductattribute' => array(
+            ],
+            'updateproductattribute' => [
                 'updateProductAttribute',
                 '9.0',
-            ),
-            'updatequantity' => array(
+            ],
+            'updatequantity' => [
                 'updateQuantity',
                 '8.0',
-            ),
-            'updatequantityproductwithattributequantity' => array(
+            ],
+            'updatequantityproductwithattributequantity' => [
                 'updateQuantityProductWithAttributeQuantity',
                 '9.0',
-            ),
-        ),
-        'productcontroller' => array(
-            'getminimalproductordeclinationquantity' => array(
+            ],
+        ],
+        'productcontroller' => [
+            'getminimalproductordeclinationquantity' => [
                 'getMinimalProductOrDeclinationQuantity',
                 '9.0',
-            ),
-        ),
-        'shop' => array(
-            'gettheme' => array(
+            ],
+        ],
+        'shop' => [
+            'gettheme' => [
                 'getTheme',
                 '8.0',
-            ),
-        ),
-        'specificprice' => array(
-            'setpriorities' => array(
+            ],
+        ],
+        'specificprice' => [
+            'setpriorities' => [
                 'setPriorities',
                 '9.0',
-            ),
-        ),
-        'state' => array(
-            'hascounties' => array(
+            ],
+        ],
+        'state' => [
+            'hascounties' => [
                 'hasCounties',
                 '8.0',
-            ),
-        ),
-        'stockavailable' => array(
-            'dependsonstock' => array(
+            ],
+        ],
+        'stockavailable' => [
+            'dependsonstock' => [
                 'dependsOnStock',
                 '9.0',
-            ),
-            'setproductdependsonstock' => array(
+            ],
+            'setproductdependsonstock' => [
                 'setProductDependsOnStock',
                 '9.0',
-            ),
-        ),
-        'stockmvt' => array(
-            'addmissingmvt' => array(
+            ],
+        ],
+        'stockmvt' => [
+            'addmissingmvt' => [
                 'addMissingMvt',
                 '8.0',
-            ),
-        ),
-        'storescontroller' => array(
-            'displayajax' => array(
+            ],
+        ],
+        'storescontroller' => [
+            'displayajax' => [
                 'displayAjax',
                 '9.0',
-            ),
-            'getstoresforxml' => array(
+            ],
+            'getstoresforxml' => [
                 'getStoresForXml',
                 '9.0',
-            ),
-            'processstoreaddress' => array(
+            ],
+            'processstoreaddress' => [
                 'processStoreAddress',
                 '9.0',
-            ),
-        ),
-        'tab' => array(
-            'gettabbyidprofile' => array(
+            ],
+        ],
+        'tab' => [
+            'gettabbyidprofile' => [
                 'getTabByIdProfile',
                 '9.0',
-            ),
-            'gettabmoduleslist' => array(
+            ],
+            'gettabmoduleslist' => [
                 'getTabModulesList',
                 '9.0',
-            ),
-        ),
-        'tax' => array(
-            '_onstatuschange' => array(
+            ],
+        ],
+        'tax' => [
+            '_onstatuschange' => [
                 '_onStatusChange',
                 '8.0',
-            ),
-            'getproducttaxrateviarules' => array(
+            ],
+            'getproducttaxrateviarules' => [
                 'getProductTaxRateViaRules',
                 '8.0',
-            ),
-        ),
-        'taxrule' => array(
-            'deletetaxrulebyidcounty' => array(
+            ],
+        ],
+        'taxrule' => [
+            'deletetaxrulebyidcounty' => [
                 'deleteTaxRuleByIdCounty',
                 '8.0',
-            ),
-        ),
-        'taxrulesgroup' => array(
-            'gettaxes' => array(
+            ],
+        ],
+        'taxrulesgroup' => [
+            'gettaxes' => [
                 'getTaxes',
                 '8.0',
-            ),
-            'gettaxesrate' => array(
+            ],
+            'gettaxesrate' => [
                 'getTaxesRate',
                 '8.0',
-            ),
-        ),
-        'tools' => array(
-            'addonsrequest' => array(
+            ],
+        ],
+        'tools' => [
+            'addonsrequest' => [
                 'addonsRequest',
                 '8.0',
-            ),
-            'arrayreplacerecursive' => array(
+            ],
+            'arrayreplacerecursive' => [
                 'arrayReplaceRecursive',
                 '9.0',
-            ),
-            'array_replace' => array(
+            ],
+            'array_replace' => [
                 'array_replace',
                 '8.0',
-            ),
-            'cleannonunicodesupport' => array(
+            ],
+            'cleannonunicodesupport' => [
                 'cleanNonUnicodeSupport',
                 '9.0',
-            ),
-            'clearcolorlistcache' => array(
+            ],
+            'clearcolorlistcache' => [
                 'clearColorListCache',
                 '9.0',
-            ),
-            'copyfromuntrustedsource' => array(
+            ],
+            'copyfromuntrustedsource' => [
                 'copyFromUntrustedSource',
                 '9.0',
-            ),
-            'display404error' => array(
+            ],
+            'display404error' => [
                 'display404Error',
                 '8.0',
-            ),
-            'displaynumber' => array(
+            ],
+            'displaynumber' => [
                 'displayNumber',
                 '9.0',
-            ),
-            'displayprice' => array(
+            ],
+            'displayprice' => [
                 'displayPrice',
                 '9.0',
-            ),
-            'encrypt' => array(
+            ],
+            'encrypt' => [
                 'encrypt',
                 '9.0',
-            ),
-            'encryptiv' => array(
+            ],
+            'encryptiv' => [
                 'encryptIV',
                 '9.0',
-            ),
-            'generateindex' => array(
+            ],
+            'generateindex' => [
                 'generateIndex',
                 '9.0',
-            ),
-            'getbrightness' => array(
+            ],
+            'getbrightness' => [
                 'getBrightness',
                 '9.0',
-            ),
-            'getbytes' => array(
+            ],
+            'getbytes' => [
                 'getBytes',
                 '9.0',
-            ),
-            'getcldr' => array(
+            ],
+            'getcldr' => [
                 'getCldr',
                 '8.0',
-            ),
-            'getdescriptionclean' => array(
+            ],
+            'getdescriptionclean' => [
                 'getDescriptionClean',
                 '9.0',
-            ),
-            'getpinnedresolveentry' => array(
+            ],
+            'getpinnedresolveentry' => [
                 'getPinnedResolveEntry',
                 '9.0',
-            ),
-            'getsafemodestatus' => array(
+            ],
+            'getsafemodestatus' => [
                 'getSafeModeStatus',
                 '8.0',
-            ),
-            'hasoutboundproxy' => array(
+            ],
+            'hasoutboundproxy' => [
                 'hasOutboundProxy',
                 '9.0',
-            ),
-            'hosttoascii' => array(
+            ],
+            'hosttoascii' => [
                 'hostToAscii',
                 '9.0',
-            ),
-            'isbright' => array(
+            ],
+            'isbright' => [
                 'isBright',
                 '9.0',
-            ),
-            'ispublicip' => array(
+            ],
+            'ispublicip' => [
                 'isPublicIp',
                 '9.0',
-            ),
-            'isuntrustedurlschemeallowed' => array(
+            ],
+            'isuntrustedurlschemeallowed' => [
                 'isUntrustedUrlSchemeAllowed',
                 '9.0',
-            ),
-            'jsondecode' => array(
+            ],
+            'jsondecode' => [
                 'jsonDecode',
                 '8.0',
-            ),
-            'jsonencode' => array(
+            ],
+            'jsonencode' => [
                 'jsonEncode',
                 '8.0',
-            ),
-            'link_rewrite' => array(
+            ],
+            'link_rewrite' => [
                 'link_rewrite',
                 '9.0',
-            ),
-            'normalizeipforrangecheck' => array(
+            ],
+            'normalizeipforrangecheck' => [
                 'normalizeIpForRangeCheck',
                 '9.0',
-            ),
-            'packedipinrange' => array(
+            ],
+            'packedipinrange' => [
                 'packedIpInRange',
                 '9.0',
-            ),
-            'redirectlink' => array(
+            ],
+            'redirectlink' => [
                 'redirectLink',
                 '9.0',
-            ),
-            'replacebyabsoluteurl' => array(
+            ],
+            'replacebyabsoluteurl' => [
                 'replaceByAbsoluteURL',
                 '9.0',
-            ),
-            'resolvepublicips' => array(
+            ],
+            'resolvepublicips' => [
                 'resolvePublicIps',
                 '9.0',
-            ),
-            'safepostvars' => array(
+            ],
+            'safepostvars' => [
                 'safePostVars',
                 '9.0',
-            ),
-            'stripslashes' => array(
+            ],
+            'stripslashes' => [
                 'stripslashes',
                 '9.0',
-            ),
-        ),
-        'translate' => array(
-            'getadmintranslation' => array(
+            ],
+        ],
+        'translate' => [
+            'getadmintranslation' => [
                 'getAdminTranslation',
                 '9.0',
-            ),
-            'getgenericadmintranslation' => array(
+            ],
+            'getgenericadmintranslation' => [
                 'getGenericAdminTranslation',
                 '8.0',
-            ),
-            'pptags' => array(
+            ],
+            'pptags' => [
                 'ppTags',
                 '9.0',
-            ),
-            'smartypostprocesstranslation' => array(
+            ],
+            'smartypostprocesstranslation' => [
                 'smartyPostProcessTranslation',
                 '9.0',
-            ),
-        ),
-        'uploader' => array(
-            '_getfilesize' => array(
+            ],
+        ],
+        'uploader' => [
+            '_getfilesize' => [
                 '_getFileSize',
                 '8.0',
-            ),
-            '_getservervars' => array(
+            ],
+            '_getservervars' => [
                 '_getServerVars',
                 '8.0',
-            ),
-            '_normalizedirectory' => array(
+            ],
+            '_normalizedirectory' => [
                 '_normalizeDirectory',
                 '8.0',
-            ),
-        ),
-        'validate' => array(
-            'isanything' => array(
+            ],
+        ],
+        'validate' => [
+            'isanything' => [
                 'isAnything',
                 '9.0',
-            ),
-            'ispasswd' => array(
+            ],
+            'ispasswd' => [
                 'isPasswd',
                 '8.0',
-            ),
-            'ispasswdadmin' => array(
+            ],
+            'ispasswdadmin' => [
                 'isPasswdAdmin',
                 '9.0',
-            ),
-            'isplaintextpassword' => array(
+            ],
+            'isplaintextpassword' => [
                 'isPlaintextPassword',
                 '9.0',
-            ),
-        ),
-    ),
-    'consts' => array(
-        'paymentfree' => array(
+            ],
+        ],
+    ],
+    'consts' => [
+        'paymentfree' => [
             'CACHE_FILE_MODULES_LIST' => '9.0',
             'CACHE_FILE_TAB_MODULES_LIST' => '9.0',
             'CACHE_FILE_ALL_COUNTRY_MODULES_LIST' => '9.0',
@@ -4285,102 +4285,102 @@ return array(
             'CACHE_FILE_MUST_HAVE_MODULES_LIST' => '8.0',
             'CACHE_FILE_TRUSTED_MODULES_LIST' => '8.0',
             'CACHE_FILE_UNTRUSTED_MODULES_LIST' => '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\module\\adminmoduledataprovider' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\module\\adminmoduledataprovider' => [
             '_CACHEKEY_MODULES_' => '8.0',
             '_DAY_IN_SECONDS_' => '9.0',
             '_ACTIONS_TRANSLATION_DOMAINS_' => '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\module\\module' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\module\\module' => [
             'ACTION_ENABLE_MOBILE' => '9.0',
             'ACTION_DISABLE_MOBILE' => '9.0',
-        ),
-        'prestashop\\prestashop\\adapter\\smarty\\smartycacheconfiguration' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\smarty\\smartycacheconfiguration' => [
             'DEFINES_FILE' => '9.0',
             'CUSTOM_DEFINES_FILE' => '9.0',
             'PATTERN' => '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\cartrule\\exception\\cartruleconstraintexception' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\cartrule\\exception\\cartruleconstraintexception' => [
             'EMPTY_NAME' => '9.0',
             'INVALID_PERCENTAGE' => '9.0',
             'INCOMPATIBLE_CART_RULE_ACTIONS' => '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\category\\exception\\cannotdeleteimageexception' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\category\\exception\\cannotdeleteimageexception' => [
             'MENU_THUMBNAIL_IMAGE' => '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\category\\exception\\categoryconstraintexception' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\category\\exception\\categoryconstraintexception' => [
             'TOO_MANY_MENU_THUMBNAILS' => '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\cmspagecategory\\exception\\cmspagecategoryconstraintexception' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\cmspagecategory\\exception\\cmspagecategoryconstraintexception' => [
             'INVALID_META_KEYWORDS' => '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\employee\\valueobject\\password' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\employee\\valueobject\\password' => [
             'MAX_LENGTH' => '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\feature\\exception\\featureconstraintexception' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\feature\\exception\\featureconstraintexception' => [
             'EMPTY_NAME' => '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\meta\\exception\\metaconstraintexception' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\meta\\exception\\metaconstraintexception' => [
             'INVALID_META_KEYWORDS' => '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\combination\\valueobject\\combinationid' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\combination\\valueobject\\combinationid' => [
             'NO_COMBINATION' => '9.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\product\\exception\\cannotduplicateproductexception' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\product\\exception\\cannotduplicateproductexception' => [
             'FAILED_DUPLICATE_ATTRIBUTES' => '8.0',
-        ),
-        'prestashop\\prestashop\\core\\domain\\supplier\\suppliersettings' => array(
+        ],
+        'prestashop\\prestashop\\core\\domain\\supplier\\suppliersettings' => [
             'MAX_META_KEYWORD_LENGTH' => '9.0',
-        ),
-        'prestashop\\prestashop\\core\\featureflag\\featureflagsettings' => array(
+        ],
+        'prestashop\\prestashop\\core\\featureflag\\featureflagsettings' => [
             'FEATURE_FLAG_PRODUCT_PAGE_V2' => '9.0',
             'FEATURE_FLAG_PRODUCT_PAGE_V2_MULTI_SHOP' => '9.0',
             'FEATURE_FLAG_AUTHORIZATION_SERVER' => '9.0',
             'FEATURE_FLAG_MULTIPLE_IMAGE_FORMAT' => '9.0',
-        ),
-        'prestashop\\prestashop\\core\\translation\\export\\translationcatalogueexporter' => array(
+        ],
+        'prestashop\\prestashop\\core\\translation\\export\\translationcatalogueexporter' => [
             'EXPORT_ZIP_FILENAME' => '8.0',
-        ),
-        'prestashopbundle\\controller\\admin\\configure\\advancedparameters\\administrationcontroller' => array(
+        ],
+        'prestashopbundle\\controller\\admin\\configure\\advancedparameters\\administrationcontroller' => [
             'CONTROLLER_NAME' => '9.0',
-        ),
-        'prestashopbundle\\controller\\admin\\configure\\advancedparameters\\logscontroller' => array(
+        ],
+        'prestashopbundle\\controller\\admin\\configure\\advancedparameters\\logscontroller' => [
             'CONTROLLER_NAME' => '9.0',
-        ),
-        'prestashopbundle\\controller\\admin\\configure\\advancedparameters\\performancecontroller' => array(
+        ],
+        'prestashopbundle\\controller\\admin\\configure\\advancedparameters\\performancecontroller' => [
             'CONTROLLER_NAME' => '9.0',
-        ),
-        'prestashopbundle\\controller\\admin\\frameworkbundleadmincontroller' => array(
+        ],
+        'prestashopbundle\\controller\\admin\\frameworkbundleadmincontroller' => [
             'SERVICE_LOCALE_REPOSITORY' => '8.0',
-        ),
-        'prestashopbundle\\form\\admin\\improve\\design\\pages\\cmspagecategorytype' => array(
+        ],
+        'prestashopbundle\\form\\admin\\improve\\design\\pages\\cmspagecategorytype' => [
             'META_KEYWORDS_MAX_LENGTH' => '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\improve\\design\\pages\\cmspagetype' => array(
+        ],
+        'prestashopbundle\\form\\admin\\improve\\design\\pages\\cmspagetype' => [
             'META_KEYWORD_MAX_CHARS' => '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\type\\custommoneytype' => array(
+        ],
+        'prestashopbundle\\form\\admin\\type\\custommoneytype' => [
             'PRESTASHOP_DECIMALS' => '9.0',
-        ),
-        'prestashopbundle\\service\\dataprovider\\userprovider' => array(
+        ],
+        'prestashopbundle\\service\\dataprovider\\userprovider' => [
             'ANONYMOUS_USER' => '9.0',
-        ),
-        'cart' => array(
+        ],
+        'cart' => [
             'ONLY_PRODUCTS_WITHOUT_SHIPPING' => '9.0',
-        ),
-        'abstractlogger' => array(
+        ],
+        'abstractlogger' => [
             'DEBUG' => '8.0',
             'INFO' => '8.0',
             'WARNING' => '8.0',
             'ERROR' => '8.0',
-        ),
-        'filelogger' => array(
+        ],
+        'filelogger' => [
             'DEBUG' => '8.0',
             'INFO' => '8.0',
             'WARNING' => '8.0',
             'ERROR' => '8.0',
-        ),
-        'carriermodule' => array(
+        ],
+        'carriermodule' => [
             'CACHE_FILE_MODULES_LIST' => '9.0',
             'CACHE_FILE_TAB_MODULES_LIST' => '9.0',
             'CACHE_FILE_ALL_COUNTRY_MODULES_LIST' => '9.0',
@@ -4389,8 +4389,8 @@ return array(
             'CACHE_FILE_MUST_HAVE_MODULES_LIST' => '8.0',
             'CACHE_FILE_TRUSTED_MODULES_LIST' => '8.0',
             'CACHE_FILE_UNTRUSTED_MODULES_LIST' => '8.0',
-        ),
-        'module' => array(
+        ],
+        'module' => [
             'CACHE_FILE_MODULES_LIST' => '9.0',
             'CACHE_FILE_TAB_MODULES_LIST' => '9.0',
             'CACHE_FILE_ALL_COUNTRY_MODULES_LIST' => '9.0',
@@ -4399,8 +4399,8 @@ return array(
             'CACHE_FILE_MUST_HAVE_MODULES_LIST' => '8.0',
             'CACHE_FILE_TRUSTED_MODULES_LIST' => '8.0',
             'CACHE_FILE_UNTRUSTED_MODULES_LIST' => '8.0',
-        ),
-        'modulegraph' => array(
+        ],
+        'modulegraph' => [
             'CACHE_FILE_MODULES_LIST' => '9.0',
             'CACHE_FILE_TAB_MODULES_LIST' => '9.0',
             'CACHE_FILE_ALL_COUNTRY_MODULES_LIST' => '9.0',
@@ -4409,8 +4409,8 @@ return array(
             'CACHE_FILE_MUST_HAVE_MODULES_LIST' => '8.0',
             'CACHE_FILE_TRUSTED_MODULES_LIST' => '8.0',
             'CACHE_FILE_UNTRUSTED_MODULES_LIST' => '8.0',
-        ),
-        'modulegraphengine' => array(
+        ],
+        'modulegraphengine' => [
             'CACHE_FILE_MODULES_LIST' => '9.0',
             'CACHE_FILE_TAB_MODULES_LIST' => '9.0',
             'CACHE_FILE_ALL_COUNTRY_MODULES_LIST' => '9.0',
@@ -4419,8 +4419,8 @@ return array(
             'CACHE_FILE_MUST_HAVE_MODULES_LIST' => '8.0',
             'CACHE_FILE_TRUSTED_MODULES_LIST' => '8.0',
             'CACHE_FILE_UNTRUSTED_MODULES_LIST' => '8.0',
-        ),
-        'modulegrid' => array(
+        ],
+        'modulegrid' => [
             'CACHE_FILE_MODULES_LIST' => '9.0',
             'CACHE_FILE_TAB_MODULES_LIST' => '9.0',
             'CACHE_FILE_ALL_COUNTRY_MODULES_LIST' => '9.0',
@@ -4429,8 +4429,8 @@ return array(
             'CACHE_FILE_MUST_HAVE_MODULES_LIST' => '8.0',
             'CACHE_FILE_TRUSTED_MODULES_LIST' => '8.0',
             'CACHE_FILE_UNTRUSTED_MODULES_LIST' => '8.0',
-        ),
-        'modulegridengine' => array(
+        ],
+        'modulegridengine' => [
             'CACHE_FILE_MODULES_LIST' => '9.0',
             'CACHE_FILE_TAB_MODULES_LIST' => '9.0',
             'CACHE_FILE_ALL_COUNTRY_MODULES_LIST' => '9.0',
@@ -4439,8 +4439,8 @@ return array(
             'CACHE_FILE_MUST_HAVE_MODULES_LIST' => '8.0',
             'CACHE_FILE_TRUSTED_MODULES_LIST' => '8.0',
             'CACHE_FILE_UNTRUSTED_MODULES_LIST' => '8.0',
-        ),
-        'paymentmodule' => array(
+        ],
+        'paymentmodule' => [
             'CACHE_FILE_MODULES_LIST' => '9.0',
             'CACHE_FILE_TAB_MODULES_LIST' => '9.0',
             'CACHE_FILE_ALL_COUNTRY_MODULES_LIST' => '9.0',
@@ -4449,8 +4449,8 @@ return array(
             'CACHE_FILE_MUST_HAVE_MODULES_LIST' => '8.0',
             'CACHE_FILE_TRUSTED_MODULES_LIST' => '8.0',
             'CACHE_FILE_UNTRUSTED_MODULES_LIST' => '8.0',
-        ),
-        'stockmanagermodule' => array(
+        ],
+        'stockmanagermodule' => [
             'CACHE_FILE_MODULES_LIST' => '9.0',
             'CACHE_FILE_TAB_MODULES_LIST' => '9.0',
             'CACHE_FILE_ALL_COUNTRY_MODULES_LIST' => '9.0',
@@ -4459,11 +4459,11 @@ return array(
             'CACHE_FILE_MUST_HAVE_MODULES_LIST' => '8.0',
             'CACHE_FILE_TRUSTED_MODULES_LIST' => '8.0',
             'CACHE_FILE_UNTRUSTED_MODULES_LIST' => '8.0',
-        ),
-        'tab' => array(
+        ],
+        'tab' => [
             'TAB_MODULE_LIST_URL' => '9.0',
-        ),
-        'taxmanagermodule' => array(
+        ],
+        'taxmanagermodule' => [
             'CACHE_FILE_MODULES_LIST' => '9.0',
             'CACHE_FILE_TAB_MODULES_LIST' => '9.0',
             'CACHE_FILE_ALL_COUNTRY_MODULES_LIST' => '9.0',
@@ -4472,12 +4472,12 @@ return array(
             'CACHE_FILE_MUST_HAVE_MODULES_LIST' => '8.0',
             'CACHE_FILE_TRUSTED_MODULES_LIST' => '8.0',
             'CACHE_FILE_UNTRUSTED_MODULES_LIST' => '8.0',
-        ),
-        'validate' => array(
+        ],
+        'validate' => [
             'ADMIN_PASSWORD_LENGTH' => '9.0',
             'PASSWORD_LENGTH' => '9.0',
-        ),
-        'boorder' => array(
+        ],
+        'boorder' => [
             'CACHE_FILE_MODULES_LIST' => '9.0',
             'CACHE_FILE_TAB_MODULES_LIST' => '9.0',
             'CACHE_FILE_ALL_COUNTRY_MODULES_LIST' => '9.0',
@@ -4486,155 +4486,155 @@ return array(
             'CACHE_FILE_MUST_HAVE_MODULES_LIST' => '8.0',
             'CACHE_FILE_TRUSTED_MODULES_LIST' => '8.0',
             'CACHE_FILE_UNTRUSTED_MODULES_LIST' => '8.0',
-        ),
-        'prestashop\\prestashop\\adapter\\presenter\\abstractlazyarray' => array(
+        ],
+        'prestashop\\prestashop\\adapter\\presenter\\abstractlazyarray' => [
             'INDEX_NAME_PATTERN' => '9.0',
-        ),
-        'prestashopbundle\\event\\modulemanagementevent' => array(
+        ],
+        'prestashopbundle\\event\\modulemanagementevent' => [
             'ENABLE_MOBILE' => '9.0',
             'DISABLE_MOBILE' => '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\configure\\advancedparameters\\administration\\formdataprovider' => array(
+        ],
+        'prestashopbundle\\form\\admin\\configure\\advancedparameters\\administration\\formdataprovider' => [
             'ERROR_MAX_SIZE_ATTACHED_FILES' => '9.0',
-        ),
-        'prestashopbundle\\form\\admin\\sell\\product\\description\\manufacturertype' => array(
+        ],
+        'prestashopbundle\\form\\admin\\sell\\product\\description\\manufacturertype' => [
             'MANUFACTURER_MIN_RESULTS_FOR_SEARCH' => '9.0',
-        ),
-        'quickaccess' => array(
+        ],
+        'quickaccess' => [
             'NEW_PRODUCT_LINK' => '9.0',
             'NEW_PRODUCT_V2_LINK' => '9.0',
-        ),
-        'tools' => array(
+        ],
+        'tools' => [
             'UNTRUSTED_URL_ALLOWED_SCHEMES' => '9.0',
             'SSRF_BLOCKED_IPV4_RANGES' => '9.0',
             'SSRF_BLOCKED_IPV6_RANGES' => '9.0',
             'SSRF_IPV4_IN_IPV6_RANGES' => '9.0',
-        ),
-    ),
-    'hooks' => array(
-        'actionadminlogincontrollerbefore' => array(
+        ],
+    ],
+    'hooks' => [
+        'actionadminlogincontrollerbefore' => [
             'actionAdminLoginControllerBefore',
             '9.0',
-        ),
-        'actionadminlogincontrollerloginbefore' => array(
+        ],
+        'actionadminlogincontrollerloginbefore' => [
             'actionAdminLoginControllerLoginBefore',
             '9.0',
-        ),
-        'actionadminlogincontrollerloginafter' => array(
+        ],
+        'actionadminlogincontrollerloginafter' => [
             'actionAdminLoginControllerLoginAfter',
             '9.0',
-        ),
-        'actionadminlogincontrollerforgotbefore' => array(
+        ],
+        'actionadminlogincontrollerforgotbefore' => [
             'actionAdminLoginControllerForgotBefore',
             '9.0',
-        ),
-        'actionadminlogincontrollerforgotafter' => array(
+        ],
+        'actionadminlogincontrollerforgotafter' => [
             'actionAdminLoginControllerForgotAfter',
             '9.0',
-        ),
-        'actionadminlogincontrollerresetbefore' => array(
+        ],
+        'actionadminlogincontrollerresetbefore' => [
             'actionAdminLoginControllerResetBefore',
             '9.0',
-        ),
-        'actionadminlogincontrollerresetafter' => array(
+        ],
+        'actionadminlogincontrollerresetafter' => [
             'actionAdminLoginControllerResetAfter',
             '9.0',
-        ),
-        'actionbeforeajaxdie' => array(
+        ],
+        'actionbeforeajaxdie' => [
             'actionBeforeAjaxDie',
             '9.0',
-        ),
-        'actionafterdeleteproductincart' => array(
+        ],
+        'actionafterdeleteproductincart' => [
             'actionAfterDeleteProductInCart',
             '8.0',
-        ),
-        'actionbeforeenablemobilemodule' => array(
+        ],
+        'actionbeforeenablemobilemodule' => [
             'actionBeforeEnableMobileModule',
             '9.0',
-        ),
-        'actionbeforedisablemobilemodule' => array(
+        ],
+        'actionbeforedisablemobilemodule' => [
             'actionBeforeDisableMobileModule',
             '9.0',
-        ),
-        'actionajaxdiebefore' => array(
+        ],
+        'actionajaxdiebefore' => [
             'actionAjaxDieBefore',
             '9.0',
-        ),
-        'actionadminactivatebefore' => array(
+        ],
+        'actionadminactivatebefore' => [
             'actionAdminActivateBefore',
             '9.0',
-        ),
-        'actionadminproductscontrolleractivatebefore' => array(
+        ],
+        'actionadminproductscontrolleractivatebefore' => [
             'actionAdminProductsControllerActivateBefore',
             '9.0',
-        ),
-        'actionadminactivateafter' => array(
+        ],
+        'actionadminactivateafter' => [
             'actionAdminActivateAfter',
             '9.0',
-        ),
-        'actionadminproductscontrolleractivateafter' => array(
+        ],
+        'actionadminproductscontrolleractivateafter' => [
             'actionAdminProductsControllerActivateAfter',
             '9.0',
-        ),
-        'actionadmindeactivatebefore' => array(
+        ],
+        'actionadmindeactivatebefore' => [
             'actionAdminDeactivateBefore',
             '9.0',
-        ),
-        'actionadminproductscontrollerdeactivatebefore' => array(
+        ],
+        'actionadminproductscontrollerdeactivatebefore' => [
             'actionAdminProductsControllerDeactivateBefore',
             '9.0',
-        ),
-        'actionadmindeactivateafter' => array(
+        ],
+        'actionadmindeactivateafter' => [
             'actionAdminDeactivateAfter',
             '9.0',
-        ),
-        'actionadminproductscontrollerdeactivateafter' => array(
+        ],
+        'actionadminproductscontrollerdeactivateafter' => [
             'actionAdminProductsControllerDeactivateAfter',
             '9.0',
-        ),
-        'actionadmindeletebefore' => array(
+        ],
+        'actionadmindeletebefore' => [
             'actionAdminDeleteBefore',
             '9.0',
-        ),
-        'actionadminproductscontrollerdeletebefore' => array(
+        ],
+        'actionadminproductscontrollerdeletebefore' => [
             'actionAdminProductsControllerDeleteBefore',
             '9.0',
-        ),
-        'actionadmindeleteafter' => array(
+        ],
+        'actionadmindeleteafter' => [
             'actionAdminDeleteAfter',
             '9.0',
-        ),
-        'actionadminproductscontrollerdeleteafter' => array(
+        ],
+        'actionadminproductscontrollerdeleteafter' => [
             'actionAdminProductsControllerDeleteAfter',
             '9.0',
-        ),
-        'actionadminsortbefore' => array(
+        ],
+        'actionadminsortbefore' => [
             'actionAdminSortBefore',
             '9.0',
-        ),
-        'actionadminproductscontrollersortbefore' => array(
+        ],
+        'actionadminproductscontrollersortbefore' => [
             'actionAdminProductsControllerSortBefore',
             '9.0',
-        ),
-        'actionadminsortafter' => array(
+        ],
+        'actionadminsortafter' => [
             'actionAdminSortAfter',
             '9.0',
-        ),
-        'actionadminproductscontrollersortafter' => array(
+        ],
+        'actionadminproductscontrollersortafter' => [
             'actionAdminProductsControllerSortAfter',
             '9.0',
-        ),
-        'actionadminproductscontrollerduplicatebefore' => array(
+        ],
+        'actionadminproductscontrollerduplicatebefore' => [
             'actionAdminProductsControllerDuplicateBefore',
             '9.0',
-        ),
-        'actionadminproductscontrollerduplicateafter' => array(
+        ],
+        'actionadminproductscontrollerduplicateafter' => [
             'actionAdminProductsControllerDuplicateAfter',
             '9.0',
-        ),
-    ),
-    'returnTypes' => array(
-        'psrloggeradapter' => array(
+        ],
+    ],
+    'returnTypes' => [
+        'psrloggeradapter' => [
             'emergency' => 'void',
             'alert' => 'void',
             'critical' => 'void',
@@ -4649,8 +4649,8 @@ return array(
             'getallsavedmessages' => 'array',
             'getsavedmessages' => 'array',
             'savemessage' => 'void',
-        ),
-        'paymentfree' => array(
+        ],
+        'paymentfree' => [
             'getmoduleversion' => 'string',
             'loadmodulexmlconfig' => '?array',
             'get' => '?object',
@@ -4659,8 +4659,8 @@ return array(
             'getmoduleparser' => 'ModuleParser',
             'registerextraproperty' => 'bool',
             'unregisterextraproperty' => 'bool',
-        ),
-        'access' => array(
+        ],
+        'access' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -4669,8 +4669,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'address' => array(
+        ],
+        'address' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -4679,8 +4679,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'addressformat' => array(
+        ],
+        'addressformat' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -4689,8 +4689,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'alias' => array(
+        ],
+        'alias' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -4699,8 +4699,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'attachment' => array(
+        ],
+        'attachment' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -4709,8 +4709,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'attributegroup' => array(
+        ],
+        'attributegroup' => [
             'gethighestposition' => 'int',
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
@@ -4720,8 +4720,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'carrier' => array(
+        ],
+        'carrier' => [
             'getassociatedgroupids' => 'array',
             'gethighestposition' => 'int',
             'callvalidatemethod' => 'bool',
@@ -4732,8 +4732,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'cart' => array(
+        ],
+        'cart' => [
             'sortcartrulesbypriority' => 'array',
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
@@ -4743,8 +4743,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'cartrule' => array(
+        ],
+        'cartrule' => [
             'gettype' => '?string',
             'getproductsmatchingselection' => 'array',
             'getcheapestproduct' => '?array',
@@ -4758,8 +4758,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'category' => array(
+        ],
+        'category' => [
             'deleteredirections' => 'bool',
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
@@ -4769,8 +4769,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'cms' => array(
+        ],
+        'cms' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -4779,8 +4779,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'cmscategory' => array(
+        ],
+        'cmscategory' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -4789,8 +4789,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'cmsrole' => array(
+        ],
+        'cmsrole' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -4799,8 +4799,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'combination' => array(
+        ],
+        'combination' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -4809,8 +4809,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'configuration' => array(
+        ],
+        'configuration' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -4819,8 +4819,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'configurationkpi' => array(
+        ],
+        'configurationkpi' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -4829,8 +4829,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'connection' => array(
+        ],
+        'connection' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -4839,8 +4839,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'connectionssource' => array(
+        ],
+        'connectionssource' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -4849,8 +4849,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'contact' => array(
+        ],
+        'contact' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -4859,8 +4859,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'context' => array(
+        ],
+        'context' => [
             'getmobiledetect' => 'MobileDetect',
             'ismobile' => 'bool',
             'istablet' => 'bool',
@@ -4868,52 +4868,52 @@ return array(
             'getdevice' => 'int',
             'getshopconstraint' => 'ShopConstraint',
             'isfrontofficecontext' => 'bool',
-        ),
-        'admincontroller' => array(
+        ],
+        'admincontroller' => [
             'gettoolbartitle' => 'array',
             'getdisplay' => '?string',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getcontrollername' => 'string',
-        ),
-        'controller' => array(
+        ],
+        'controller' => [
             'getredirectafter' => '?string',
             'buildcontainer' => 'ContainerInterface',
             'getcontrollername' => 'string',
-        ),
-        'frontcontroller' => array(
+        ],
+        'frontcontroller' => [
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'moduleadmincontroller' => array(
+        ],
+        'moduleadmincontroller' => [
             'gettoolbartitle' => 'array',
             'getdisplay' => '?string',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getcontrollername' => 'string',
-        ),
-        'modulefrontcontroller' => array(
+        ],
+        'modulefrontcontroller' => [
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'productlistingfrontcontroller' => array(
+        ],
+        'productlistingfrontcontroller' => [
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getstructureddata' => 'array',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'productpresentingfrontcontroller' => array(
+        ],
+        'productpresentingfrontcontroller' => [
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'country' => array(
+        ],
+        'country' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -4922,8 +4922,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'currency' => array(
+        ],
+        'currency' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -4932,8 +4932,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'customer' => array(
+        ],
+        'customer' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -4942,8 +4942,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'customeraddress' => array(
+        ],
+        'customeraddress' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -4952,8 +4952,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'customermessage' => array(
+        ],
+        'customermessage' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -4962,8 +4962,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'customersession' => array(
+        ],
+        'customersession' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -4972,8 +4972,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'customerthread' => array(
+        ],
+        'customerthread' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -4982,8 +4982,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'customization' => array(
+        ],
+        'customization' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -4992,8 +4992,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'customizationfield' => array(
+        ],
+        'customizationfield' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5002,8 +5002,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'daterange' => array(
+        ],
+        'daterange' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5012,8 +5012,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'delivery' => array(
+        ],
+        'delivery' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5022,8 +5022,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'employee' => array(
+        ],
+        'employee' => [
             'getassociatedshopids' => 'array',
             'getassociatedshopgroupids' => 'array',
             'getimageurl' => 'string',
@@ -5035,8 +5035,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'employeesession' => array(
+        ],
+        'employeesession' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5045,8 +5045,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'feature' => array(
+        ],
+        'feature' => [
             'gethighestposition' => 'int',
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
@@ -5056,8 +5056,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'featureflag' => array(
+        ],
+        'featureflag' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5066,8 +5066,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'featurevalue' => array(
+        ],
+        'featurevalue' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5076,14 +5076,14 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'formfield' => array(
+        ],
+        'formfield' => [
             'setminlength' => 'self',
             'getminlength' => '?int',
             'setattr' => 'FormFieldCore',
             'getattr' => 'array',
-        ),
-        'gender' => array(
+        ],
+        'gender' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5092,8 +5092,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'group' => array(
+        ],
+        'group' => [
             'truncatespecificprices' => 'bool',
             'truncatespecificpricerules' => 'bool',
             'callvalidatemethod' => 'bool',
@@ -5104,8 +5104,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'groupreduction' => array(
+        ],
+        'groupreduction' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5114,8 +5114,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'guest' => array(
+        ],
+        'guest' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5124,8 +5124,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'hook' => array(
+        ],
+        'hook' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5134,8 +5134,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'image' => array(
+        ],
+        'image' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5144,8 +5144,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'imagetype' => array(
+        ],
+        'imagetype' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5154,8 +5154,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'language' => array(
+        ],
+        'language' => [
             'getlocale' => 'string',
             'getid' => 'int',
             'getname' => 'string',
@@ -5172,8 +5172,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'mail' => array(
+        ],
+        'mail' => [
             'useimplicittls' => 'bool',
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
@@ -5183,8 +5183,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'manufacturer' => array(
+        ],
+        'manufacturer' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5193,8 +5193,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'manufactureraddress' => array(
+        ],
+        'manufactureraddress' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5203,8 +5203,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'message' => array(
+        ],
+        'message' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5213,8 +5213,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'meta' => array(
+        ],
+        'meta' => [
             'getmetadescriptionfallback' => 'string',
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
@@ -5224,8 +5224,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'carriermodule' => array(
+        ],
+        'carriermodule' => [
             'getmoduleversion' => 'string',
             'loadmodulexmlconfig' => '?array',
             'get' => '?object',
@@ -5234,8 +5234,8 @@ return array(
             'getmoduleparser' => 'ModuleParser',
             'registerextraproperty' => 'bool',
             'unregisterextraproperty' => 'bool',
-        ),
-        'module' => array(
+        ],
+        'module' => [
             'getmoduleversion' => 'string',
             'loadmodulexmlconfig' => '?array',
             'get' => '?object',
@@ -5244,8 +5244,8 @@ return array(
             'getmoduleparser' => 'ModuleParser',
             'registerextraproperty' => 'bool',
             'unregisterextraproperty' => 'bool',
-        ),
-        'modulegraph' => array(
+        ],
+        'modulegraph' => [
             'getmoduleversion' => 'string',
             'loadmodulexmlconfig' => '?array',
             'get' => '?object',
@@ -5254,8 +5254,8 @@ return array(
             'getmoduleparser' => 'ModuleParser',
             'registerextraproperty' => 'bool',
             'unregisterextraproperty' => 'bool',
-        ),
-        'modulegraphengine' => array(
+        ],
+        'modulegraphengine' => [
             'getmoduleversion' => 'string',
             'loadmodulexmlconfig' => '?array',
             'get' => '?object',
@@ -5264,8 +5264,8 @@ return array(
             'getmoduleparser' => 'ModuleParser',
             'registerextraproperty' => 'bool',
             'unregisterextraproperty' => 'bool',
-        ),
-        'modulegrid' => array(
+        ],
+        'modulegrid' => [
             'getmoduleversion' => 'string',
             'loadmodulexmlconfig' => '?array',
             'get' => '?object',
@@ -5274,8 +5274,8 @@ return array(
             'getmoduleparser' => 'ModuleParser',
             'registerextraproperty' => 'bool',
             'unregisterextraproperty' => 'bool',
-        ),
-        'modulegridengine' => array(
+        ],
+        'modulegridengine' => [
             'getmoduleversion' => 'string',
             'loadmodulexmlconfig' => '?array',
             'get' => '?object',
@@ -5284,8 +5284,8 @@ return array(
             'getmoduleparser' => 'ModuleParser',
             'registerextraproperty' => 'bool',
             'unregisterextraproperty' => 'bool',
-        ),
-        'objectmodel' => array(
+        ],
+        'objectmodel' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5294,8 +5294,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'order' => array(
+        ],
+        'order' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5304,8 +5304,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'ordercarrier' => array(
+        ],
+        'ordercarrier' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5314,8 +5314,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'ordercartrule' => array(
+        ],
+        'ordercartrule' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5324,8 +5324,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'orderdetail' => array(
+        ],
+        'orderdetail' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5334,8 +5334,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'orderhistory' => array(
+        ],
+        'orderhistory' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5344,8 +5344,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'orderinvoice' => array(
+        ],
+        'orderinvoice' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5354,8 +5354,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'ordermessage' => array(
+        ],
+        'ordermessage' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5364,8 +5364,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'orderpayment' => array(
+        ],
+        'orderpayment' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5374,8 +5374,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'orderreturn' => array(
+        ],
+        'orderreturn' => [
             'setcancelledstatus' => 'void',
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
@@ -5385,8 +5385,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'orderreturnstate' => array(
+        ],
+        'orderreturnstate' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5395,8 +5395,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'orderslip' => array(
+        ],
+        'orderslip' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5405,8 +5405,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'orderstate' => array(
+        ],
+        'orderstate' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5415,8 +5415,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'pack' => array(
+        ],
+        'pack' => [
             'getdefaultcategory' => 'int',
             'deleteredirections' => 'bool',
             'isnewpricingenabled' => 'bool',
@@ -5430,8 +5430,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'page' => array(
+        ],
+        'page' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5440,8 +5440,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'paymentmodule' => array(
+        ],
+        'paymentmodule' => [
             'getmoduleversion' => 'string',
             'loadmodulexmlconfig' => '?array',
             'get' => '?object',
@@ -5450,8 +5450,8 @@ return array(
             'getmoduleparser' => 'ModuleParser',
             'registerextraproperty' => 'bool',
             'unregisterextraproperty' => 'bool',
-        ),
-        'prestashoplogger' => array(
+        ],
+        'prestashoplogger' => [
             'getminimumlevelindb' => 'int',
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
@@ -5461,8 +5461,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'product' => array(
+        ],
+        'product' => [
             'getdefaultcategory' => 'int',
             'deleteredirections' => 'bool',
             'isnewpricingenabled' => 'bool',
@@ -5476,8 +5476,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'productattribute' => array(
+        ],
+        'productattribute' => [
             'gethighestposition' => 'int',
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
@@ -5487,8 +5487,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'productdownload' => array(
+        ],
+        'productdownload' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5497,8 +5497,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'productsupplier' => array(
+        ],
+        'productsupplier' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5507,8 +5507,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'profile' => array(
+        ],
+        'profile' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5517,8 +5517,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'quickaccess' => array(
+        ],
+        'quickaccess' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5527,8 +5527,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'rangeprice' => array(
+        ],
+        'rangeprice' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5537,8 +5537,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'rangeweight' => array(
+        ],
+        'rangeweight' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5547,8 +5547,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'requestsql' => array(
+        ],
+        'requestsql' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5557,8 +5557,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'risk' => array(
+        ],
+        'risk' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5567,8 +5567,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'searchengine' => array(
+        ],
+        'searchengine' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5577,8 +5577,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'shop' => array(
+        ],
+        'shop' => [
             'getgroupidfromshopid' => '?int',
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
@@ -5588,8 +5588,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'shopgroup' => array(
+        ],
+        'shopgroup' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5598,8 +5598,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'shopurl' => array(
+        ],
+        'shopurl' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5608,8 +5608,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'specificprice' => array(
+        ],
+        'specificprice' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5618,8 +5618,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'specificpricerule' => array(
+        ],
+        'specificpricerule' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5628,8 +5628,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'state' => array(
+        ],
+        'state' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5638,8 +5638,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'stock' => array(
+        ],
+        'stock' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5648,8 +5648,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'stockavailable' => array(
+        ],
+        'stockavailable' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5658,8 +5658,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'stockmanagermodule' => array(
+        ],
+        'stockmanagermodule' => [
             'getmoduleversion' => 'string',
             'loadmodulexmlconfig' => '?array',
             'get' => '?object',
@@ -5668,8 +5668,8 @@ return array(
             'getmoduleparser' => 'ModuleParser',
             'registerextraproperty' => 'bool',
             'unregisterextraproperty' => 'bool',
-        ),
-        'stockmvt' => array(
+        ],
+        'stockmvt' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5678,8 +5678,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'stockmvtreason' => array(
+        ],
+        'stockmvtreason' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5688,8 +5688,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'stockmvtws' => array(
+        ],
+        'stockmvtws' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5698,8 +5698,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'supplyorder' => array(
+        ],
+        'supplyorder' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5708,8 +5708,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'supplyorderdetail' => array(
+        ],
+        'supplyorderdetail' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5718,8 +5718,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'supplyorderhistory' => array(
+        ],
+        'supplyorderhistory' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5728,8 +5728,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'supplyorderreceipthistory' => array(
+        ],
+        'supplyorderreceipthistory' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5738,8 +5738,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'supplyorderstate' => array(
+        ],
+        'supplyorderstate' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5748,8 +5748,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'warehouse' => array(
+        ],
+        'warehouse' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5758,8 +5758,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'warehouseproductlocation' => array(
+        ],
+        'warehouseproductlocation' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5768,8 +5768,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'store' => array(
+        ],
+        'store' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5778,8 +5778,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'supplier' => array(
+        ],
+        'supplier' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5788,8 +5788,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'supplieraddress' => array(
+        ],
+        'supplieraddress' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5798,8 +5798,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'tab' => array(
+        ],
+        'tab' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5808,8 +5808,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'tag' => array(
+        ],
+        'tag' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5818,8 +5818,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'tax' => array(
+        ],
+        'tax' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5828,8 +5828,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'taxmanagermodule' => array(
+        ],
+        'taxmanagermodule' => [
             'getmoduleversion' => 'string',
             'loadmodulexmlconfig' => '?array',
             'get' => '?object',
@@ -5838,8 +5838,8 @@ return array(
             'getmoduleparser' => 'ModuleParser',
             'registerextraproperty' => 'bool',
             'unregisterextraproperty' => 'bool',
-        ),
-        'taxrule' => array(
+        ],
+        'taxrule' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5848,8 +5848,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'taxrulesgroup' => array(
+        ],
+        'taxrulesgroup' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5858,12 +5858,12 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'tools' => array(
+        ],
+        'tools' => [
             'sanitizeadminurl' => 'string',
             'updatecurrentquerystring' => 'string',
-        ),
-        'translatedconfiguration' => array(
+        ],
+        'translatedconfiguration' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5872,13 +5872,13 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'validate' => array(
+        ],
+        'validate' => [
             'isgtin' => 'bool',
             'isrequiredwhenactive' => 'bool',
             'defaultlanguagerequiredwhenactive' => 'bool',
-        ),
-        'warehouseaddress' => array(
+        ],
+        'warehouseaddress' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5887,8 +5887,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'webservicekey' => array(
+        ],
+        'webservicekey' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5897,8 +5897,8 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'zone' => array(
+        ],
+        'zone' => [
             'callvalidatemethod' => 'bool',
             'isclasslangmultishop' => 'bool',
             '__get' => 'mixed',
@@ -5907,197 +5907,197 @@ return array(
             'resolvecurrentlangid' => 'int',
             'findcontainer' => '?ContainerInterface',
             'findservice' => '?object',
-        ),
-        'adminaccesscontroller' => array(
+        ],
+        'adminaccesscontroller' => [
             'gettoolbartitle' => 'array',
             'getdisplay' => '?string',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getcontrollername' => 'string',
-        ),
-        'admincarrierscontroller' => array(
+        ],
+        'admincarrierscontroller' => [
             'gettoolbartitle' => 'array',
             'getdisplay' => '?string',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getcontrollername' => 'string',
-        ),
-        'admincarrierwizardcontroller' => array(
+        ],
+        'admincarrierwizardcontroller' => [
             'gettoolbartitle' => 'array',
             'getdisplay' => '?string',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getcontrollername' => 'string',
-        ),
-        'admincartrulescontroller' => array(
+        ],
+        'admincartrulescontroller' => [
             'gettoolbartitle' => 'array',
             'getdisplay' => '?string',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getcontrollername' => 'string',
-        ),
-        'admincountriescontroller' => array(
+        ],
+        'admincountriescontroller' => [
             'gettoolbartitle' => 'array',
             'getdisplay' => '?string',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getcontrollername' => 'string',
-        ),
-        'admincustomerthreadscontroller' => array(
+        ],
+        'admincustomerthreadscontroller' => [
             'gettoolbartitle' => 'array',
             'getdisplay' => '?string',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getcontrollername' => 'string',
-        ),
-        'admindashboardcontroller' => array(
+        ],
+        'admindashboardcontroller' => [
             'gettoolbartitle' => 'array',
             'getdisplay' => '?string',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getcontrollername' => 'string',
-        ),
-        'admingroupscontroller' => array(
+        ],
+        'admingroupscontroller' => [
             'gettoolbartitle' => 'array',
             'getdisplay' => '?string',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getcontrollername' => 'string',
-        ),
-        'adminimportcontroller' => array(
+        ],
+        'adminimportcontroller' => [
             'gettoolbartitle' => 'array',
             'getdisplay' => '?string',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getcontrollername' => 'string',
-        ),
-        'adminmodulespositionscontroller' => array(
+        ],
+        'adminmodulespositionscontroller' => [
             'gettoolbartitle' => 'array',
             'getdisplay' => '?string',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getcontrollername' => 'string',
-        ),
-        'adminnotfoundcontroller' => array(
+        ],
+        'adminnotfoundcontroller' => [
             'gettoolbartitle' => 'array',
             'getdisplay' => '?string',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getcontrollername' => 'string',
-        ),
-        'adminpdfcontroller' => array(
+        ],
+        'adminpdfcontroller' => [
             'gettoolbartitle' => 'array',
             'getdisplay' => '?string',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getcontrollername' => 'string',
-        ),
-        'adminquickaccessescontroller' => array(
+        ],
+        'adminquickaccessescontroller' => [
             'gettoolbartitle' => 'array',
             'getdisplay' => '?string',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getcontrollername' => 'string',
-        ),
-        'adminreturncontroller' => array(
+        ],
+        'adminreturncontroller' => [
             'gettoolbartitle' => 'array',
             'getdisplay' => '?string',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getcontrollername' => 'string',
-        ),
-        'adminsearchconfcontroller' => array(
+        ],
+        'adminsearchconfcontroller' => [
             'gettoolbartitle' => 'array',
             'getdisplay' => '?string',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getcontrollername' => 'string',
-        ),
-        'adminsearchcontroller' => array(
+        ],
+        'adminsearchcontroller' => [
             'gettoolbartitle' => 'array',
             'getdisplay' => '?string',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getcontrollername' => 'string',
-        ),
-        'adminshopcontroller' => array(
+        ],
+        'adminshopcontroller' => [
             'gettoolbartitle' => 'array',
             'getdisplay' => '?string',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getcontrollername' => 'string',
-        ),
-        'adminshopgroupcontroller' => array(
+        ],
+        'adminshopgroupcontroller' => [
             'gettoolbartitle' => 'array',
             'getdisplay' => '?string',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getcontrollername' => 'string',
-        ),
-        'adminshopurlcontroller' => array(
+        ],
+        'adminshopurlcontroller' => [
             'gettoolbartitle' => 'array',
             'getdisplay' => '?string',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getcontrollername' => 'string',
-        ),
-        'adminspecificpricerulecontroller' => array(
+        ],
+        'adminspecificpricerulecontroller' => [
             'gettoolbartitle' => 'array',
             'getdisplay' => '?string',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getcontrollername' => 'string',
-        ),
-        'adminstatscontroller' => array(
+        ],
+        'adminstatscontroller' => [
             'gettoolbartitle' => 'array',
             'getdisplay' => '?string',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getcontrollername' => 'string',
-        ),
-        'adminstatstabcontroller' => array(
+        ],
+        'adminstatstabcontroller' => [
             'gettoolbartitle' => 'array',
             'getdisplay' => '?string',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getcontrollername' => 'string',
-        ),
-        'adminstorescontroller' => array(
+        ],
+        'adminstorescontroller' => [
             'gettoolbartitle' => 'array',
             'getdisplay' => '?string',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getcontrollername' => 'string',
-        ),
-        'admintabscontroller' => array(
+        ],
+        'admintabscontroller' => [
             'gettoolbartitle' => 'array',
             'getdisplay' => '?string',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getcontrollername' => 'string',
-        ),
-        'admintagscontroller' => array(
+        ],
+        'admintagscontroller' => [
             'gettoolbartitle' => 'array',
             'getdisplay' => '?string',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getcontrollername' => 'string',
-        ),
-        'admintaxrulesgroupcontroller' => array(
+        ],
+        'admintaxrulesgroupcontroller' => [
             'gettoolbartitle' => 'array',
             'getdisplay' => '?string',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getcontrollername' => 'string',
-        ),
-        'admintranslationscontroller' => array(
+        ],
+        'admintranslationscontroller' => [
             'gettoolbartitle' => 'array',
             'getdisplay' => '?string',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getcontrollername' => 'string',
-        ),
-        'boorder' => array(
+        ],
+        'boorder' => [
             'getmoduleversion' => 'string',
             'loadmodulexmlconfig' => '?array',
             'get' => '?object',
@@ -6106,15 +6106,15 @@ return array(
             'getmoduleparser' => 'ModuleParser',
             'registerextraproperty' => 'bool',
             'unregisterextraproperty' => 'bool',
-        ),
-        'dummyadmincontroller' => array(
+        ],
+        'dummyadmincontroller' => [
             'buildcontainer' => 'ContainerInterface',
             'gettoolbartitle' => 'array',
             'getdisplay' => '?string',
             'getredirectafter' => '?string',
             'getcontrollername' => 'string',
-        ),
-        'addresscontroller' => array(
+        ],
+        'addresscontroller' => [
             'init' => 'void',
             'postprocess' => 'void',
             'initcontent' => 'void',
@@ -6124,8 +6124,8 @@ return array(
             'getredirectafter' => '?string',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'addressescontroller' => array(
+        ],
+        'addressescontroller' => [
             'init' => 'void',
             'initcontent' => 'void',
             'getbreadcrumblinks' => 'array',
@@ -6133,15 +6133,15 @@ return array(
             'getredirectafter' => '?string',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'attachmentcontroller' => array(
+        ],
+        'attachmentcontroller' => [
             'postprocess' => 'void',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'authcontroller' => array(
+        ],
+        'authcontroller' => [
             'checkaccess' => 'bool',
             'initcontent' => 'void',
             'getbreadcrumblinks' => 'array',
@@ -6150,8 +6150,8 @@ return array(
             'getredirectafter' => '?string',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'cartcontroller' => array(
+        ],
+        'cartcontroller' => [
             'canonicalredirection' => 'void',
             'init' => 'void',
             'initcontent' => 'void',
@@ -6169,15 +6169,15 @@ return array(
             'getbreadcrumblinks' => 'array',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'changecurrencycontroller' => array(
+        ],
+        'changecurrencycontroller' => [
             'initcontent' => 'void',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'cmscontroller' => array(
+        ],
+        'cmscontroller' => [
             'canonicalredirection' => 'void',
             'init' => 'void',
             'initcontent' => 'void',
@@ -6192,8 +6192,8 @@ return array(
             'getredirectafter' => '?string',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'contactcontroller' => array(
+        ],
+        'contactcontroller' => [
             'initcontent' => 'void',
             'getbreadcrumblinks' => 'array',
             'getcanonicalurl' => 'string',
@@ -6201,8 +6201,8 @@ return array(
             'getredirectafter' => '?string',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'discountcontroller' => array(
+        ],
+        'discountcontroller' => [
             'initcontent' => 'void',
             'gettemplatevarcartrules' => 'array',
             'getbreadcrumblinks' => 'array',
@@ -6210,15 +6210,15 @@ return array(
             'getredirectafter' => '?string',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'getfilecontroller' => array(
+        ],
+        'getfilecontroller' => [
             'init' => 'void',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'guesttrackingcontroller' => array(
+        ],
+        'guesttrackingcontroller' => [
             'init' => 'void',
             'postprocess' => 'void',
             'initcontent' => 'void',
@@ -6228,8 +6228,8 @@ return array(
             'getredirectafter' => '?string',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'historycontroller' => array(
+        ],
+        'historycontroller' => [
             'initcontent' => 'void',
             'gettemplatevarorders' => 'array',
             'getbreadcrumblinks' => 'array',
@@ -6237,24 +6237,24 @@ return array(
             'getredirectafter' => '?string',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'identitycontroller' => array(
+        ],
+        'identitycontroller' => [
             'initcontent' => 'void',
             'getbreadcrumblinks' => 'array',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'indexcontroller' => array(
+        ],
+        'indexcontroller' => [
             'initcontent' => 'void',
             'getcanonicalurl' => 'string',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'bestsalescontroller' => array(
+        ],
+        'bestsalescontroller' => [
             'init' => 'void',
             'initcontent' => 'void',
             'getproductsearchquery' => 'ProductSearchQuery',
@@ -6266,8 +6266,8 @@ return array(
             'getstructureddata' => 'array',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'categorycontroller' => array(
+        ],
+        'categorycontroller' => [
             'canonicalredirection' => 'void',
             'getcanonicalurl' => 'string',
             'init' => 'void',
@@ -6287,8 +6287,8 @@ return array(
             'getstructureddata' => 'array',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'manufacturercontroller' => array(
+        ],
+        'manufacturercontroller' => [
             'canonicalredirection' => 'void',
             'init' => 'void',
             'initcontent' => 'void',
@@ -6306,8 +6306,8 @@ return array(
             'getstructureddata' => 'array',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'newproductscontroller' => array(
+        ],
+        'newproductscontroller' => [
             'initcontent' => 'void',
             'getproductsearchquery' => 'ProductSearchQuery',
             'getdefaultproductsearchprovider' => 'NewProductsProductSearchProvider',
@@ -6318,8 +6318,8 @@ return array(
             'getstructureddata' => 'array',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'pricesdropcontroller' => array(
+        ],
+        'pricesdropcontroller' => [
             'initcontent' => 'void',
             'getproductsearchquery' => 'ProductSearchQuery',
             'getdefaultproductsearchprovider' => 'PricesDropProductSearchProvider',
@@ -6330,8 +6330,8 @@ return array(
             'getstructureddata' => 'array',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'searchcontroller' => array(
+        ],
+        'searchcontroller' => [
             'init' => 'void',
             'gettemplatevarpage' => 'array',
             'initcontent' => 'void',
@@ -6344,8 +6344,8 @@ return array(
             'getstructureddata' => 'array',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'suppliercontroller' => array(
+        ],
+        'suppliercontroller' => [
             'canonicalredirection' => 'void',
             'init' => 'void',
             'initcontent' => 'void',
@@ -6363,16 +6363,16 @@ return array(
             'getstructureddata' => 'array',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'myaccountcontroller' => array(
+        ],
+        'myaccountcontroller' => [
             'initcontent' => 'void',
             'getbreadcrumblinks' => 'array',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'orderconfirmationcontroller' => array(
+        ],
+        'orderconfirmationcontroller' => [
             'init' => 'void',
             'postprocess' => 'void',
             'initcontent' => 'void',
@@ -6384,8 +6384,8 @@ return array(
             'getredirectafter' => '?string',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'ordercontroller' => array(
+        ],
+        'ordercontroller' => [
             'init' => 'void',
             'postprocess' => 'void',
             'getcheckoutprocess' => 'CheckoutProcess',
@@ -6400,8 +6400,8 @@ return array(
             'getbreadcrumblinks' => 'array',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'orderdetailcontroller' => array(
+        ],
+        'orderdetailcontroller' => [
             'postprocess' => 'void',
             'initcontent' => 'void',
             'getbreadcrumblinks' => 'array',
@@ -6410,8 +6410,8 @@ return array(
             'loadorder' => 'void',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'orderfollowcontroller' => array(
+        ],
+        'orderfollowcontroller' => [
             'postprocess' => 'void',
             'initcontent' => 'void',
             'gettemplatevarordersreturns' => 'array',
@@ -6420,8 +6420,8 @@ return array(
             'getredirectafter' => '?string',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'orderreturncontroller' => array(
+        ],
+        'orderreturncontroller' => [
             'init' => 'void',
             'initcontent' => 'void',
             'getbreadcrumblinks' => 'array',
@@ -6429,8 +6429,8 @@ return array(
             'getredirectafter' => '?string',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'orderslipcontroller' => array(
+        ],
+        'orderslipcontroller' => [
             'initcontent' => 'void',
             'gettemplatevarcreditslips' => 'array',
             'getbreadcrumblinks' => 'array',
@@ -6438,8 +6438,8 @@ return array(
             'getredirectafter' => '?string',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'pagenotfoundcontroller' => array(
+        ],
+        'pagenotfoundcontroller' => [
             'initcontent' => 'void',
             'canonicalredirection' => 'void',
             'sslredirection' => 'void',
@@ -6450,8 +6450,8 @@ return array(
             'getbreadcrumblinks' => 'array',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'passwordcontroller' => array(
+        ],
+        'passwordcontroller' => [
             'postprocess' => 'void',
             'sendrenewpasswordlink' => 'void',
             'changepassword' => 'void',
@@ -6464,32 +6464,32 @@ return array(
             'getredirectafter' => '?string',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'pdfinvoicecontroller' => array(
+        ],
+        'pdfinvoicecontroller' => [
             'postprocess' => 'void',
             'display' => 'void',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'pdforderreturncontroller' => array(
+        ],
+        'pdforderreturncontroller' => [
             'postprocess' => 'void',
             'display' => 'void',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'pdforderslipcontroller' => array(
+        ],
+        'pdforderslipcontroller' => [
             'postprocess' => 'void',
             'display' => 'void',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'productcontroller' => array(
+        ],
+        'productcontroller' => [
             'canonicalredirection' => 'void',
             'init' => 'void',
             'checkpermissionstoviewproduct' => 'void',
@@ -6519,8 +6519,8 @@ return array(
             'getproductcalculator' => 'ProductCalculatorInterface',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'registrationcontroller' => array(
+        ],
+        'registrationcontroller' => [
             'checkaccess' => 'bool',
             'initcontent' => 'void',
             'getbreadcrumblinks' => 'array',
@@ -6529,8 +6529,8 @@ return array(
             'getredirectafter' => '?string',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'sitemapcontroller' => array(
+        ],
+        'sitemapcontroller' => [
             'initcontent' => 'void',
             'getcategorieslinks' => 'array',
             'getpageslinks' => 'array',
@@ -6543,8 +6543,8 @@ return array(
             'getredirectafter' => '?string',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'statisticscontroller' => array(
+        ],
+        'statisticscontroller' => [
             'postprocess' => 'void',
             'processnavigationstats' => 'void',
             'processpagetime' => 'void',
@@ -6552,8 +6552,8 @@ return array(
             'getredirectafter' => '?string',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'storescontroller' => array(
+        ],
+        'storescontroller' => [
             'init' => 'void',
             'initcontent' => 'void',
             'gettemplatevarstores' => 'array',
@@ -6563,52 +6563,52 @@ return array(
             'getredirectafter' => '?string',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'uploadcontroller' => array(
+        ],
+        'uploadcontroller' => [
             'init' => 'void',
             'postprocess' => 'void',
             'buildcontainer' => 'ContainerInterface',
             'getredirectafter' => '?string',
             'getpagelinkfortemplate' => 'string',
             'getcontrollername' => 'string',
-        ),
-        'db' => array(
+        ],
+        'db' => [
             'settimezone' => 'void',
-        ),
-        'dbmysqli' => array(
+        ],
+        'dbmysqli' => [
             'settimezone' => 'void',
-        ),
-        'dbpdo' => array(
+        ],
+        'dbpdo' => [
             'settimezone' => 'void',
-        ),
-        'dispatcher' => array(
+        ],
+        'dispatcher' => [
             'setcontroller' => 'self',
             'setfrontcontroller' => 'self',
-        ),
-        'abstractform' => array(
+        ],
+        'abstractform' => [
             'checkfieldmaxlength' => 'bool',
             'checkfieldminlength' => 'bool',
-        ),
-        'customeraddressform' => array(
+        ],
+        'customeraddressform' => [
             'checkfieldmaxlength' => 'bool',
             'checkfieldminlength' => 'bool',
-        ),
-        'customerform' => array(
+        ],
+        'customerform' => [
             'checkfieldmaxlength' => 'bool',
             'checkfieldminlength' => 'bool',
-        ),
-        'customerloginform' => array(
+        ],
+        'customerloginform' => [
             'checkfieldmaxlength' => 'bool',
             'checkfieldminlength' => 'bool',
-        ),
-        'cartruletypelang' => array(
+        ],
+        'cartruletypelang' => [
             'gettablename' => 'string',
-        ),
-        'notification' => array(
+        ],
+        'notification' => [
             'getactivelastelements' => 'array',
-        ),
-    ),
-    'parents' => array(
+        ],
+    ],
+    'parents' => [
         'checkoutstepinterface' => 'renderableinterface',
         'forminterface' => 'renderableinterface',
         'nulllogger' => 'abstractlogger',
@@ -6874,8 +6874,8 @@ return array(
         'uploadcontroller' => 'getfilecontroller',
         'cartruletypelang' => 'datalang',
         'htmltemplateshipmentdeliveryslip' => 'htmltemplate',
-    ),
-    'classNames' => array(
+    ],
+    'classNames' => [
         'address' => 'Address',
         'addressformat' => 'AddressFormat',
         'admincarrierwizardcontroller' => 'AdminCarrierWizardController',
@@ -7300,8 +7300,8 @@ return array(
         'customerloginform' => 'CustomerLoginForm',
         'cartruletypelang' => 'CartRuleTypeLang',
         'notification' => 'Notification',
-    ),
-    'services' => array(
+    ],
+    'services' => [
         'prestashop.access_denied.listener' => true,
         'prestashop.adapter.admin.controller.attribute_generator' => true,
         'prestashop.adapter.admin.data_provider.product' => true,
@@ -7425,37 +7425,37 @@ return array(
         'prestashop.twig.extension.multistore_components_extension' => true,
         'prestashop.user_locale.listener' => true,
         'prestashop.utils.float_parser' => true,
-    ),
-    'libraries' => array(
-        'swift_' => array(
+    ],
+    'libraries' => [
+        'swift_' => [
             'Swift Mailer',
             'swiftmailer',
-        ),
-        'guzzlehttp\\' => array(
+        ],
+        'guzzlehttp\\' => [
             'Guzzle',
             'guzzlehttp',
-        ),
-        'sensio\\bundle\\frameworkextrabundle\\' => array(
+        ],
+        'sensio\\bundle\\frameworkextrabundle\\' => [
             'SensioFrameworkExtraBundle',
             'sensio',
-        ),
-    ),
-    'jqueryFiles' => array(
+        ],
+    ],
+    'jqueryFiles' => [
         'jquery-1.11.0',
         'jquery-3.4.1',
         'jquery-3.5.1',
         'jquery-migrate-1.2.1',
         'jquery-migrate-3.1.0',
-    ),
-    'tplVars' => array(
+    ],
+    'tplVars' => [
         'productPriceWithoutReduction' => 'removed',
         'meta_keywords' => 'removed',
-    ),
-    'silentAdmin' => array(
+    ],
+    'silentAdmin' => [
         'run' => true,
         'initheader' => true,
         'initcontent' => true,
         'initfooter' => true,
         'display' => true,
-    ),
-);
+    ],
+];

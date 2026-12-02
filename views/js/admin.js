@@ -28,6 +28,17 @@
   if (!root) {
     return;
   }
+  // The texts and the last saved report come as JSON in data attributes (escaped by Smarty).
+  var data = document.getElementById('mnv9-data');
+  function readJson(name) {
+    try {
+      return data ? JSON.parse(data.getAttribute(name) || 'null') : null;
+    } catch (e) {
+      return null;
+    }
+  }
+  window.MNV9_TEXTS = readJson('data-texts');
+  window.MNV9_LAST = readJson('data-last');
   var T = window.MNV9_TEXTS || {};
   var ajaxUrl = root.getAttribute('data-ajax');
   var offerUrl = root.getAttribute('data-offer');
@@ -271,7 +282,10 @@
     reportBox.appendChild(renderThemes(report.themes));
     reportBox.appendChild(renderOverrides(report.overrides));
     // A store already fine on PrestaShop 9 has no upgrade to buy; it gets the health check or maintenance instead.
-    reportBox.appendChild(on9 && ready ? renderCare(s.warnings > 0) : renderOffer(on9));
+    var closing = on9 && ready ? (careUrl ? renderCare(s.warnings > 0) : null) : (offerUrl ? renderOffer(on9) : null);
+    if (closing) {
+      reportBox.appendChild(closing);
+    }
 
     var seconds = Math.max(1, Math.round(((report.finishedAt || 0) - (report.startedAt || 0)) / 1000));
     var foot = h('div.mnv9-foot', null,
@@ -463,6 +477,9 @@
   }
 
   function offerLink(on9, place) {
+    if (!offerUrl) {
+      return null;
+    }
     return h('a.mnv9-offer-link', { href: offerHref(on9, place), target: '_blank', rel: 'noopener', text: t(on9 ? 'offer9_inline' : 'offer_inline') + ' →' });
   }
 
@@ -471,6 +488,9 @@
   }
 
   function careLink(place) {
+    if (!careUrl) {
+      return null;
+    }
     return h('a.mnv9-offer-link', { href: careHref(place), target: '_blank', rel: 'noopener', text: t('care_warn_inline') + ' →' });
   }
 

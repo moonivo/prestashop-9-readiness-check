@@ -38,7 +38,7 @@ $xml = '<?xml version="1.0" encoding="UTF-8" ?>' . "\n<module>\n"
     . "</module>\n";
 file_put_contents("$moduleDir/config.xml", $xml);
 
-$exclude = array('dev', '.git', '.idea', '.vscode', 'node_modules', 'vendor', 'tests', '.php-cs-fixer.dist.php', '.php-cs-fixer.cache', 'CLAUDE.md', 'composer.lock');
+$exclude = array('dev', '.git', '.gitignore', '.playwright-mcp', '.idea', '.vscode', 'node_modules', 'vendor', 'tests', '.php-cs-fixer.dist.php', '.php-cs-fixer.cache', 'CLAUDE.md', 'composer.lock');
 $zipPath = dirname($moduleDir) . "/$name-$version.zip";
 @unlink($zipPath);
 $zip = new ZipArchive();

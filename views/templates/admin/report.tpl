@@ -45,8 +45,5 @@
   <div id="mnv9-report"></div>
   <p class="mnv9-privacy" id="mnv9-privacy"></p>
 </div>
-<script>
-  window.MNV9_TEXTS = {$mnv_texts nofilter};
-  window.MNV9_LAST = {$mnv_last nofilter};
-</script>
+<div id="mnv9-data" hidden data-texts="{$mnv_texts|escape:'htmlall':'UTF-8'}" data-last="{$mnv_last|escape:'htmlall':'UTF-8'}"></div>
 <script src="{$mnv_js|escape:'html':'UTF-8'}"></script>

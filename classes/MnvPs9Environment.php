@@ -45,7 +45,7 @@ class MnvPs9Environment
 
     public function run()
     {
-        $checks = array();
+        $checks = [];
         $checks[] = $this->phpVersion();
         foreach ($this->extensions() as $check) {
             $checks[] = $check;
@@ -60,7 +60,7 @@ class MnvPs9Environment
         $checks[] = $this->multiShipping();
         $checks[] = $this->smtpSsl();
 
-        return array(
+        return [
             'ps' => _PS_VERSION_,
             'php' => PHP_VERSION,
             'checks' => array_values(array_filter($checks)),
@@ -68,26 +68,26 @@ class MnvPs9Environment
             'shops' => (int) $this->db->getValue('SELECT COUNT(*) FROM `' . _DB_PREFIX_ . 'shop`'),
             'products' => (int) $this->db->getValue('SELECT COUNT(*) FROM `' . _DB_PREFIX_ . 'product`'),
             'languages' => (int) $this->db->getValue('SELECT COUNT(*) FROM `' . _DB_PREFIX_ . 'lang` WHERE `active` = 1'),
-        );
+        ];
     }
 
     protected function phpVersion()
     {
         $status = version_compare(PHP_VERSION, self::PHP_MIN, '<') ? 'error' : 'ok';
 
-        return array('php', $status, PHP_VERSION, '8.1 – ' . self::PHP_MAX_TESTED);
+        return ['php', $status, PHP_VERSION, '8.1 – ' . self::PHP_MAX_TESTED];
     }
 
     protected function extensions()
     {
-        $out = array();
-        $missing = array();
-        foreach (array('curl', 'dom', 'fileinfo', 'gd', 'iconv', 'intl', 'json', 'mbstring', 'openssl', 'pdo', 'pdo_mysql', 'simplexml', 'zip') as $ext) {
+        $out = [];
+        $missing = [];
+        foreach (['curl', 'dom', 'fileinfo', 'gd', 'iconv', 'intl', 'json', 'mbstring', 'openssl', 'pdo', 'pdo_mysql', 'simplexml', 'zip'] as $ext) {
             if (!extension_loaded($ext)) {
                 $missing[] = $ext;
             }
         }
-        $out[] = array('extensions', $missing ? 'error' : 'ok', $missing ? implode(', ', $missing) : '', '');
+        $out[] = ['extensions', $missing ? 'error' : 'ok', $missing ? implode(', ', $missing) : '', ''];
 
         return $out;
     }
@@ -98,7 +98,7 @@ class MnvPs9Environment
         $bytes = $this->toBytes($raw);
         $status = ($bytes === -1 || $bytes >= self::MEMORY_MIN) ? 'ok' : 'warning';
 
-        return array('memory', $status, $raw, '512M');
+        return ['memory', $status, $raw, '512M'];
     }
 
     protected function maxExecutionTime()
@@ -106,14 +106,14 @@ class MnvPs9Environment
         $value = (int) ini_get('max_execution_time');
         $status = ($value === 0 || $value >= 30) ? 'ok' : 'warning';
 
-        return array('time', $status, $value === 0 ? '∞' : $value . ' s', '30 s');
+        return ['time', $status, $value === 0 ? '∞' : $value . ' s', '30 s'];
     }
 
     protected function urlFopen()
     {
         $on = (bool) ini_get('allow_url_fopen');
 
-        return array('fopen', $on ? 'ok' : 'warning', $on ? 'On' : 'Off', 'On');
+        return ['fopen', $on ? 'ok' : 'warning', $on ? 'On' : 'Off', 'On'];
     }
 
     protected function database()
@@ -125,7 +125,7 @@ class MnvPs9Environment
         $min = $isMaria ? '10.2' : '5.7';
         $status = version_compare($number, $min, '<') ? 'error' : 'ok';
 
-        return array('database', $status, ($isMaria ? 'MariaDB ' : 'MySQL ') . $number, $isMaria ? 'MariaDB 10.2+' : 'MySQL 5.7+');
+        return ['database', $status, ($isMaria ? 'MariaDB ' : 'MySQL ') . $number, $isMaria ? 'MariaDB 10.2+' : 'MySQL 5.7+'];
     }
 
     protected function engines()
@@ -136,7 +136,7 @@ class MnvPs9Environment
         );
         $count = is_array($rows) ? count($rows) : 0;
 
-        return array('myisam', $count ? 'warning' : 'ok', (string) $count, '0');
+        return ['myisam', $count ? 'warning' : 'ok', (string) $count, '0'];
     }
 
     protected function charset()
@@ -148,7 +148,7 @@ class MnvPs9Environment
         );
         $count = is_array($rows) ? count($rows) : 0;
 
-        return array('charset', $count ? 'warning' : 'ok', (string) $count, '0');
+        return ['charset', $count ? 'warning' : 'ok', (string) $count, '0'];
     }
 
     protected function advancedStock()
@@ -157,7 +157,7 @@ class MnvPs9Environment
             return null;
         }
 
-        return array('asm', 'error', 'On', 'Off');
+        return ['asm', 'error', 'On', 'Off'];
     }
 
     protected function multiShipping()
@@ -166,7 +166,7 @@ class MnvPs9Environment
             return null;
         }
 
-        return array('multishipping', 'warning', 'On', 'Off');
+        return ['multishipping', 'warning', 'On', 'Off'];
     }
 
     protected function smtpSsl()
@@ -175,7 +175,7 @@ class MnvPs9Environment
             return null;
         }
 
-        return array('smtp', 'warning', 'SSL', 'TLS');
+        return ['smtp', 'warning', 'SSL', 'TLS'];
     }
 
     protected function databaseSize()

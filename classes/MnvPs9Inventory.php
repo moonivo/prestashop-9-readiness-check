@@ -32,7 +32,7 @@ if (!defined('_PS_VERSION_')) {
 class MnvPs9Inventory
 {
     /** Modules shipped with PrestaShop 9: the upgrade replaces them with their PS9 versions. */
-    protected static $native = array(
+    protected static $native = [
         'blockreassurance', 'blockwishlist', 'contactform', 'dashactivity', 'dashgoals', 'dashproducts', 'dashtrends',
         'graphnvd3', 'gridhtml', 'gsitemap', 'pagesnotfound', 'productcomments', 'ps_apiresources', 'ps_banner',
         'ps_bestsellers', 'ps_brandlist', 'ps_cashondelivery', 'ps_categoryproducts', 'ps_categorytree', 'ps_checkpayment',
@@ -45,10 +45,10 @@ class MnvPs9Inventory
         'statsbestmanufacturers', 'statsbestproducts', 'statsbestsuppliers', 'statsbestvouchers', 'statscarrier',
         'statscatalog', 'statscheckup', 'statsdata', 'statsforecast', 'statsnewsletter', 'statspersonalinfos',
         'statsproduct', 'statsregistrations', 'statssales', 'statssearch', 'statsstock',
-    );
+    ];
 
     /** Directories inside a module that hold code PrestaShop loads itself (not direct endpoints). */
-    protected static $codeDirs = array('controllers', 'classes', 'src', 'vendor', 'upgrade', 'translations', 'override', 'views', 'lib', 'libs', 'tests', 'test', 'sql', 'install', 'config', 'docs', 'dev', 'mails');
+    protected static $codeDirs = ['controllers', 'classes', 'src', 'vendor', 'upgrade', 'translations', 'override', 'views', 'lib', 'libs', 'tests', 'test', 'sql', 'install', 'config', 'docs', 'dev', 'mails'];
 
     /** @var Db */
     protected $db;
@@ -73,7 +73,7 @@ class MnvPs9Inventory
     public function modules()
     {
         $rows = $this->db->executeS('SELECT `id_module`, `name`, `active`, `version` FROM `' . _DB_PREFIX_ . 'module` ORDER BY `name`');
-        $out = array();
+        $out = [];
         foreach ((array) $rows as $row) {
             $name = $row['name'];
             // autoupgrade is the upgrade tool itself: it keeps code for every source version
@@ -82,7 +82,7 @@ class MnvPs9Inventory
                 continue;
             }
             $main = _PS_MODULE_DIR_ . $name . '/' . $name . '.php';
-            $meta = is_file($main) ? $this->readMeta((string) @file_get_contents($main)) : array();
+            $meta = is_file($main) ? $this->readMeta((string) @file_get_contents($main)) : [];
             $author = isset($meta['author']) ? $meta['author'] : '';
             $kind = 'thirdparty';
             if (in_array($name, self::$native, true)) {
@@ -92,7 +92,7 @@ class MnvPs9Inventory
             } elseif (!is_file($main)) {
                 $kind = 'missing';
             }
-            $out[] = array(
+            $out[] = [
                 'name' => $name,
                 'displayName' => isset($meta['displayName']) ? $meta['displayName'] : $name,
                 'version' => $row['version'],
@@ -100,7 +100,7 @@ class MnvPs9Inventory
                 'active' => (bool) $row['active'],
                 'kind' => $kind,
                 'max' => isset($meta['max']) ? $meta['max'] : null,
-            );
+            ];
         }
 
         return $out;
@@ -113,27 +113,27 @@ class MnvPs9Inventory
      */
     public function themes()
     {
-        $names = array();
+        $names = [];
         if (version_compare(_PS_VERSION_, '1.7.0.0', '>=')) {
             $rows = $this->db->executeS('SELECT DISTINCT `theme_name` FROM `' . _DB_PREFIX_ . 'shop`');
             foreach ((array) $rows as $row) {
                 $names[] = $row['theme_name'];
             }
         }
-        $out = array();
+        $out = [];
         foreach (array_unique($names) as $name) {
             if (!preg_match('/^[a-zA-Z0-9_.-]+$/', $name) || !is_dir(_PS_ALL_THEMES_DIR_ . $name)) {
                 continue;
             }
             $yml = (string) @file_get_contents(_PS_ALL_THEMES_DIR_ . $name . '/config/theme.yml');
-            $out[] = array(
+            $out[] = [
                 'name' => $name,
                 'parent' => $this->ymlValue($yml, 'parent'),
                 'from' => $this->ymlValue($yml, 'from'),
                 'to' => $this->ymlValue($yml, 'to'),
                 'version' => $this->ymlValue($yml, 'version'),
-                'native' => in_array($name, array('classic', 'hummingbird'), true),
-            );
+                'native' => in_array($name, ['classic', 'hummingbird'], true),
+            ];
         }
 
         return $out;
@@ -146,8 +146,8 @@ class MnvPs9Inventory
      */
     public function overrides()
     {
-        $out = array();
-        foreach (array('classes', 'controllers') as $sub) {
+        $out = [];
+        foreach (['classes', 'controllers'] as $sub) {
             $dir = _PS_OVERRIDE_DIR_ . $sub;
             if (!is_dir($dir)) {
                 continue;
@@ -176,7 +176,7 @@ class MnvPs9Inventory
      */
     public function extraFindings($dir, $type, $module = null)
     {
-        $findings = array();
+        $findings = [];
         if ($type === 'module' && $module !== null) {
             if ($module['max'] !== null && $module['max'] !== '_PS_VERSION_' && version_compare($module['max'], '9.0.0', '<')) {
                 $findings[] = $this->finding('warning', 'compliancy', $module['max'], $module['name'] . '.php');
@@ -217,7 +217,7 @@ class MnvPs9Inventory
      */
     public function directEndpoints($dir)
     {
-        $out = array();
+        $out = [];
         $name = basename($dir);
         $files = @scandir($dir);
         $allowed = $this->htaccessAllowed($dir);
@@ -245,14 +245,14 @@ class MnvPs9Inventory
      */
     protected function htaccessAllowed($dir)
     {
-        $out = array();
+        $out = [];
         $conf = (string) @file_get_contents($dir . '/.htaccess');
         if ($conf === '' || !preg_match_all('/<Files(Match)?\s+"?([^">]+?)"?\s*>(.*?)<\/Files(?:Match)?>/is', $conf, $m, PREG_SET_ORDER)) {
             return $out;
         }
         foreach ($m as $block) {
             if (preg_match('/Require\s+all\s+granted|Allow\s+from\s+all/i', $block[3])) {
-                $out[] = array($block[1] !== '', $block[2]);
+                $out[] = [$block[1] !== '', $block[2]];
             }
         }
 
@@ -272,7 +272,7 @@ class MnvPs9Inventory
 
     protected function textFiles($dir)
     {
-        $out = array();
+        $out = [];
         if (!is_dir($dir)) {
             return $out;
         }
@@ -297,7 +297,7 @@ class MnvPs9Inventory
 
     protected function readMeta($code)
     {
-        $meta = array();
+        $meta = [];
         if (preg_match('/\$this->author\s*=\s*[\'"]([^\'"]+)/', $code, $m)) {
             $meta['author'] = $m[1];
         }
@@ -323,15 +323,15 @@ class MnvPs9Inventory
 
     protected function finding($severity, $code, $subject, $file)
     {
-        return array(
+        return [
             'severity' => $severity,
             'code' => $code,
             'subject' => $subject,
             'file' => $file,
-            'lines' => array(),
+            'lines' => [],
             'count' => 1,
             'extra' => null,
             'library' => false,
-        );
+        ];
     }
 }

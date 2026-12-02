@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2d2768"/><stop offset="1" stop-color="#16122f"/></linearGradient>
+    <linearGradient id="badge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b6f0d2"/><stop offset="1" stop-color="#3fbf86"/></linearGradient>
+    <pattern id="dots" width="44" height="44" patternUnits="userSpaceOnUse"><circle cx="22" cy="22" r="3" fill="#ffffff" fill-opacity="0.07"/></pattern>
+    <mask id="crescent"><rect width="1024" height="1024" fill="#fff"/><circle cx="530" cy="320" r="205" fill="#000"/></mask>
+  </defs>
+  <rect width="1024" height="1024" rx="230" fill="url(#bg)"/>
+  <rect width="1024" height="1024" rx="230" fill="url(#dots)"/>
+  <circle cx="400" cy="430" r="245" fill="#ffffff" mask="url(#crescent)"/>
+  <circle cx="715" cy="715" r="262" fill="#16122f"/>
+  <circle cx="715" cy="715" r="218" fill="url(#badge)"/>
+  <path d="M630 722 L692 782 L806 656" fill="none" stroke="#16122f" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
